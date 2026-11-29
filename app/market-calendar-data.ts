@@ -24,7 +24,7 @@ export type MarketCalendarEvent = {
   forecast?: MarketCalendarForecast;
 };
 
-export const marketCalendarReviewedAt = "2026-11-22";
+export const marketCalendarReviewedAt = "2026-11-29";
 
 export const marketCalendarEvents: MarketCalendarEvent[] = [
   {
@@ -2602,5 +2602,187 @@ export const marketCalendarEvents: MarketCalendarEvent[] = [
     "sourceName": "NYSE Holidays & Trading Hours",
     "sourceUrl": "https://www.nyse.com/trade/hours-calendars",
     "sourceTime": "1月1日 米国市場の取引日（EST）（2026-11-22確認）"
+  },
+  {
+    "id": "mof-jgb-2y-auction-2026-11",
+    "date": "2026-11-30",
+    "time": "12:35",
+    "title": "財務省 2年利付国債の入札結果",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "入札結果の公表。10:30の入札発行および15:15の第Ⅱ非価格競争入札結果とは別。",
+    "sourceName": "財務省 入札カレンダー・週間予定",
+    "sourceUrl": "https://www.mof.go.jp/jgbs/auction/calendar/2611.htm",
+    "sourceTime": "11月30日 12:35 JST（財務省週間予定）（2026-11-29確認）"
+  },
+  {
+    "id": "mof-fx-intervention-2026-11",
+    "date": "2026-11-30",
+    "time": "19:00",
+    "title": "財務省 為替介入実績・月次（10月29日〜11月26日）",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "高",
+    "summary": "対象期間の介入総額の公表予定。個別日・通貨の内訳は四半期公表。",
+    "sourceName": "財務省 外国為替平衡操作の実施状況",
+    "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html",
+    "sourceTime": "11月30日 19:00 JST（2026-11-29確認）"
+  },
+  {
+    "id": "ism-manufacturing-pmi-2026-11",
+    "date": "2026-12-02",
+    "time": "00:00",
+    "title": "米ISM製造業PMI 2026年11月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "米国12月1日公表。製造業の新規受注・生産などの動きを確認する。",
+    "sourceName": "ISM PMI 公表日程",
+    "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+    "sourceTime": "12月1日 10:00 EST（UTC-5）（2026-11-29確認）"
+  },
+  {
+    "id": "ism-services-pmi-2026-11",
+    "date": "2026-12-04",
+    "time": "00:00",
+    "title": "米ISMサービス業PMI 2026年11月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "米国12月3日公表。サービス業の事業活動や新規受注の動きを確認する。",
+    "sourceName": "ISM PMI 公表日程",
+    "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+    "sourceTime": "12月3日 10:00 EST（UTC-5）（2026-11-29確認）"
+  },
+  {
+    "id": "japan-business-outlook-2026-q4",
+    "date": "2026-12-10",
+    "time": "08:50",
+    "title": "法人企業景気予測調査 2026年10-12月期",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "企業の景況判断や設備投資の見通しを確認する。法人企業統計とは別の調査。",
+    "sourceName": "内閣府 景気統計公表予定",
+    "sourceUrl": "https://www.esri.cao.go.jp/jp/stat/stat-schedule.html",
+    "sourceTime": "12月10日 08:50 JST（2026-11-29確認）"
+  },
+  {
+    "id": "mof-fx-intervention-2026-12",
+    "date": "2026-12-30",
+    "time": "19:00",
+    "title": "財務省 為替介入実績・月次（11月27日〜12月28日）",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "高",
+    "summary": "対象期間の介入総額の公表予定。個別日・通貨の内訳は四半期公表。",
+    "sourceName": "財務省 外国為替平衡操作の実施状況",
+    "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html",
+    "sourceTime": "12月30日 19:00 JST（2026-11-29確認）"
+  },
+  {
+    "id": "bls-jolts-2026-11",
+    "date": "2027-01-06",
+    "time": "00:00",
+    "title": "米JOLTS求人件数 2026年11月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "米国1月5日公表。求人・採用・離職の動きを確認する。",
+    "sourceName": "米労働統計局 2027年1月公表予定",
+    "sourceUrl": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+    "sourceTime": "1月5日 10:00 EST（UTC-5）（2026-11-29確認）"
+  },
+  {
+    "id": "japan-consumer-confidence-2026-12",
+    "date": "2027-01-06",
+    "time": "14:00",
+    "title": "消費動向調査 2026年12月分",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "消費者態度指数など、家計の見通しを確認する。",
+    "sourceName": "内閣府 景気統計公表予定",
+    "sourceUrl": "https://www.esri.cao.go.jp/jp/stat/stat-schedule.html",
+    "sourceTime": "1月6日 14:00 JST（2026-11-29確認）"
+  },
+  {
+    "id": "us-trade-2026-11",
+    "date": "2027-01-07",
+    "time": "22:30",
+    "title": "米貿易収支 2026年11月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "中",
+    "summary": "財・サービスの輸出入と収支を確認する。",
+    "sourceName": "米経済分析局 2027年公表予定",
+    "sourceUrl": "https://www.bea.gov/news/schedule/next-year",
+    "sourceTime": "1月7日 08:30 EST（UTC-5）（2026-11-29確認）"
+  },
+  {
+    "id": "japan-leading-index-2026-11",
+    "date": "2027-01-08",
+    "time": "14:00",
+    "title": "景気動向指数 2026年11月分・速報",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "先行・一致・遅行の各指数を確認する。",
+    "sourceName": "内閣府 景気統計公表予定",
+    "sourceUrl": "https://www.esri.cao.go.jp/jp/stat/stat-schedule.html",
+    "sourceTime": "1月8日 14:00 JST（2026-11-29確認）"
+  },
+  {
+    "id": "bls-employment-2026-12",
+    "date": "2027-01-08",
+    "time": "22:30",
+    "title": "米雇用統計 2026年12月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "非農業部門雇用者数、失業率、平均時給などの公表予定。",
+    "sourceName": "米労働統計局 2027年1月公表予定",
+    "sourceUrl": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+    "sourceTime": "1月8日 08:30 EST（UTC-5）（2026-11-29確認）"
+  },
+  {
+    "id": "bls-cpi-2026-12",
+    "date": "2027-01-13",
+    "time": "22:30",
+    "title": "米CPI 2026年12月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "総合・コアの消費者物価指数の公表予定。",
+    "sourceName": "米労働統計局 2027年1月公表予定",
+    "sourceUrl": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+    "sourceTime": "1月13日 08:30 EST（UTC-5）（2026-11-29確認）"
+  },
+  {
+    "id": "fast-retailing-fy27-q1",
+    "date": "2027-01-14",
+    "time": "未定",
+    "title": "ファーストリテイリング 2027年8月期 第1四半期 決算発表",
+    "category": "決算",
+    "region": "日本",
+    "importance": "高",
+    "summary": "公式IRが1月14日を予定。掲載時点で公式カレンダーに発表時刻の記載なし。",
+    "sourceName": "ファーストリテイリング 公式IRカレンダー",
+    "sourceUrl": "https://www.fastretailing.com/jp/ir/calendar/index.html",
+    "sourceTime": "1月14日 JST、時刻未公表（2026-11-29確認）"
+  },
+  {
+    "id": "boj-minutes-2026-12",
+    "date": "2027-01-27",
+    "time": "08:50",
+    "title": "日銀 金融政策決定会合 議事要旨（12月17・18日会合）",
+    "category": "金融政策",
+    "region": "日本",
+    "importance": "高",
+    "summary": "2026年12月会合の議事要旨。12月28日公表予定の「主な意見」とは別。時刻は日銀の原則。",
+    "sourceName": "日本銀行 金融政策決定会合の運営",
+    "sourceUrl": "https://www.boj.or.jp/mopo/mpmsche_minu/",
+    "sourceTime": "1月27日 08:50 JST（原則）（2026-11-29確認）"
   },
 ];
