@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "articleSlug": "daily-2026-12-01",
+  "articleSha256": "4a17de0bfcc3f7af95be5ec130ed9b0cec7c6664ccfaa15157e856478c5349d4",
+  "checkedAt": "2026-12-01T06:21:00+09:00",
+  "informationCutoff": "2026-12-01T06:20:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "最終記事の見出し・結論・全本文・分析・注目点・出典・免責を実際に確認。重要な数値比較はトリケミカルの前年同期累計との比較、日本の生産指数の9月/10月比較、中国PMIの10月/11月と方法上の境目50との比較に全て列挙し、全9入力を原資料から読んだ。トリケミカル表紙の百万円未満切捨て値とPDF7ページの期間・千円表、PDF4ページの会社説明を照合。生産指数はMETI結果ページが読めなかったためe-Statの同じ原資料PDFを取得し、PDF1ページと5ページの全入力を確認。日本の前月比は丸め済指数からの計算を小数1桁で照合した。中国PMIは原文HTMLの表1と附注1・5を読み、50は実績値でなく公表済み方法上の境目として記録。失敗したテキスト検索を記載なしと扱っていない。米株は引け後更新のReuters本文を確認し方向のみ。速報終値・月間騰落率・市場予想差は採用せず、予想と実績を混ぜていない。日銀は講演原文PDF7〜9ページを読み、利上げ決定済みや特定会合で確実との断定はない。FCFや企業間比較はない。",
+  "comparisons": [
+    {
+      "id": "trichemical-q3",
+      "question": "同じ第3四半期累計の売上・営業利益は前年とどう異なるか",
+      "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "sales-prior",
+          "entity": "トリケミカル研究所（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-02-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。"
+        },
+        {
+          "id": "sales-now",
+          "entity": "トリケミカル研究所（連結）",
+          "metric": "売上高",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。"
+        },
+        {
+          "id": "op-prior",
+          "entity": "トリケミカル研究所（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-02-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。"
+        },
+        {
+          "id": "op-now",
+          "entity": "トリケミカル研究所（連結）",
+          "metric": "営業利益",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "sales-prior",
+          "entity": "トリケミカル研究所（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-02-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。",
+          "value": 18010,
+          "source": {
+            "url": "https://www.trichemical.com/ir/pdf/20261130.pdf",
+            "publishedOn": "2026-11-30",
+            "locator": "表紙1.(1)連結経営成績(累計)、2027年1月期/2026年1月期第3四半期の売上高・営業利益。期間はPDF7ページ損益計算書も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-now",
+          "entity": "トリケミカル研究所（連結）",
+          "metric": "売上高",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。",
+          "value": 22268,
+          "source": {
+            "url": "https://www.trichemical.com/ir/pdf/20261130.pdf",
+            "publishedOn": "2026-11-30",
+            "locator": "表紙1.(1)連結経営成績(累計)、2027年1月期/2026年1月期第3四半期の売上高・営業利益。期間はPDF7ページ損益計算書も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-prior",
+          "entity": "トリケミカル研究所（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-02-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。",
+          "value": 4561,
+          "source": {
+            "url": "https://www.trichemical.com/ir/pdf/20261130.pdf",
+            "publishedOn": "2026-11-30",
+            "locator": "表紙1.(1)連結経営成績(累計)、2027年1月期/2026年1月期第3四半期の売上高・営業利益。期間はPDF7ページ損益計算書も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-now",
+          "entity": "トリケミカル研究所（連結）",
+          "metric": "営業利益",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、第3四半期累計、当期2026-02-01〜10-31/前年同期2025-02-01〜10-31。短信表紙の百万円未満切捨て公表値。通期予想・持分法利益・単体四半期とは区別。",
+          "value": 5492,
+          "source": {
+            "url": "https://www.trichemical.com/ir/pdf/20261130.pdf",
+            "publishedOn": "2026-11-30",
+            "locator": "表紙1.(1)連結経営成績(累計)、2027年1月期/2026年1月期第3四半期の売上高・営業利益。期間はPDF7ページ損益計算書も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [],
+      "claim": "トリケミカル研究所の2027年1月期第3四半期累計実績は、売上高22,268百万円、営業利益5,492百万円。前年同期は売上高18,010百万円、営業利益4,561百万円だった。当期は2026年2月1日〜10月31日、前年は2025年2月1日〜10月31日の日本基準・連結実績で、百万円未満切捨ての公表値。"
+    },
+    {
+      "id": "japan-production",
+      "question": "同一公表版の9月と10月の鉱工業生産はどう変化したか",
+      "definition": "鉱工業生産・全国・2020年=100の季節調整済指数。経済産業省2026年10月速報の同一公表版。生産予測調査・出荷指数・原指数の前年比とは異なる。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "sep",
+          "entity": "日本・鉱工業指数",
+          "metric": "鉱工業生産季節調整済指数",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-09-30",
+          "unit": "2020年=100",
+          "basis": "actual",
+          "definition": "鉱工業生産・全国・2020年=100の季節調整済指数。経済産業省2026年10月速報の同一公表版。生産予測調査・出荷指数・原指数の前年比とは異なる。"
+        },
+        {
+          "id": "oct",
+          "entity": "日本・鉱工業指数",
+          "metric": "鉱工業生産季節調整済指数",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "2020年=100",
+          "basis": "actual",
+          "definition": "鉱工業生産・全国・2020年=100の季節調整済指数。経済産業省2026年10月速報の同一公表版。生産予測調査・出荷指数・原指数の前年比とは異なる。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "sep",
+          "entity": "日本・鉱工業指数",
+          "metric": "鉱工業生産季節調整済指数",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-09-30",
+          "unit": "2020年=100",
+          "basis": "actual",
+          "definition": "鉱工業生産・全国・2020年=100の季節調整済指数。経済産業省2026年10月速報の同一公表版。生産予測調査・出荷指数・原指数の前年比とは異なる。",
+          "value": 103.9,
+          "source": {
+            "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040538973&fileKind=2",
+            "publishedOn": "2026-11-30",
+            "locator": "経済産業省2026年10月鉱工業指数速報、PDF5ページ〈鉱工業〉生産季節調整済指数の2026年9月/10月行。PDF1ページ公表前月比−1.6％とも照合。",
+            "pdfPage": 5,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "oct",
+          "entity": "日本・鉱工業指数",
+          "metric": "鉱工業生産季節調整済指数",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "2020年=100",
+          "basis": "actual",
+          "definition": "鉱工業生産・全国・2020年=100の季節調整済指数。経済産業省2026年10月速報の同一公表版。生産予測調査・出荷指数・原指数の前年比とは異なる。",
+          "value": 102.2,
+          "source": {
+            "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040538973&fileKind=2",
+            "publishedOn": "2026-11-30",
+            "locator": "経済産業省2026年10月鉱工業指数速報、PDF5ページ〈鉱工業〉生産季節調整済指数の2026年9月/10月行。PDF1ページ公表前月比−1.6％とも照合。",
+            "pdfPage": 5,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "mom",
+          "operation": "growth-percent",
+          "inputs": [
+            "oct",
+            "sep"
+          ],
+          "definition": "（10月季節調整済指数÷9月同指数−1）×100。小数1桁に丸め、公表前月比と照合。",
+          "precision": 1,
+          "value": -1.6
+        }
+      ],
+      "claim": "経済産業省の10月鉱工業指数速報では、鉱工業生産の季節調整済指数は9月の103.9から10月は102.2へ低下し、公表前月比はマイナス1.6％だった。いずれも全国・2020年＝100の同じ11月30日公表版の指数で、原指数の前年比とは区別する。"
+    },
+    {
+      "id": "china-pmi",
+      "question": "公式製造業PMIは前月と方法上の境目に対してどの位置か",
+      "definition": "中国国家統計局の季節調整済み公式製造業PMI。原表は％と表記する拡散指数で、生産量の成長率ではない。11月30日同一公表版表1。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "oct",
+          "entity": "中国・国家統計局",
+          "metric": "公式製造業PMI",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "指数ポイント（原表％表記）",
+          "basis": "actual",
+          "definition": "中国国家統計局の季節調整済み公式製造業PMI。原表は％と表記する拡散指数で、生産量の成長率ではない。11月30日同一公表版表1。"
+        },
+        {
+          "id": "nov",
+          "entity": "中国・国家統計局",
+          "metric": "公式製造業PMI",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％表記）",
+          "basis": "actual",
+          "definition": "中国国家統計局の季節調整済み公式製造業PMI。原表は％と表記する拡散指数で、生産量の成長率ではない。11月30日同一公表版表1。"
+        },
+        {
+          "id": "threshold",
+          "entity": "中国・国家統計局",
+          "metric": "PMIの拡大・縮小の境目",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％表記）",
+          "basis": "actual",
+          "definition": "同じ公表資料附注1で明示する方法上の境目50。actualは公表済み定義の値で、別月のPMI実績や市場予想ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "oct",
+          "entity": "中国・国家統計局",
+          "metric": "公式製造業PMI",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "指数ポイント（原表％表記）",
+          "basis": "actual",
+          "definition": "中国国家統計局の季節調整済み公式製造業PMI。原表は％と表記する拡散指数で、生産量の成長率ではない。11月30日同一公表版表1。",
+          "value": 49.3,
+          "source": {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+            "publishedOn": "2026-11-30",
+            "locator": "表1 中国制造业PMI及构成指数（经季节调整）、2026年10月/11月のPMI列。附注5の季節調整も確認。",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "nov",
+          "entity": "中国・国家統計局",
+          "metric": "公式製造業PMI",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％表記）",
+          "basis": "actual",
+          "definition": "中国国家統計局の季節調整済み公式製造業PMI。原表は％と表記する拡散指数で、生産量の成長率ではない。11月30日同一公表版表1。",
+          "value": 49.4,
+          "source": {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+            "publishedOn": "2026-11-30",
+            "locator": "表1 中国制造业PMI及构成指数（经季节调整）、2026年10月/11月のPMI列。附注5の季節調整も確認。",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "threshold",
+          "entity": "中国・国家統計局",
+          "metric": "PMIの拡大・縮小の境目",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％表記）",
+          "basis": "actual",
+          "definition": "同じ公表資料附注1で明示する方法上の境目50。actualは公表済み定義の値で、別月のPMI実績や市場予想ではない。",
+          "value": 50,
+          "source": {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+            "publishedOn": "2026-11-30",
+            "locator": "附注1.主要指标解释：PMI高于50%/低于50%の拡大・縮小の定義。",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [],
+      "claim": "中国国家統計局の11月製造業PMIは49.4で、10月の49.3から小幅に上昇した。ただし、同局が示す拡大・縮小の境目50を下回る。いずれも季節調整済みの同じ公式製造業PMIで、指数の改善と拡大局面への移行は区別する。"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "topic": "米株引け",
+      "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
+      "publishedOn": "2026-11-30",
+      "locator": "12月1日06:20 JSTまでに取得した引け後更新の本文。closed higher、Alphabet等AI関連・SOX上昇、主要3指数の上昇方向を確認。URLや初稿時刻が先物記事のままでも本文の引け後更新を確認。予備的数値は使わない。"
+    },
+    {
+      "topic": "トリケミカル定性説明",
+      "url": "https://www.trichemical.com/ir/pdf/20261130.pdf",
+      "publishedOn": "2026-11-30",
+      "locator": "PDF4ページ、AI/先端ロジック/メモリーと化合物需要、南アルプス認証等、通期予想据え置き。PDF7ページの持分法投資利益は営業外収益。",
+      "pdfPage": 4
+    },
+    {
+      "topic": "鉱工業生産の内訳と計画",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040538973&fileKind=2",
+      "publishedOn": "2026-11-30",
+      "locator": "PDF1〜2ページ、業種方向と一進一退、予測調査は別で計画。本文では予測数値の実現を主張せず。",
+      "pdfPage": 1
+    },
+    {
+      "topic": "植田総裁講演",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261130a1.pdf",
+      "publishedOn": "2026-11-30",
+      "locator": "PDF7ページAI関連収益性/資金調達、PDF8〜9ページ金融政策運営と次回含め毎回判断。本文印刷6〜8ページ。",
+      "pdfPage": 9
+    }
+  ]
+}
