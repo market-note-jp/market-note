@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-26",
-  "observedAt": "2026-11-26T15:30:00+09:00",
+  "date": "2026-11-27",
+  "observedAt": "2026-11-27T15:30:00+09:00",
   "retrieved": "2026-11-30T18:18:25.455437+09:00",
   "source": {
     "prices": {
       "name": "トレーダーズ・ウェブ 日経225銘柄",
       "url": "https://www.traders.co.jp/market_jp/nikkei225/all/stock-asc",
       "historicalRecovery": {
-        "date": "2026-11-26",
+        "date": "2026-11-27",
         "recoveredAt": "2026-11-30T18:18:25.455437+09:00",
         "mode": "verified historical end-of-day quotes; no interpolation",
         "closeAndChangeSource": "JPX official Stock Quotations, Auction Trades Regular Way, afternoon close and Net Change",
         "tradersHistoricalCrosscheckSourceTemplate": "https://www.traders.co.jp/stocks/61_{code}/historical/1",
         "displayedReturnSourceTemplate": "https://kabutan.jp/stock/kabuka?code={code}",
-        "officialQuoteCrosscheckURL": "https://www.jpx.co.jp/automation/markets/statistics-equities/daily/files/202611/stq_20261126.pdf",
-        "previousOfficialQuoteCrosscheckURL": "https://www.jpx.co.jp/automation/markets/statistics-equities/daily/files/202611/stq_20261125.pdf",
+        "officialQuoteCrosscheckURL": "https://www.jpx.co.jp/automation/markets/statistics-equities/daily/files/202611/stq_20261127.pdf",
+        "previousOfficialQuoteCrosscheckURL": "https://www.jpx.co.jp/automation/markets/statistics-equities/daily/files/202611/stq_20261126.pdf",
         "observedAtBasis": "Effective time of historical daily closing prices at the official 15:30 JST session close; not a historical HTTP retrieval timestamp.",
         "sessionCloseSourceURL": "https://www.jpx.co.jp/equities/trading/domestic/01.html",
         "verifiedCloseAndChangeCount": 225,
@@ -23,24 +23,30 @@
         "displayedReturnDecimalPlaces": 2,
         "tradersHistoricalCrosscheckCount": 83,
         "tradersHistoricalRemainderStatus": "HTTP 429 persisted on a safe delayed retry; no bypass attempted; all 225 exact official JPX quotes were available.",
-        "displayedReturnSourceOverrides": {},
+        "displayedReturnSourceOverrides": {
+          "5016": {
+            "url": "https://nikkeiyosoku.com/stock/chart/5016/",
+            "reason": "Kabutan historical price rounding disagrees with exact JPX/Traders quotes; rejected its displayed return.",
+            "displayedChangePct": 7.82
+          }
+        },
         "tradersHistoricalDisplayedReturnDecimalPlaces": 1,
-        "maxDifferenceVsTradersHistoricalDisplayedReturnPp": 0.049464012251148604,
+        "maxDifferenceVsTradersHistoricalDisplayedReturnPp": 0.04973141080011301,
         "sourceResponseManifestSHA256": "74b93b266e0b89f734ada1d2556e15d7d66837833248570ca838f1760a0c0aa0",
-        "helperReplayAt": "2026-11-26T18:00:00+09:00",
+        "helperReplayAt": "2026-11-27T18:00:00+09:00",
         "constituentContinuitySourceURL": "https://indexes.nikkei.co.jp/nkave/newsroom?evt=10016&idxtag=00001&year="
       }
     },
     "constituents": {
       "name": "日経平均プロフィル 構成銘柄一覧",
       "url": "https://indexes.nikkei.co.jp/nkave/index/component?idx=nk225",
-      "updated": "2026-11-26"
+      "updated": "2026-11-27"
     },
     "validation": {
       "name": "日経平均プロフィル 日次サマリー",
-      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261126&idx=nk225",
-      "retrievedFrom": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261126&idx=nk225",
-      "verifiedDate": "2026-11-26",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225",
+      "retrievedFrom": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225",
+      "verifiedDate": "2026-11-27",
       "verifiedAt": "2026-11-30T18:18:25.455437+09:00"
     }
   },
@@ -48,31 +54,31 @@
     "returnPct": "change/(close-change)*100",
     "equalWeightDailyReturnPct": "arithmetic mean of 225 daily returns; all constituents equal at start of day",
     "dividendsIncluded": false,
-    "historyAvailable": "23 verified daily return observations since 2026-10-22; missing sessions recovered from complete historical closing inputs, with provenance in dated archives."
+    "historyAvailable": "24 verified daily return observations since 2026-10-22; missing sessions recovered from complete historical closing inputs, with provenance in dated archives."
   },
   "validation": {
     "count": 225,
     "constituentSetMatch": true,
-    "officialUp": 110,
-    "officialDown": 113,
-    "officialFlat": 2,
-    "calculatedUp": 110,
-    "calculatedDown": 113,
-    "calculatedFlat": 2,
-    "maxAbsoluteDifferenceVsDisplayedReturnPp": 0.004981476204046709
+    "officialUp": 160,
+    "officialDown": 64,
+    "officialFlat": 1,
+    "calculatedUp": 160,
+    "calculatedDown": 64,
+    "calculatedFlat": 1,
+    "maxAbsoluteDifferenceVsDisplayedReturnPp": 0.004959785522787641
   },
   "metrics": {
-    "nikkeiClose": 57499.16,
-    "nikkeiPreviousClose": 57011.62,
-    "nikkeiChange": 487.54,
-    "nikkeiReturnPct": 0.8551590009194617,
-    "equalWeightReturnPct": 0.37011409226571784,
-    "medianReturnPct": -0.022158209616662972,
-    "advancers": 110,
-    "decliners": 113,
-    "unchanged": 2,
-    "advancerPct": 48.888888888888886,
-    "nikkeiMinusEqualWeightPp": 0.48504490865374383
+    "nikkeiClose": 58711.11,
+    "nikkeiPreviousClose": 57499.16,
+    "nikkeiChange": 1211.95,
+    "nikkeiReturnPct": 2.107769922204081,
+    "equalWeightReturnPct": 2.013646886112996,
+    "medianReturnPct": 1.7467248908296942,
+    "advancers": 160,
+    "decliners": 64,
+    "unchanged": 1,
+    "advancerPct": 71.11111111111111,
+    "nikkeiMinusEqualWeightPp": 0.09412303609108476
   },
   "baseDate": "2026-10-22",
   "baseValue": 100,
@@ -461,6 +467,16 @@
         "down": 113,
         "flat": 2,
         "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261126&idx=nk225"
+      },
+      {
+        "date": "2026-11-27",
+        "close": 58711.11,
+        "change": 1211.95,
+        "changePct": 2.107769922204081,
+        "up": 160,
+        "down": 64,
+        "flat": 1,
+        "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225"
       }
     ],
     "weights": [
@@ -488,8 +504,8 @@
     "weightDate": "2026-10-23"
   },
   "schemaVersion": 1,
-  "level": 94.65341961781847,
-  "pointChange": 0.3490338214569704,
+  "level": 96.55940525455213,
+  "pointChange": 1.9059856367336607,
   "history": [
     {
       "date": "2026-10-22",
@@ -802,6 +818,19 @@
       "unchanged": 2,
       "count": 225,
       "maEligible": 0
+    },
+    {
+      "date": "2026-11-27",
+      "ew": 96.55940525455213,
+      "return": 0.02013646886112996,
+      "median": 0.017467248908296942,
+      "advanceRatio": 71.11111111111111,
+      "aboveMA25": 38.22222222222222,
+      "advancers": 160,
+      "decliners": 64,
+      "unchanged": 1,
+      "count": 225,
+      "maEligible": 225
     }
   ],
   "calendar": {
@@ -854,7 +883,7 @@
     ],
     "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
   },
-  "inputSHA256": "8ec803052b2af8d962afbcbff2643c354cd120edf8b56d9d6ef198b0a5e54c79",
+  "inputSHA256": "003e0a1f34a760d82b30d5900a56643c50f80fa8fcaa10abf9aa3187cc4cc1d7",
   "constituentsSHA256": "5e586415a809736f2dd5edf1ab738f927f458301919fd720d9d9a84d751723b6",
   "updatedAt": "2026-11-30T18:18:25.455437+09:00",
   "automation": {
