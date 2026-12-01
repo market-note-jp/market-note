@@ -10,6 +10,15 @@ import BreadthHomeCard from "./market-breadth/home-card";
 
 const legacyArticles = [
 {
+  "kind": "論点解説",
+  "theme": "市場テーマ",
+  "date": "2026-12-01 19:18",
+  "title": "企業の経常増益の約96％が情報通信機械。設備投資も同じ構図か",
+  "excerpt": "法人企業統計の7〜9月期を分解。経常利益の増加は情報通信機械に集中したが、同業種を除いても設備投資は増えた。営業利益と継続標本でも確かめる。",
+  "href": "/articles/theme-japan-profit-capex-breadth-2026-12-01",
+  "dateTime": "2026-12-01T19:18:46+09:00"
+},
+{
   "kind": "企業レポート",
   "theme": "個別企業",
   "date": "2026-11-30 19:46",

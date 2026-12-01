@@ -1,0 +1,1201 @@
+{
+  "version": 1,
+  "articleSlug": "theme-japan-profit-capex-breadth-2026-12-01",
+  "checkedAt": "2026-12-01T19:18:46+09:00",
+  "informationCutoff": "2026-12-01T19:18:46+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "財務省原表の第2・3・5表をe-Statの同一公表の写しで照合し、億円から別計算で検算。営業外の特定要因は未識別。継続標本の定義・同一公表の旧資本金区分処理を確認。企業のAI寄与は測定外。",
+  "comparisons": [
+    {
+      "id": "breadth",
+      "question": "同じ業種を除いても利益と投資は増えたか",
+      "definition": "2025年・2026年の暦年7〜9月、金融保険除外・名目・億円",
+      "status": "ready",
+      "claim": "同業種を両年から除いても設備投資は約4.6％増えた。",
+      "requiredInputs": [
+        {
+          "id": "op-all25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "営業利益",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "op-all26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "営業利益",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "op-ind25",
+          "entity": "情報通信機械",
+          "metric": "営業利益",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "op-ind26",
+          "entity": "情報通信機械",
+          "metric": "営業利益",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "ordinary-all25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "経常利益",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "経常利益"
+        },
+        {
+          "id": "ordinary-all26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "経常利益",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "経常利益"
+        },
+        {
+          "id": "ordinary-ind25",
+          "entity": "情報通信機械",
+          "metric": "経常利益",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "経常利益"
+        },
+        {
+          "id": "ordinary-ind26",
+          "entity": "情報通信機械",
+          "metric": "経常利益",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "経常利益"
+        },
+        {
+          "id": "capex-all25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "capex-all26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "capex-ind25",
+          "entity": "情報通信機械",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "capex-ind26",
+          "entity": "情報通信機械",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "op-all25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "営業利益",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 207610,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=4",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 4ページ",
+            "pdfPage": 4,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-all26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "営業利益",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 239041,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=4",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 4ページ",
+            "pdfPage": 4,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-ind25",
+          "entity": "情報通信機械",
+          "metric": "営業利益",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 6295,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=4",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 4ページ",
+            "pdfPage": 4,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-ind26",
+          "entity": "情報通信機械",
+          "metric": "営業利益",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 26527,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=4",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 4ページ",
+            "pdfPage": 4,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ordinary-all25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "経常利益",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "経常利益",
+          "value": 275385,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=5",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 5ページ",
+            "pdfPage": 5,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ordinary-all26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "経常利益",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "経常利益",
+          "value": 308362,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=5",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 5ページ",
+            "pdfPage": 5,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ordinary-ind25",
+          "entity": "情報通信機械",
+          "metric": "経常利益",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "経常利益",
+          "value": 8619,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=5",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 5ページ",
+            "pdfPage": 5,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ordinary-ind26",
+          "entity": "情報通信機械",
+          "metric": "経常利益",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "経常利益",
+          "value": 40152,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=5",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 5ページ",
+            "pdfPage": 5,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-all25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 138063,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-all26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 145482,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-ind25",
+          "entity": "情報通信機械",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 3910,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-ind26",
+          "entity": "情報通信機械",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 5096,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "op-ex25",
+          "operation": "difference",
+          "inputs": [
+            "op-all25",
+            "op-ind25"
+          ],
+          "definition": "2025年同業種除外",
+          "precision": 0,
+          "value": 201315
+        },
+        {
+          "id": "op-ex26",
+          "operation": "difference",
+          "inputs": [
+            "op-all26",
+            "op-ind26"
+          ],
+          "definition": "2026年同業種除外",
+          "precision": 0,
+          "value": 212514
+        },
+        {
+          "id": "op-exgrowth",
+          "operation": "growth-percent",
+          "inputs": [
+            "op-ex26",
+            "op-ex25"
+          ],
+          "definition": "同業種除外伸び率",
+          "precision": 2,
+          "value": 5.56
+        },
+        {
+          "id": "op-allgrowth",
+          "operation": "growth-percent",
+          "inputs": [
+            "op-all26",
+            "op-all25"
+          ],
+          "definition": "全産業伸び率",
+          "precision": 1,
+          "value": 15.1
+        },
+        {
+          "id": "op-delta",
+          "operation": "difference",
+          "inputs": [
+            "op-all26",
+            "op-all25"
+          ],
+          "definition": "全体の増分",
+          "precision": 0,
+          "value": 31431
+        },
+        {
+          "id": "op-inddelta",
+          "operation": "difference",
+          "inputs": [
+            "op-ind26",
+            "op-ind25"
+          ],
+          "definition": "情報通信機械の増分",
+          "precision": 0,
+          "value": 20232
+        },
+        {
+          "id": "op-share",
+          "operation": "ratio-percent",
+          "inputs": [
+            "op-inddelta",
+            "op-delta"
+          ],
+          "definition": "増加額に占める割合",
+          "precision": 1,
+          "value": 64.4
+        },
+        {
+          "id": "ordinary-ex25",
+          "operation": "difference",
+          "inputs": [
+            "ordinary-all25",
+            "ordinary-ind25"
+          ],
+          "definition": "2025年同業種除外",
+          "precision": 0,
+          "value": 266766
+        },
+        {
+          "id": "ordinary-ex26",
+          "operation": "difference",
+          "inputs": [
+            "ordinary-all26",
+            "ordinary-ind26"
+          ],
+          "definition": "2026年同業種除外",
+          "precision": 0,
+          "value": 268210
+        },
+        {
+          "id": "ordinary-exgrowth",
+          "operation": "growth-percent",
+          "inputs": [
+            "ordinary-ex26",
+            "ordinary-ex25"
+          ],
+          "definition": "同業種除外伸び率",
+          "precision": 2,
+          "value": 0.54
+        },
+        {
+          "id": "ordinary-allgrowth",
+          "operation": "growth-percent",
+          "inputs": [
+            "ordinary-all26",
+            "ordinary-all25"
+          ],
+          "definition": "全産業伸び率",
+          "precision": 1,
+          "value": 12
+        },
+        {
+          "id": "ordinary-delta",
+          "operation": "difference",
+          "inputs": [
+            "ordinary-all26",
+            "ordinary-all25"
+          ],
+          "definition": "全体の増分",
+          "precision": 0,
+          "value": 32977
+        },
+        {
+          "id": "ordinary-inddelta",
+          "operation": "difference",
+          "inputs": [
+            "ordinary-ind26",
+            "ordinary-ind25"
+          ],
+          "definition": "情報通信機械の増分",
+          "precision": 0,
+          "value": 31533
+        },
+        {
+          "id": "ordinary-share",
+          "operation": "ratio-percent",
+          "inputs": [
+            "ordinary-inddelta",
+            "ordinary-delta"
+          ],
+          "definition": "増加額に占める割合",
+          "precision": 1,
+          "value": 95.6
+        },
+        {
+          "id": "capex-ex25",
+          "operation": "difference",
+          "inputs": [
+            "capex-all25",
+            "capex-ind25"
+          ],
+          "definition": "2025年同業種除外",
+          "precision": 0,
+          "value": 134153
+        },
+        {
+          "id": "capex-ex26",
+          "operation": "difference",
+          "inputs": [
+            "capex-all26",
+            "capex-ind26"
+          ],
+          "definition": "2026年同業種除外",
+          "precision": 0,
+          "value": 140386
+        },
+        {
+          "id": "capex-exgrowth",
+          "operation": "growth-percent",
+          "inputs": [
+            "capex-ex26",
+            "capex-ex25"
+          ],
+          "definition": "同業種除外伸び率",
+          "precision": 2,
+          "value": 4.65
+        },
+        {
+          "id": "capex-allgrowth",
+          "operation": "growth-percent",
+          "inputs": [
+            "capex-all26",
+            "capex-all25"
+          ],
+          "definition": "全産業伸び率",
+          "precision": 1,
+          "value": 5.4
+        },
+        {
+          "id": "capex-delta",
+          "operation": "difference",
+          "inputs": [
+            "capex-all26",
+            "capex-all25"
+          ],
+          "definition": "全体の増分",
+          "precision": 0,
+          "value": 7419
+        },
+        {
+          "id": "capex-inddelta",
+          "operation": "difference",
+          "inputs": [
+            "capex-ind26",
+            "capex-ind25"
+          ],
+          "definition": "情報通信機械の増分",
+          "precision": 0,
+          "value": 1186
+        },
+        {
+          "id": "capex-share",
+          "operation": "ratio-percent",
+          "inputs": [
+            "capex-inddelta",
+            "capex-delta"
+          ],
+          "definition": "増加額に占める割合",
+          "precision": 1,
+          "value": 16
+        },
+        {
+          "id": "gap25",
+          "operation": "difference",
+          "inputs": [
+            "ordinary-ind25",
+            "op-ind25"
+          ],
+          "definition": "情報通信機械の営業外損益純額",
+          "precision": 0,
+          "value": 2324
+        },
+        {
+          "id": "gap26",
+          "operation": "difference",
+          "inputs": [
+            "ordinary-ind26",
+            "op-ind26"
+          ],
+          "definition": "情報通信機械の営業外損益純額",
+          "precision": 0,
+          "value": 13625
+        },
+        {
+          "id": "gap-change",
+          "operation": "difference",
+          "inputs": [
+            "gap26",
+            "gap25"
+          ],
+          "definition": "同業種の営業外損益の改善額",
+          "precision": 0,
+          "value": 11301
+        },
+        {
+          "id": "gap-share",
+          "operation": "ratio-percent",
+          "inputs": [
+            "gap-change",
+            "ordinary-inddelta"
+          ],
+          "definition": "経常増益のうち営業外改善",
+          "precision": 1,
+          "value": 35.8
+        },
+        {
+          "id": "rest-gap25",
+          "operation": "difference",
+          "inputs": [
+            "ordinary-ex25",
+            "op-ex25"
+          ],
+          "definition": "残り業種の営業外損益純額",
+          "precision": 0,
+          "value": 65451
+        },
+        {
+          "id": "rest-gap26",
+          "operation": "difference",
+          "inputs": [
+            "ordinary-ex26",
+            "op-ex26"
+          ],
+          "definition": "残り業種の営業外損益純額",
+          "precision": 0,
+          "value": 55696
+        },
+        {
+          "id": "rest-gap-change",
+          "operation": "difference",
+          "inputs": [
+            "rest-gap26",
+            "rest-gap25"
+          ],
+          "definition": "残り業種の営業外損益変化",
+          "precision": 0,
+          "value": -9755
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "question": "投資の増加はどの業種・資産に現れたか",
+      "definition": "7〜9月、同一調査。差分からソフト単独を復元。",
+      "status": "ready",
+      "claim": "二つの金額の差から求めたソフトウェア投資額は約0.9％減った。",
+      "requiredInputs": [
+        {
+          "id": "electric25",
+          "entity": "電気業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "electric26",
+          "entity": "電気業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "leasing25",
+          "entity": "物品賃貸業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "leasing26",
+          "entity": "物品賃貸業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "services25",
+          "entity": "情報通信業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "services26",
+          "entity": "情報通信業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "inv-nosw25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（除ソフトウェア）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（除ソフトウェア）"
+        },
+        {
+          "id": "inv-nosw26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（除ソフトウェア）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（除ソフトウェア）"
+        },
+        {
+          "id": "capex-all25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "capex-all26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "capex-ind25",
+          "entity": "情報通信機械",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        },
+        {
+          "id": "capex-ind26",
+          "entity": "情報通信機械",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "electric25",
+          "entity": "電気業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 7944,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "electric26",
+          "entity": "電気業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 9790,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "leasing25",
+          "entity": "物品賃貸業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 7377,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "leasing26",
+          "entity": "物品賃貸業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 8645,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "services25",
+          "entity": "情報通信業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 12931,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "services26",
+          "entity": "情報通信業",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 12429,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "inv-nosw25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（除ソフトウェア）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（除ソフトウェア）",
+          "value": 122225,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "inv-nosw26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（除ソフトウェア）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（除ソフトウェア）",
+          "value": 129784,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-all25",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 138063,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-all26",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 145482,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-ind25",
+          "entity": "情報通信機械",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 3910,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-ind26",
+          "entity": "情報通信機械",
+          "metric": "設備投資（ソフトウェア込み）",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）",
+          "value": 5096,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf#page=7",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 7ページ",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "electric-delta",
+          "operation": "difference",
+          "inputs": [
+            "electric26",
+            "electric25"
+          ],
+          "definition": "電気業の増分",
+          "precision": 0,
+          "value": 1846
+        },
+        {
+          "id": "leasing-delta",
+          "operation": "difference",
+          "inputs": [
+            "leasing26",
+            "leasing25"
+          ],
+          "definition": "物品賃貸業の増分",
+          "precision": 0,
+          "value": 1268
+        },
+        {
+          "id": "services-growth",
+          "operation": "growth-percent",
+          "inputs": [
+            "services26",
+            "services25"
+          ],
+          "definition": "情報通信業の増減率",
+          "precision": 1,
+          "value": -3.9
+        },
+        {
+          "id": "ind-growth",
+          "operation": "growth-percent",
+          "inputs": [
+            "capex-ind26",
+            "capex-ind25"
+          ],
+          "definition": "情報通信機械の増減率",
+          "precision": 1,
+          "value": 30.3
+        },
+        {
+          "id": "nosw-growth",
+          "operation": "growth-percent",
+          "inputs": [
+            "inv-nosw26",
+            "inv-nosw25"
+          ],
+          "definition": "ソフトウェア除く増加率",
+          "precision": 1,
+          "value": 6.2
+        },
+        {
+          "id": "sw25",
+          "operation": "difference",
+          "inputs": [
+            "capex-all25",
+            "inv-nosw25"
+          ],
+          "definition": "ソフトウェア推計",
+          "precision": 0,
+          "value": 15838
+        },
+        {
+          "id": "sw26",
+          "operation": "difference",
+          "inputs": [
+            "capex-all26",
+            "inv-nosw26"
+          ],
+          "definition": "ソフトウェア推計",
+          "precision": 0,
+          "value": 15698
+        },
+        {
+          "id": "sw-growth",
+          "operation": "growth-percent",
+          "inputs": [
+            "sw26",
+            "sw25"
+          ],
+          "definition": "ソフトウェア推計増加率",
+          "precision": 1,
+          "value": -0.9
+        }
+      ]
+    },
+    {
+      "id": "reference-series",
+      "question": "継続標本と本系列で方向は同じか",
+      "definition": "当期と前年同四半期標本に基づく参考推計で、本系列と標本・集計処理が異なる。",
+      "status": "ready",
+      "claim": "全体の経常利益は5.0％増、営業利益は3.9％増、設備投資は8.0％増だった。",
+      "requiredInputs": [
+        {
+          "id": "op-matched",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "営業利益・継続標本、前年同期比",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "営業利益・継続標本、前年同期比"
+        },
+        {
+          "id": "ordinary-matched",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "経常利益・継続標本、前年同期比",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "経常利益・継続標本、前年同期比"
+        },
+        {
+          "id": "capex-matched",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）・継続標本、前年同期比",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）・継続標本、前年同期比"
+        }
+      ],
+      "observations": [
+        {
+          "id": "op-matched",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "営業利益・継続標本、前年同期比",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "営業利益・継続標本、前年同期比",
+          "value": 3.9,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/keizoku.pdf#page=1",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 1ページ",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ordinary-matched",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "経常利益・継続標本、前年同期比",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "経常利益・継続標本、前年同期比",
+          "value": 5,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/keizoku.pdf#page=1",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 1ページ",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "capex-matched",
+          "entity": "全産業（金融・保険を除く）",
+          "metric": "設備投資（ソフトウェア込み）・継続標本、前年同期比",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "設備投資（ソフトウェア込み）・継続標本、前年同期比",
+          "value": 8,
+          "source": {
+            "url": "https://www.mof.go.jp/pri/reference/ssc/results/keizoku.pdf#page=1",
+            "publishedOn": "2026-12-01",
+            "locator": "法人企業統計 2026年7〜9月期、PDF 1ページ",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    }
+  ],
+  "articleSha256": "58de21a170ec1c2ad4ce774832e1eb7eab6b079eee50dc9e252b91f64c60c1f7"
+}
