@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "articleSlug": "daily-2026-12-02",
+  "articleSha256": "afc1d2e8825469fca9eefc132065b4d971bf76cf9afc5009bcc81342acd6f516",
+  "checkedAt": "2026-12-02T06:23:00+09:00",
+  "informationCutoff": "2026-12-02T06:22:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "最終記事の見出し・結論・全5件の本文・分析・注目点・出典・免責を実読し確認。先に必要入力を整理した重要数値比較は伊藤園の売上高・営業利益の前年同期比較4入力と米ISM総合PMIの前月及び方法上の境目との比較3入力。伊藤園原文PDF1ページの全4値とPDF9ページの両期間、PDF5ページの事業説明を確認。会社原資料のTDnet配信写しを直接取得して読み、二次的な自動要約の誤った9月期表記は採用しない。ISM原文PDF1ページの表の10月/11月と図の50境目を確認。境目は調査実績の予想値ではなく公表方法定数。日本の失業率は原文ポイント欄の単独実績2.4％のみで前月比較・前年比を記事に含めない。Amazonは発表原文のSRAM設計と限定プレビュー、Ergoの公開ウェイト用途を確認し、性能倍率・料金・ベンチマーク順位の条件が異なる比較は本文に採用しない。米株はReuters引け後本文を読み、方向のみ採用し速報騰落率・PER・月間比較は不使用。予想と実績の混同、FCF独自計算、企業間数値比較はない。",
+  "comparisons": [
+    {
+      "id": "itoen-interim",
+      "question": "中間期の売上と営業利益は前年同期とどう異なるか",
+      "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "sales-prior",
+          "entity": "伊藤園（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-05-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。"
+        },
+        {
+          "id": "sales-now",
+          "entity": "伊藤園（連結）",
+          "metric": "売上高",
+          "periodStart": "2026-05-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。"
+        },
+        {
+          "id": "op-prior",
+          "entity": "伊藤園（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-05-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。"
+        },
+        {
+          "id": "op-now",
+          "entity": "伊藤園（連結）",
+          "metric": "営業利益",
+          "periodStart": "2026-05-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "sales-prior",
+          "entity": "伊藤園（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-05-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。",
+          "value": 262478,
+          "source": {
+            "url": "https://tdnet-pdf.kabutan.jp/20261201/140120261130589185.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "表紙1.(1)連結経営成績(累計)、2027年4月期/2026年4月期中間期の売上高・営業利益。期間はPDF9ページも確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-now",
+          "entity": "伊藤園（連結）",
+          "metric": "売上高",
+          "periodStart": "2026-05-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。",
+          "value": 262299,
+          "source": {
+            "url": "https://tdnet-pdf.kabutan.jp/20261201/140120261130589185.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "表紙1.(1)連結経営成績(累計)、2027年4月期/2026年4月期中間期の売上高・営業利益。期間はPDF9ページも確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-prior",
+          "entity": "伊藤園（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-05-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。",
+          "value": 13934,
+          "source": {
+            "url": "https://tdnet-pdf.kabutan.jp/20261201/140120261130589185.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "表紙1.(1)連結経営成績(累計)、2027年4月期/2026年4月期中間期の売上高・営業利益。期間はPDF9ページも確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-now",
+          "entity": "伊藤園（連結）",
+          "metric": "営業利益",
+          "periodStart": "2026-05-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結中間期累計実績、百万円未満切捨て。前年2025年5月〜10月と当期2026年5月〜10月の同一定義。予想ではない。",
+          "value": 17002,
+          "source": {
+            "url": "https://tdnet-pdf.kabutan.jp/20261201/140120261130589185.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "表紙1.(1)連結経営成績(累計)、2027年4月期/2026年4月期中間期の売上高・営業利益。期間はPDF9ページも確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "伊藤園の2027年4月期中間期は、連結売上高262,299百万円、営業利益17,002百万円。前年同期は売上高262,478百万円、営業利益13,934百万円だった。日本基準・連結の累計実績で、対象期間は当期2026年5月1日〜10月31日、前年2025年5月1日〜10月31日。百万円未満切捨ての公表値で、売上高がほぼ横ばいでも営業利益は増えた。",
+      "calculations": []
+    },
+    {
+      "id": "ism-manufacturing",
+      "question": "総合PMIは前月及び製造業の境目とどう異なるか",
+      "definition": "ISM製造業PMI、同じ2026年12月1日公表版の拡散指数。原表％、実物生産増加率ではない。50は方法上の境目としての公表定数。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "oct",
+          "entity": "米ISM製造業調査",
+          "metric": "Manufacturing PMI",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISM製造業PMI、同じ2026年12月1日公表版の拡散指数。原表％、実物生産増加率ではない。50は方法上の境目としての公表定数。"
+        },
+        {
+          "id": "nov",
+          "entity": "米ISM製造業調査",
+          "metric": "Manufacturing PMI",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISM製造業PMI、同じ2026年12月1日公表版の拡散指数。原表％、実物生産増加率ではない。50は方法上の境目としての公表定数。"
+        },
+        {
+          "id": "boundary",
+          "entity": "米ISM製造業調査",
+          "metric": "製造業の拡大縮小の方法上の境目",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISM製造業PMI、同じ2026年12月1日公表版の拡散指数。原表％、実物生産増加率ではない。50は方法上の境目としての公表定数。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "oct",
+          "entity": "米ISM製造業調査",
+          "metric": "Manufacturing PMI",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISM製造業PMI、同じ2026年12月1日公表版の拡散指数。原表％、実物生産増加率ではない。50は方法上の境目としての公表定数。",
+          "value": 55.5,
+          "source": {
+            "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "Manufacturing at a Glance・Manufacturing PMI行・Oct Index及びNov Index",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "nov",
+          "entity": "米ISM製造業調査",
+          "metric": "Manufacturing PMI",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISM製造業PMI、同じ2026年12月1日公表版の拡散指数。原表％、実物生産増加率ではない。50は方法上の境目としての公表定数。",
+          "value": 55.4,
+          "source": {
+            "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "Manufacturing at a Glance・Manufacturing PMI行・Oct Index及びNov Index",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "boundary",
+          "entity": "米ISM製造業調査",
+          "metric": "製造業の拡大縮小の方法上の境目",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISM製造業PMI、同じ2026年12月1日公表版の拡散指数。原表％、実物生産増加率ではない。50は方法上の境目としての公表定数。",
+          "value": 50,
+          "source": {
+            "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "PMI図注50%=Manufacturing Economy Breakeven Line（方法上の境目）",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "ISMの11月米製造業PMIは55.4で、10月の55.5から小幅に低下した。一方、同資料が示す製造業の拡大・縮小の境目50を上回っており、指数低下を製造業の縮小と読み替えない。数値は同じ12月1日公表資料の拡散指数（原表は％表記）で、生産量やGDPの伸び率ではない。",
+      "calculations": []
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "publishedOn": "2026-12-01",
+      "locator": "Trainium3SR: built for faster, more power-efficient AI inference / Ergo shows what that speed looks like",
+      "checked": "Trainium3のprefillとSRAMチップのdecode、限定プレビューの提供状況。"
+    },
+    {
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "publishedOn": "2026-12-01",
+      "locator": "Introducing Amazon Ergo冒頭",
+      "checked": "公開ウェイト、ソフトウェア開発・エージェント用途。"
+    },
+    {
+      "url": "https://tdnet-pdf.kabutan.jp/20261201/140120261130589185.pdf",
+      "publishedOn": "2026-12-01",
+      "pdfPage": 5,
+      "locator": "リーフ・ドリンク関連事業",
+      "checked": "価格改定・海外、国内天候不順、広告販促費抑制と減損後償却費減少を事業に限定して引用。"
+    },
+    {
+      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "publishedOn": "2026-12-01",
+      "locator": "ポイント(3)完全失業率",
+      "checked": "2026年10月、全国、季節調整値2.4％。前月・前年との比較なし。"
+    },
+    {
+      "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
+      "publishedOn": "2026-12-01",
+      "locator": "引け後更新の本文冒頭及びpreliminary data段落",
+      "checked": "S&P500/Nasdaq上昇、Nvidia回復、Dow速報上昇。数値は採用しない。"
+    }
+  ]
+}
