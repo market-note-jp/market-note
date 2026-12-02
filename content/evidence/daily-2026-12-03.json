@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "articleSlug": "daily-2026-12-03",
+  "articleSha256": "ede27c9424ba9eed59f4e9f1307947fa2c2a1b6bab2de804867281e24ea0c977",
+  "checkedAt": "2026-12-03T06:24:00+09:00",
+  "informationCutoff": "2026-12-03T06:23:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "最終記事の見出し・結論・5件全本文・分析・注目点・全出典・免責を原資料と照合。重要数値比較はADP11月/改定後10月の雇用変化2入力、マミーマート同一期末総資産の訂正前後2入力、日銀の同定義月中平均残高2入力で全6入力を読了。ADP原発表EMPLOYMENT REPORTと末尾改定注記、マミーマート原資料の配信PDF1ページ理由と2ページ前後サマリー、日銀PDF1ページ平均残高欄を確認。Marvellは前年同期売上比較も計画し両期末値を原文表で取得したが、本稿は当期単独実績と会社説明に絞り、前年増収率・過去最高・市場予想差を主張しない。non-GAAPの調整項目と将来予測を説明する原文も読了。米株は引け後更新本文を読み、速報指数水準・騰落率・年初来比較・金利水準は不使用。未公表OECD12月見通しを当日発表済みと扱わない。PDFのテキスト抽出は成功し表と単位・ページを確認できた。独自FCF・実績対予想・企業間数値比較はない。",
+  "comparisons": [
+    {
+      "id": "adp",
+      "question": "改定後前月に比べ11月の雇用増加幅はどう異なるか",
+      "definition": "ADP米民間雇用の前月変化人数、給与データに基づく推計実績。同じ2026年12月2日版の11月値と改定後10月値。BLS雇用統計・政府雇用・予想ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "oct",
+          "entity": "ADP米民間雇用",
+          "metric": "前月からの雇用増加人数",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "人",
+          "basis": "actual",
+          "definition": "ADP米民間雇用の前月変化人数、給与データに基づく推計実績。同じ2026年12月2日版の11月値と改定後10月値。BLS雇用統計・政府雇用・予想ではない。"
+        },
+        {
+          "id": "nov",
+          "entity": "ADP米民間雇用",
+          "metric": "前月からの雇用増加人数",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "人",
+          "basis": "actual",
+          "definition": "ADP米民間雇用の前月変化人数、給与データに基づく推計実績。同じ2026年12月2日版の11月値と改定後10月値。BLS雇用統計・政府雇用・予想ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "oct",
+          "entity": "ADP米民間雇用",
+          "metric": "前月からの雇用増加人数",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "人",
+          "basis": "actual",
+          "definition": "ADP米民間雇用の前月変化人数、給与データに基づく推計実績。同じ2026年12月2日版の11月値と改定後10月値。BLS雇用統計・政府雇用・予想ではない。",
+          "value": 67000,
+          "source": {
+            "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+            "publishedOn": "2026-12-02",
+            "locator": "末尾The October total number of jobs added ... to 67,000の改定注記",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "nov",
+          "entity": "ADP米民間雇用",
+          "metric": "前月からの雇用増加人数",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "人",
+          "basis": "actual",
+          "definition": "ADP米民間雇用の前月変化人数、給与データに基づく推計実績。同じ2026年12月2日版の11月値と改定後10月値。BLS雇用統計・政府雇用・予想ではない。",
+          "value": 76000,
+          "source": {
+            "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+            "publishedOn": "2026-12-02",
+            "locator": "EMPLOYMENT REPORT・Change in U.S. Private Employment 76,000",
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "ADPの11月米民間雇用増加数は76,000人だった。同じ12月2日公表資料では10月の増加数が67,000人に改定されており、改定後の前月値と比べると増加幅は拡大した。いずれも米国の民間雇用の前月からの変化に関するADP推計で、政府部門を含む非農業部門雇用者数ではない。",
+      "calculations": []
+    },
+    {
+      "id": "mami",
+      "question": "同じ期末の総資産の訂正前後はどう異なるか",
+      "definition": "日本基準・連結、2026年9月30日時点の総資産、百万円。同じ期末の訂正前公表値と訂正後値で、年度間比較ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "before",
+          "entity": "マミーマートホールディングス（連結）",
+          "metric": "総資産",
+          "periodStart": "2026-09-30",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、2026年9月30日時点の総資産、百万円。同じ期末の訂正前公表値と訂正後値で、年度間比較ではない。"
+        },
+        {
+          "id": "after",
+          "entity": "マミーマートホールディングス（連結）",
+          "metric": "総資産",
+          "periodStart": "2026-09-30",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、2026年9月30日時点の総資産、百万円。同じ期末の訂正前公表値と訂正後値で、年度間比較ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "before",
+          "entity": "マミーマートホールディングス（連結）",
+          "metric": "総資産",
+          "periodStart": "2026-09-30",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、2026年9月30日時点の総資産、百万円。同じ期末の訂正前公表値と訂正後値で、年度間比較ではない。",
+          "value": 103785,
+          "source": {
+            "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261202/20261202590592.pdf",
+            "publishedOn": "2026-12-02",
+            "locator": "(1)サマリー情報【訂正前】連結財政状態・2026年9月期総資産",
+            "pdfPage": 2,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "after",
+          "entity": "マミーマートホールディングス（連結）",
+          "metric": "総資産",
+          "periodStart": "2026-09-30",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結、2026年9月30日時点の総資産、百万円。同じ期末の訂正前公表値と訂正後値で、年度間比較ではない。",
+          "value": 100430,
+          "source": {
+            "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261202/20261202590592.pdf",
+            "publishedOn": "2026-12-02",
+            "locator": "(1)サマリー情報【訂正後】連結財政状態・2026年9月期総資産",
+            "pdfPage": 2,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "訂正資料のサマリーでは、2026年9月30日時点の連結総資産を訂正前103,785百万円から訂正後100,430百万円に変更した。日本基準・連結の同じ期末残高の訂正であり、前期からの資産減少や現金流出額を示す比較ではない。",
+      "calculations": []
+    },
+    {
+      "id": "boj",
+      "question": "同じ定義の月中平均残高は前月とどう異なるか",
+      "definition": "日本のマネタリーベース原計数・月中平均残高、億円。同じ2026年12月2日版。月末残高・季節調整済値・前年比ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "oct",
+          "entity": "日本銀行・日本",
+          "metric": "マネタリーベース平均残高（原計数）",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "日本のマネタリーベース原計数・月中平均残高、億円。同じ2026年12月2日版。月末残高・季節調整済値・前年比ではない。"
+        },
+        {
+          "id": "nov",
+          "entity": "日本銀行・日本",
+          "metric": "マネタリーベース平均残高（原計数）",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "日本のマネタリーベース原計数・月中平均残高、億円。同じ2026年12月2日版。月末残高・季節調整済値・前年比ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "oct",
+          "entity": "日本銀行・日本",
+          "metric": "マネタリーベース平均残高（原計数）",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "日本のマネタリーベース原計数・月中平均残高、億円。同じ2026年12月2日版。月末残高・季節調整済値・前年比ではない。",
+          "value": 5325717,
+          "source": {
+            "url": "https://www.boj.or.jp/statistics/boj/other/mb/base2611.pdf",
+            "publishedOn": "2026-12-02",
+            "locator": "平均残高・億円 2026/10 マネタリーベース欄",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "nov",
+          "entity": "日本銀行・日本",
+          "metric": "マネタリーベース平均残高（原計数）",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "億円",
+          "basis": "actual",
+          "definition": "日本のマネタリーベース原計数・月中平均残高、億円。同じ2026年12月2日版。月末残高・季節調整済値・前年比ではない。",
+          "value": 5308554,
+          "source": {
+            "url": "https://www.boj.or.jp/statistics/boj/other/mb/base2611.pdf",
+            "publishedOn": "2026-12-02",
+            "locator": "平均残高・億円 2026/11 マネタリーベース欄",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "日銀が12月2日に公表した11月のマネタリーベースは、平均残高が5,308,554億円だった。同じ資料の10月平均残高5,325,717億円を下回る。いずれも円建て・原計数の月中平均残高であり、月末残高や季節調整済みの前月比年率とは区別する。",
+      "calculations": []
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+      "publishedOn": "2026-12-01",
+      "locator": "Condensed Consolidated Statements of Operations・Three Months Ended October 31,2026・Net revenue、冒頭経営者コメント、Lumentum Transaction Update、Discussion of Non-GAAP Financial Measures",
+      "checked": "3,155.2 USD million単独四半期実績、AI受注説明、統合効果が見通しであること、株式報酬と無形償却等の調整項目を確認。"
+    },
+    {
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+      "publishedOn": "2026-12-02",
+      "locator": "引け後更新冒頭とpreliminary data段落",
+      "checked": "Dow上昇/S&P小幅安/Nasdaq下落、NvidiaなどAI関連とヘルスケアの明暗。速報数値は転載なし。"
+    },
+    {
+      "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261202/20261202590592.pdf",
+      "publishedOn": "2026-12-02",
+      "pdfPage": 1,
+      "locator": "1.訂正理由",
+      "checked": "リース資産・債務の計上方法見直しによる訂正。売上高の新たな減少との断定なし。"
+    }
+  ]
+}
