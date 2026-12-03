@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "articleSlug": "theme-marvell-lumentum-merger-synergies-2026-12-03",
+  "articleSha256": "151e5c1049fbab25047b03e224e70ec4da08d7b54ef1dc93f6dfd0a0562a872a",
+  "checkedAt": "2026-12-03T19:26:06+09:00",
+  "informationCutoff": "2026-12-03T19:24:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "S-4とSEC提出の説明資料を照合。決算期の変換、丸め、相乗効果の定義、感応度の仮定と限界、10-Q記載の未成立条件、および本文・表・タイトルの全比較を確認。",
+  "comparisons": [
+    {
+      "id": "revenue-bridge",
+      "question": "2031年度の統合売上のうち、相乗効果に起因する部分はどれだけか。",
+      "definition": "同じMarvell年度にそろえた米ドル建て未監査の取引評価用の売上試算。Lumentumの寄与は丸め値からの残差。",
+      "status": "ready",
+      "claim": "統合して初めて生まれる売上として会社が見込むのは、そのうち約3割の110億ドルだ。",
+      "observations": [
+        {
+          "id": "combined",
+          "entity": "Marvell・Lumentum",
+          "metric": "売上高",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "統合効果を含むMarvell経営陣の取引評価用試算",
+          "value": 115,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm",
+            "locator": "印刷頁112 Combined Company Unaudited Projections, Revenue, 2031列",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "standalone",
+          "entity": "Marvell",
+          "metric": "売上高",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "Lumentum買収を含まないMarvell経営陣の取引評価用試算",
+          "value": 79.3,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm",
+            "locator": "印刷頁111 Standalone Unaudited Projections, Revenue, 2031列",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "synergies",
+          "entity": "Marvell・Lumentum",
+          "metric": "統合効果による追加売上",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "統合による市場シェア拡大などによる上積み。すでに統合売上に含まれる",
+          "value": 11,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm",
+            "locator": "印刷頁117、Combined Company SynergiesのFY2031説明",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "combined",
+          "entity": "Marvell・Lumentum",
+          "metric": "売上高",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "統合効果を含むMarvell経営陣の取引評価用試算"
+        },
+        {
+          "id": "standalone",
+          "entity": "Marvell",
+          "metric": "売上高",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "Lumentum買収を含まないMarvell経営陣の取引評価用試算"
+        },
+        {
+          "id": "synergies",
+          "entity": "Marvell・Lumentum",
+          "metric": "統合効果による追加売上",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "統合による市場シェア拡大などによる上積み。すでに統合売上に含まれる"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "spread",
+          "operation": "difference",
+          "inputs": [
+            "combined",
+            "standalone"
+          ],
+          "definition": "統合とMarvell単独の差",
+          "precision": 1,
+          "value": 35.7
+        },
+        {
+          "id": "lumentum",
+          "operation": "difference",
+          "inputs": [
+            "spread",
+            "synergies"
+          ],
+          "definition": "Marvell年度換算の買収先の基礎売上に相当する残差。別掲資料の約250億ドルと整合",
+          "precision": 1,
+          "value": 24.7
+        },
+        {
+          "id": "pct",
+          "operation": "ratio-percent",
+          "inputs": [
+            "synergies",
+            "spread"
+          ],
+          "definition": "増加額に占める上積み",
+          "precision": 1,
+          "value": 30.8
+        }
+      ]
+    },
+    {
+      "id": "operating-synergies",
+      "question": "2031年度に営業利益を押し上げる内訳は何か。",
+      "definition": "調整後営業利益の増分。追加売上の粗利益と原価削減・営業費用抑制を含む。",
+      "status": "ready",
+      "claim": "2031年度の統合効果として、会社は調整後営業利益を約100億ドル押し上げると試算した。",
+      "observations": [
+        {
+          "id": "operating",
+          "entity": "Marvell・Lumentum",
+          "metric": "統合効果による追加調整後営業利益",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "追加売上の粗利益、コスト相乗効果および営業費用抑制を含む",
+          "value": 10,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm",
+            "locator": "印刷頁117、Combined Company SynergiesのFY2031説明",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "added-sales",
+          "entity": "Marvell・Lumentum",
+          "metric": "統合効果による追加売上",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "市場シェア拡大などによる上積み",
+          "value": 11,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm",
+            "locator": "印刷頁117、同じ段落のincremental Revenue",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "operating",
+          "entity": "Marvell・Lumentum",
+          "metric": "統合効果による追加調整後営業利益",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "追加売上の粗利益、コスト相乗効果および営業費用抑制を含む"
+        },
+        {
+          "id": "added-sales",
+          "entity": "Marvell・Lumentum",
+          "metric": "統合効果による追加売上",
+          "periodStart": "2030-02-03",
+          "periodEnd": "2031-02-01",
+          "unit": "十億米ドル",
+          "basis": "company-forecast",
+          "definition": "市場シェア拡大などによる上積み"
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "eps-sensitivity",
+      "question": "2029年度の調整後EPS差は、他条件一定で税引前利益10億ドル下振れにどの程度敏感か。",
+      "definition": "会社スライドの丸められた比較。本文の0.61は独自算術（1×0.85÷1.4=0.607142...）。税率・株数・その他条件一定で、買収効果の識別や会社予測ではない。",
+      "status": "ready",
+      "claim": "単独で約13ドル、統合後で約14ドル",
+      "observations": [
+        {
+          "id": "alone-eps",
+          "entity": "Marvell",
+          "metric": "調整後EPS",
+          "periodStart": "2028-01-30",
+          "periodEnd": "2029-02-03",
+          "unit": "米ドル/株",
+          "basis": "company-forecast",
+          "definition": "Marvell単独の丸め値",
+          "value": 13,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133394/tm2630233d5_425.htm",
+            "locator": "8枚目FY29EのMarvell standalone",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "combined-eps",
+          "entity": "Marvell・Lumentum",
+          "metric": "調整後EPS",
+          "periodStart": "2028-01-30",
+          "periodEnd": "2029-02-03",
+          "unit": "米ドル/株",
+          "basis": "company-forecast",
+          "definition": "相乗効果を含む統合後、2027年末までの成立を仮定した丸め値",
+          "value": 14,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133394/tm2630233d5_425.htm",
+            "locator": "8枚目FY29EのPro formaと脚注1",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "shares",
+          "entity": "Marvell・Lumentum",
+          "metric": "仮定株数",
+          "periodStart": "2028-01-30",
+          "periodEnd": "2029-02-03",
+          "unit": "十億株",
+          "basis": "company-forecast",
+          "definition": "統合後株数を固定する感応度の入力",
+          "value": 1.4,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133394/tm2630233d5_425.htm",
+            "locator": "8枚目脚注のpro forma share count",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "tax",
+          "entity": "Marvell・Lumentum",
+          "metric": "仮定税率",
+          "periodStart": "2028-01-30",
+          "periodEnd": "2029-02-03",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "税引前利益の変動に適用する会社試算の税率",
+          "value": 15,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133394/tm2630233d5_425.htm",
+            "locator": "8枚目脚注のtax rate",
+            "publishedOn": "2026-12-01",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "alone-eps",
+          "entity": "Marvell",
+          "metric": "調整後EPS",
+          "periodStart": "2028-01-30",
+          "periodEnd": "2029-02-03",
+          "unit": "米ドル/株",
+          "basis": "company-forecast",
+          "definition": "Marvell単独の丸め値"
+        },
+        {
+          "id": "combined-eps",
+          "entity": "Marvell・Lumentum",
+          "metric": "調整後EPS",
+          "periodStart": "2028-01-30",
+          "periodEnd": "2029-02-03",
+          "unit": "米ドル/株",
+          "basis": "company-forecast",
+          "definition": "相乗効果を含む統合後、2027年末までの成立を仮定した丸め値"
+        },
+        {
+          "id": "shares",
+          "entity": "Marvell・Lumentum",
+          "metric": "仮定株数",
+          "periodStart": "2028-01-30",
+          "periodEnd": "2029-02-03",
+          "unit": "十億株",
+          "basis": "company-forecast",
+          "definition": "統合後株数を固定する感応度の入力"
+        },
+        {
+          "id": "tax",
+          "entity": "Marvell・Lumentum",
+          "metric": "仮定税率",
+          "periodStart": "2028-01-30",
+          "periodEnd": "2029-02-03",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "税引前利益の変動に適用する会社試算の税率"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "gap",
+          "operation": "difference",
+          "inputs": [
+            "combined-eps",
+            "alone-eps"
+          ],
+          "definition": "丸められた会社試算のEPS差",
+          "precision": 0,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

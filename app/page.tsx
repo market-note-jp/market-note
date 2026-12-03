@@ -12,6 +12,15 @@ const legacyArticles = [
 {
   "kind": "論点解説",
   "theme": "市場テーマ",
+  "date": "2026-12-03 19:26",
+  "title": "Marvell・Lumentum統合、売上差357億ドルのうち相乗効果は110億ドル",
+  "excerpt": "SEC提出書類から、MarvellとLumentumの統合後の売上を単独事業と相乗効果に分け、1株当たり利益の試算も点検する。",
+  "href": "/articles/theme-marvell-lumentum-merger-synergies-2026-12-03",
+  "dateTime": "2026-12-03T19:26:06+09:00"
+},
+{
+  "kind": "論点解説",
+  "theme": "市場テーマ",
   "date": "2026-12-02 19:30",
   "title": "生成AIを使う企業、文書の補助は86.3％。顧客対応の自動化は5.3％",
   "excerpt": "JILPTの2026年調査で、企業が生成AIを使う場面と、事務職の人員見通しを分けて検証。導入率では分からない利益・労働時間の測り方も整理する。",
