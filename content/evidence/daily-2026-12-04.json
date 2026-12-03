@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "articleSlug": "daily-2026-12-04",
+  "articleSha256": "5880d78d38b873c6b961c20c994ecc21b6a42d6707eb7cf17da5b10a8ab9eaa9",
+  "checkedAt": "2026-12-04T06:28:00+09:00",
+  "informationCutoff": "2026-12-04T06:27:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "最終記事の見出し・結論・5件全本文・分析・次の注目点・全出典・免責を実読して原資料と照合。取得前に内田洋行の売上/営業利益4入力、ISM総合指数の前月/当月/境目3入力、失業保険の当週/改定前週2入力を計画し全9入力を取得した。内田洋行PDF1ページの同一定義4値、PDF9ページの両期間、PDF4ページGIGA反動・高収益ICT大型案件・オフィス案件を確認。ISM原文PDF1ページのServices at a Glance行と50境目を確認し、12か月平均と同値の10月値を取り違えていない。DOL原文PDF1ページは前週191,000に改定と明記。二次報道の189,000との記載と相違するため原文の191,000を採用し、APの失業保険記事は出典にしない。米株はAPの12月3日21:20UTC引け後報道を確認し、方向だけを採用。Nvidiaは上院掲載の提出証言PDF全3ページと公聴会ページを読み、会社側の説明と当局認定・口頭質疑を混同しない。人物の私生活等、株価への因果が検証できない詳細は転載しない。企業間数値比較・FCF・市場予想比較・週間騰落率は記事にない。",
+  "comparisons": [
+    {
+      "id": "uchida",
+      "question": "同じ第1四半期の売上と営業利益は前年同期とどう異なるか",
+      "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "sales-prior",
+          "entity": "内田洋行（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-07-21",
+          "periodEnd": "2025-10-20",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。"
+        },
+        {
+          "id": "sales-now",
+          "entity": "内田洋行（連結）",
+          "metric": "売上高",
+          "periodStart": "2026-07-21",
+          "periodEnd": "2026-10-20",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。"
+        },
+        {
+          "id": "op-prior",
+          "entity": "内田洋行（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-07-21",
+          "periodEnd": "2025-10-20",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。"
+        },
+        {
+          "id": "op-now",
+          "entity": "内田洋行（連結）",
+          "metric": "営業利益",
+          "periodStart": "2026-07-21",
+          "periodEnd": "2026-10-20",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "sales-prior",
+          "entity": "内田洋行（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-07-21",
+          "periodEnd": "2025-10-20",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。",
+          "value": 80116,
+          "source": {
+            "url": "https://azcms.ir-service.net/DATA/8057/ir/140120261203591159.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "1.(1)連結経営成績(累計)・2027年7月期/2026年7月期第1四半期、売上高・営業利益。期間はPDF9ページも確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-now",
+          "entity": "内田洋行（連結）",
+          "metric": "売上高",
+          "periodStart": "2026-07-21",
+          "periodEnd": "2026-10-20",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。",
+          "value": 72066,
+          "source": {
+            "url": "https://azcms.ir-service.net/DATA/8057/ir/140120261203591159.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "1.(1)連結経営成績(累計)・2027年7月期/2026年7月期第1四半期、売上高・営業利益。期間はPDF9ページも確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-prior",
+          "entity": "内田洋行（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-07-21",
+          "periodEnd": "2025-10-20",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。",
+          "value": 3008,
+          "source": {
+            "url": "https://azcms.ir-service.net/DATA/8057/ir/140120261203591159.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "1.(1)連結経営成績(累計)・2027年7月期/2026年7月期第1四半期、売上高・営業利益。期間はPDF9ページも確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-now",
+          "entity": "内田洋行（連結）",
+          "metric": "営業利益",
+          "periodStart": "2026-07-21",
+          "periodEnd": "2026-10-20",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-07-21〜10-20、前年2025-07-21〜10-20、百万円未満切捨て。通期予想ではない。",
+          "value": 3174,
+          "source": {
+            "url": "https://azcms.ir-service.net/DATA/8057/ir/140120261203591159.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "1.(1)連結経営成績(累計)・2027年7月期/2026年7月期第1四半期、売上高・営業利益。期間はPDF9ページも確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "内田洋行の2027年7月期第1四半期は、売上高72,066百万円、営業利益3,174百万円だった。前年同期は売上高80,116百万円、営業利益3,008百万円。日本基準・連結実績で、当期は2026年7月21日〜10月20日、前年は2025年7月21日〜10月20日、百万円未満切捨ての公表値。売上減と営業増益が併存した。",
+      "calculations": []
+    },
+    {
+      "id": "ism",
+      "question": "総合PMIは前月と拡大縮小の境目に対してどうか",
+      "definition": "ISMサービス業総合PMI、同じ2026年12月3日公表版の拡散指数、原表％表記。50は方法上の拡大縮小の境目であり、経済成長率や予想ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "oct",
+          "entity": "米ISMサービス業調査",
+          "metric": "Services PMI",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISMサービス業総合PMI、同じ2026年12月3日公表版の拡散指数、原表％表記。50は方法上の拡大縮小の境目であり、経済成長率や予想ではない。"
+        },
+        {
+          "id": "nov",
+          "entity": "米ISMサービス業調査",
+          "metric": "Services PMI",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISMサービス業総合PMI、同じ2026年12月3日公表版の拡散指数、原表％表記。50は方法上の拡大縮小の境目であり、経済成長率や予想ではない。"
+        },
+        {
+          "id": "boundary",
+          "entity": "米ISMサービス業調査",
+          "metric": "方法上のサービス業拡大縮小境目",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISMサービス業総合PMI、同じ2026年12月3日公表版の拡散指数、原表％表記。50は方法上の拡大縮小の境目であり、経済成長率や予想ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "oct",
+          "entity": "米ISMサービス業調査",
+          "metric": "Services PMI",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISMサービス業総合PMI、同じ2026年12月3日公表版の拡散指数、原表％表記。50は方法上の拡大縮小の境目であり、経済成長率や予想ではない。",
+          "value": 54.5,
+          "source": {
+            "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/nmi/wong202611svcs.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "Services at a Glance・Services PMI行・Oct Index",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "nov",
+          "entity": "米ISMサービス業調査",
+          "metric": "Services PMI",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISMサービス業総合PMI、同じ2026年12月3日公表版の拡散指数、原表％表記。50は方法上の拡大縮小の境目であり、経済成長率や予想ではない。",
+          "value": 55.8,
+          "source": {
+            "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/nmi/wong202611svcs.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "Services at a Glance・Services PMI行・Nov Index",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "boundary",
+          "entity": "米ISMサービス業調査",
+          "metric": "方法上のサービス業拡大縮小境目",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "指数ポイント（原表％）",
+          "basis": "actual",
+          "definition": "ISMサービス業総合PMI、同じ2026年12月3日公表版の拡散指数、原表％表記。50は方法上の拡大縮小の境目であり、経済成長率や予想ではない。",
+          "value": 50,
+          "source": {
+            "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/nmi/wong202611svcs.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "本文A reading above 50 .../図注50%=Services Economy Breakeven Line",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "ISMの11月米サービス業PMIは55.8で、10月の54.5から上昇し、サービス業の拡大・縮小の境目50を上回った。同じ12月3日公表資料の総合拡散指数（原表は％表記）で、売上高やGDPの成長率ではない。",
+      "calculations": []
+    },
+    {
+      "id": "claims",
+      "question": "当週速報は改定後前週と比べどうか",
+      "definition": "米国の季節調整済み新規失業保険申請件数。同じ2026年12月3日版の速報当週と改定後前週。件数、週次。継続受給や原数値と区別。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "prior-revised",
+          "entity": "米労働省・米国",
+          "metric": "季節調整済み新規失業保険申請",
+          "periodStart": "2026-11-15",
+          "periodEnd": "2026-11-21",
+          "unit": "件",
+          "basis": "actual",
+          "definition": "米国の季節調整済み新規失業保険申請件数。同じ2026年12月3日版の速報当週と改定後前週。件数、週次。継続受給や原数値と区別。"
+        },
+        {
+          "id": "current-advance",
+          "entity": "米労働省・米国",
+          "metric": "季節調整済み新規失業保険申請",
+          "periodStart": "2026-11-22",
+          "periodEnd": "2026-11-28",
+          "unit": "件",
+          "basis": "actual",
+          "definition": "米国の季節調整済み新規失業保険申請件数。同じ2026年12月3日版の速報当週と改定後前週。件数、週次。継続受給や原数値と区別。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "prior-revised",
+          "entity": "米労働省・米国",
+          "metric": "季節調整済み新規失業保険申請",
+          "periodStart": "2026-11-15",
+          "periodEnd": "2026-11-21",
+          "unit": "件",
+          "basis": "actual",
+          "definition": "米国の季節調整済み新規失業保険申請件数。同じ2026年12月3日版の速報当週と改定後前週。件数、週次。継続受給や原数値と区別。",
+          "value": 191000,
+          "source": {
+            "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "SEASONALLY ADJUSTED DATA冒頭・previous week's level ... revised ... to 191,000",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "current-advance",
+          "entity": "米労働省・米国",
+          "metric": "季節調整済み新規失業保険申請",
+          "periodStart": "2026-11-22",
+          "periodEnd": "2026-11-28",
+          "unit": "件",
+          "basis": "actual",
+          "definition": "米国の季節調整済み新規失業保険申請件数。同じ2026年12月3日版の速報当週と改定後前週。件数、週次。継続受給や原数値と区別。",
+          "value": 181000,
+          "source": {
+            "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+            "publishedOn": "2026-12-03",
+            "locator": "SEASONALLY ADJUSTED DATA冒頭・week ending November 28・advance 181,000",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "米労働省の12月3日公表資料では、11月28日終了週の季節調整済み新規失業保険申請件数は速報181,000件。前週の11月21日終了週は191,000件に改定されており、同じ公表版の改定後前週値を下回った。原数値、継続受給件数、雇用者の増減人数とは区別する。",
+      "calculations": []
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407",
+      "publishedOn": "2026-12-03",
+      "locator": "How major US stock indexes fared Thursday 12/3/2026冒頭・On Thursday",
+      "checked": "S&P/Nasdaq上昇、Dow下落とNvidiaの不安定な値動き。日中値・騰落率・年初来比較は採用せず。"
+    },
+    {
+      "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+      "publishedOn": "2026-12-03",
+      "pdfPage": 2,
+      "locator": "Statement of Jensen Huang・輸出管理体制と監督、Fleet Intelligence",
+      "checked": "会社側の順守・体制の説明。PDF1〜3ページ全読、証言と当局認定を分ける。"
+    },
+    {
+      "url": "https://azcms.ir-service.net/DATA/8057/ir/140120261203591159.pdf",
+      "publishedOn": "2026-12-03",
+      "pdfPage": 4,
+      "locator": "1.(1)当四半期の経営成績の概況",
+      "checked": "前年GIGA端末需要反動、高収益ICT案件とオフィス案件の会社説明。"
+    }
+  ]
+}
