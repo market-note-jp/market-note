@@ -1,0 +1,1573 @@
+{
+  "version": 1,
+  "articleSlug": "company-kroger-results-2026-12-04",
+  "articleSha256": "0ecf4269e9804e16e5859577eb86164523dd000912fd88aa695deda99562ecd4",
+  "checkedAt": "2026-12-04T19:12:35+09:00",
+  "informationCutoff": "2026-12-04T19:12:35+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "SEC提出原表と会社IRを照合。四半期・累計・会社通期見通しを分離。EPSは公表値を基準とし、株数一定の単純試算や設備支出差引きを本誌計算として区分。株価は引けの時点と根拠を確認。",
+  "comparisons": [
+    {
+      "id": "eps-growth",
+      "question": "会社調整後の希薄化後EPS、純利益と株数の前年比",
+      "definition": "会社調整後の希薄化後EPS、純利益と株数の前年比",
+      "status": "ready",
+      "claim": "一方、調整後純利益は約4.7％増。",
+      "requiredInputs": [
+        {
+          "id": "eps-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "米ドル／株",
+          "basis": "actual",
+          "definition": "調整後希薄化後EPS"
+        },
+        {
+          "id": "eps-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "米ドル／株",
+          "basis": "actual",
+          "definition": "調整後希薄化後EPS"
+        },
+        {
+          "id": "ni-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益"
+        },
+        {
+          "id": "ni-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益"
+        },
+        {
+          "id": "shares-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数"
+        },
+        {
+          "id": "shares-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数"
+        }
+      ],
+      "observations": [
+        {
+          "id": "eps-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "米ドル／株",
+          "basis": "actual",
+          "definition": "調整後希薄化後EPS",
+          "value": 1.05,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "eps-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "米ドル／株",
+          "basis": "actual",
+          "definition": "調整後希薄化後EPS",
+          "value": 1.23,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ni-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益",
+          "value": 697,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ni-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益",
+          "value": 730,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "shares-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数",
+          "value": 658,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "shares-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数",
+          "value": 591,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・当期",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "eps-growth",
+          "operation": "growth-percent",
+          "inputs": [
+            "eps-current",
+            "eps-prior"
+          ],
+          "definition": "公表EPSの前年比",
+          "precision": 1,
+          "value": 17.1
+        },
+        {
+          "id": "ni-growth",
+          "operation": "growth-percent",
+          "inputs": [
+            "ni-current",
+            "ni-prior"
+          ],
+          "definition": "調整後純利益の前年比",
+          "precision": 1,
+          "value": 4.7
+        },
+        {
+          "id": "shares-growth",
+          "operation": "growth-percent",
+          "inputs": [
+            "shares-current",
+            "shares-prior"
+          ],
+          "definition": "希薄化後平均株数の前年比",
+          "precision": 1,
+          "value": -10.2
+        }
+      ]
+    },
+    {
+      "id": "ytd-eps",
+      "question": "第3四半期累計の調整後純利益と調整後希薄化後EPS",
+      "definition": "第3四半期累計の調整後純利益と調整後希薄化後EPS",
+      "status": "ready",
+      "claim": "調整後純利益は2,387百万ドルから2,377百万ドルへわずかに減ったが、調整後EPSは3.58ドルから3.90ドルへ増えた。",
+      "requiredInputs": [
+        {
+          "id": "ni-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益"
+        },
+        {
+          "id": "ni-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益"
+        },
+        {
+          "id": "eps-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "米ドル／株",
+          "basis": "actual",
+          "definition": "調整後希薄化後EPS"
+        },
+        {
+          "id": "eps-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "米ドル／株",
+          "basis": "actual",
+          "definition": "調整後希薄化後EPS"
+        },
+        {
+          "id": "shares-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数"
+        },
+        {
+          "id": "shares-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数"
+        }
+      ],
+      "observations": [
+        {
+          "id": "ni-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益",
+          "value": 2387,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・累計・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ni-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益",
+          "value": 2377,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・累計・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "eps-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "米ドル／株",
+          "basis": "actual",
+          "definition": "調整後希薄化後EPS",
+          "value": 3.58,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・累計・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "eps-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "米ドル／株",
+          "basis": "actual",
+          "definition": "調整後希薄化後EPS",
+          "value": 3.9,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・累計・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "shares-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数",
+          "value": 662,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・累計・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "shares-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数",
+          "value": 606,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6・累計・当期",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "eps-fixed",
+      "question": "当期調整後純利益を前年の調整後希薄化株数で割る算術",
+      "definition": "当期調整後純利益を前年の調整後希薄化株数で割る算術",
+      "status": "ready",
+      "claim": "調整後純利益を当期の730百万ドル、株数を前年同期の658百万株に固定して割ると、1株約1.11ドル。",
+      "requiredInputs": [
+        {
+          "id": "ni",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益"
+        },
+        {
+          "id": "shares",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数"
+        }
+      ],
+      "observations": [
+        {
+          "id": "ni",
+          "entity": "The Kroger Co.",
+          "metric": "調整後親会社帰属純利益",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後親会社帰属純利益",
+          "value": 730,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "shares",
+          "entity": "The Kroger Co.",
+          "metric": "調整後EPS用希薄化後平均株数",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万株",
+          "basis": "actual",
+          "definition": "調整後EPS用希薄化後平均株数",
+          "value": 658,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表6",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "op-bridge",
+      "question": "GAAP営業利益と会社の調整後FIFO営業利益の前年比",
+      "definition": "GAAP営業利益と会社の調整後FIFO営業利益の前年比",
+      "status": "ready",
+      "claim": "調整後FIFO営業利益 | 1,089 | 1,121",
+      "requiredInputs": [
+        {
+          "id": "gaap-prior",
+          "entity": "The Kroger Co.",
+          "metric": "GAAP営業利益",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業利益"
+        },
+        {
+          "id": "gaap-current",
+          "entity": "The Kroger Co.",
+          "metric": "GAAP営業利益",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業利益"
+        },
+        {
+          "id": "fifo-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後FIFO営業利益"
+        },
+        {
+          "id": "fifo-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後FIFO営業利益"
+        },
+        {
+          "id": "charges",
+          "entity": "The Kroger Co.",
+          "metric": "物流網の減損・関連費用",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "物流網の減損・関連費用"
+        }
+      ],
+      "observations": [
+        {
+          "id": "gaap-prior",
+          "entity": "The Kroger Co.",
+          "metric": "GAAP営業利益",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業利益",
+          "value": -1541,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表7・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "gaap-current",
+          "entity": "The Kroger Co.",
+          "metric": "GAAP営業利益",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業利益",
+          "value": 996,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表7・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "fifo-prior",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後FIFO営業利益",
+          "value": 1089,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表7・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "fifo-current",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "調整後FIFO営業利益",
+          "value": 1121,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表7・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "charges",
+          "entity": "The Kroger Co.",
+          "metric": "物流網の減損・関連費用",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "物流網の減損・関連費用",
+          "value": 2585,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表7・前年同期",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "fifo-growth",
+          "operation": "growth-percent",
+          "inputs": [
+            "fifo-current",
+            "fifo-prior"
+          ],
+          "definition": "調整後FIFO営業利益の前年比",
+          "precision": 1,
+          "value": 2.9
+        }
+      ]
+    },
+    {
+      "id": "guidance",
+      "question": "9月11日と12月3日公表の同年度通期レンジ比較",
+      "definition": "9月11日と12月3日公表の同年度通期レンジ比較",
+      "status": "ready",
+      "claim": "通期の調整後EPS予想は5.10〜5.30ドルから5.20〜5.35ドルに上がった。",
+      "requiredInputs": [
+        {
+          "id": "eps-low-sep",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "米ドル／株",
+          "basis": "company-forecast",
+          "definition": "調整後希薄化後EPS 下限"
+        },
+        {
+          "id": "eps-low-dec",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "米ドル／株",
+          "basis": "company-forecast",
+          "definition": "調整後希薄化後EPS 下限"
+        },
+        {
+          "id": "eps-high-sep",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "米ドル／株",
+          "basis": "company-forecast",
+          "definition": "調整後希薄化後EPS 上限"
+        },
+        {
+          "id": "eps-high-dec",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "米ドル／株",
+          "basis": "company-forecast",
+          "definition": "調整後希薄化後EPS 上限"
+        },
+        {
+          "id": "sales-low-sep",
+          "entity": "The Kroger Co.",
+          "metric": "燃料除く比較可能な売上の伸び 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "燃料除く比較可能な売上の伸び 下限"
+        },
+        {
+          "id": "sales-low-dec",
+          "entity": "The Kroger Co.",
+          "metric": "燃料除く比較可能な売上の伸び 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "燃料除く比較可能な売上の伸び 下限"
+        },
+        {
+          "id": "sales-high-sep",
+          "entity": "The Kroger Co.",
+          "metric": "燃料除く比較可能な売上の伸び 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "燃料除く比較可能な売上の伸び 上限"
+        },
+        {
+          "id": "sales-high-dec",
+          "entity": "The Kroger Co.",
+          "metric": "燃料除く比較可能な売上の伸び 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "燃料除く比較可能な売上の伸び 上限"
+        },
+        {
+          "id": "op-low-sep",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "調整後FIFO営業利益 下限"
+        },
+        {
+          "id": "op-low-dec",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "調整後FIFO営業利益 下限"
+        },
+        {
+          "id": "op-high-sep",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "調整後FIFO営業利益 上限"
+        },
+        {
+          "id": "op-high-dec",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "調整後FIFO営業利益 上限"
+        }
+      ],
+      "observations": [
+        {
+          "id": "eps-low-sep",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "米ドル／株",
+          "basis": "company-forecast",
+          "definition": "調整後希薄化後EPS 下限",
+          "value": 5.1,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・9月11日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "eps-low-dec",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "米ドル／株",
+          "basis": "company-forecast",
+          "definition": "調整後希薄化後EPS 下限",
+          "value": 5.2,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・12月3日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "eps-high-sep",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "米ドル／株",
+          "basis": "company-forecast",
+          "definition": "調整後希薄化後EPS 上限",
+          "value": 5.3,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・9月11日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "eps-high-dec",
+          "entity": "The Kroger Co.",
+          "metric": "調整後希薄化後EPS 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "米ドル／株",
+          "basis": "company-forecast",
+          "definition": "調整後希薄化後EPS 上限",
+          "value": 5.35,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・12月3日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-low-sep",
+          "entity": "The Kroger Co.",
+          "metric": "燃料除く比較可能な売上の伸び 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "燃料除く比較可能な売上の伸び 下限",
+          "value": 0.2,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・9月11日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-low-dec",
+          "entity": "The Kroger Co.",
+          "metric": "燃料除く比較可能な売上の伸び 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "燃料除く比較可能な売上の伸び 下限",
+          "value": 0.2,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・12月3日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-high-sep",
+          "entity": "The Kroger Co.",
+          "metric": "燃料除く比較可能な売上の伸び 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "燃料除く比較可能な売上の伸び 上限",
+          "value": 0.8,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・9月11日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-high-dec",
+          "entity": "The Kroger Co.",
+          "metric": "燃料除く比較可能な売上の伸び 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "燃料除く比較可能な売上の伸び 上限",
+          "value": 0.8,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・12月3日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-low-sep",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "調整後FIFO営業利益 下限",
+          "value": 5000,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・9月11日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-low-dec",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益 下限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "調整後FIFO営業利益 下限",
+          "value": 5000,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・12月3日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-high-sep",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "調整後FIFO営業利益 上限",
+          "value": 5200,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・9月11日時点",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-high-dec",
+          "entity": "The Kroger Co.",
+          "metric": "調整後FIFO営業利益 上限",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2027-01-30",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "調整後FIFO営業利益 上限",
+          "value": 5200,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "通期見通し表・12月3日時点",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "inventory",
+      "question": "在庫会計のLIFO費用（負値は費用戻入）",
+      "definition": "在庫会計のLIFO費用（負値は費用戻入）",
+      "status": "ready",
+      "claim": "今四半期のLIFO費用は前年同期の44百万ドルからマイナス3百万ドルへ転じた。",
+      "requiredInputs": [
+        {
+          "id": "prior",
+          "entity": "The Kroger Co.",
+          "metric": "LIFO費用",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "LIFO費用"
+        },
+        {
+          "id": "current",
+          "entity": "The Kroger Co.",
+          "metric": "LIFO費用",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "LIFO費用"
+        }
+      ],
+      "observations": [
+        {
+          "id": "prior",
+          "entity": "The Kroger Co.",
+          "metric": "LIFO費用",
+          "periodStart": "2025-08-17",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "LIFO費用",
+          "value": 44,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表7・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "current",
+          "entity": "The Kroger Co.",
+          "metric": "LIFO費用",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "LIFO費用",
+          "value": -3,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表7・当期",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "sales-reads",
+      "question": "指標の集計対象が異なるネット売上と比較可能売上",
+      "definition": "指標の集計対象が異なるネット売上と比較可能売上",
+      "status": "ready",
+      "claim": "燃料を除く比較可能な売上は0.1％増にとどまり",
+      "requiredInputs": [
+        {
+          "id": "online",
+          "entity": "The Kroger Co.",
+          "metric": "調整後ネット売上の前年比",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "調整後ネット売上の前年比"
+        },
+        {
+          "id": "id",
+          "entity": "The Kroger Co.",
+          "metric": "燃料を除く比較可能売上の前年比",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "燃料を除く比較可能売上の前年比"
+        }
+      ],
+      "observations": [
+        {
+          "id": "online",
+          "entity": "The Kroger Co.",
+          "metric": "調整後ネット売上の前年比",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "調整後ネット売上の前年比",
+          "value": 16,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "冒頭・調整後eCommerce salesと注記",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "id",
+          "entity": "The Kroger Co.",
+          "metric": "燃料を除く比較可能売上の前年比",
+          "periodStart": "2026-08-16",
+          "periodEnd": "2026-11-07",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "燃料を除く比較可能売上の前年比",
+          "value": 0.1,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表4・会社決算要約",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "cash",
+      "question": "営業CFからリース買い取りを含む設備取得支出を引く本誌試算と還元支出",
+      "definition": "営業CFからリース買い取りを含む設備取得支出を引く本誌試算と還元支出",
+      "status": "ready",
+      "claim": "設備取得後に残った現金は、前年同期の1,749百万ドルから595百万ドルに減った。",
+      "requiredInputs": [
+        {
+          "id": "ocf-prior",
+          "entity": "The Kroger Co.",
+          "metric": "営業キャッシュフロー",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "営業キャッシュフロー"
+        },
+        {
+          "id": "ocf-current",
+          "entity": "The Kroger Co.",
+          "metric": "営業キャッシュフロー",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "営業キャッシュフロー"
+        },
+        {
+          "id": "cap-prior",
+          "entity": "The Kroger Co.",
+          "metric": "設備取得支出",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備取得支出"
+        },
+        {
+          "id": "cap-current",
+          "entity": "The Kroger Co.",
+          "metric": "設備取得支出",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備取得支出"
+        },
+        {
+          "id": "div-prior",
+          "entity": "The Kroger Co.",
+          "metric": "配当支払額",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "配当支払額"
+        },
+        {
+          "id": "div-current",
+          "entity": "The Kroger Co.",
+          "metric": "配当支払額",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "配当支払額"
+        },
+        {
+          "id": "repo-prior",
+          "entity": "The Kroger Co.",
+          "metric": "自己株取得支払額",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "自己株取得支払額"
+        },
+        {
+          "id": "repo-current",
+          "entity": "The Kroger Co.",
+          "metric": "自己株取得支払額",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "自己株取得支払額"
+        },
+        {
+          "id": "ar-prior",
+          "entity": "The Kroger Co.",
+          "metric": "売掛金によるキャッシュフロー影響",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "売掛金によるキャッシュフロー影響"
+        },
+        {
+          "id": "ar-current",
+          "entity": "The Kroger Co.",
+          "metric": "売掛金によるキャッシュフロー影響",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "売掛金によるキャッシュフロー影響"
+        },
+        {
+          "id": "inv-prior",
+          "entity": "The Kroger Co.",
+          "metric": "在庫によるキャッシュフロー影響",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "在庫によるキャッシュフロー影響"
+        },
+        {
+          "id": "inv-current",
+          "entity": "The Kroger Co.",
+          "metric": "在庫によるキャッシュフロー影響",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "在庫によるキャッシュフロー影響"
+        },
+        {
+          "id": "auth",
+          "entity": "The Kroger Co.",
+          "metric": "新規自己株取得の承認枠",
+          "periodStart": "2026-12-03",
+          "periodEnd": "2026-12-03",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "新規自己株取得の承認枠"
+        }
+      ],
+      "observations": [
+        {
+          "id": "ocf-prior",
+          "entity": "The Kroger Co.",
+          "metric": "営業キャッシュフロー",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "営業キャッシュフロー",
+          "value": 4658,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ocf-current",
+          "entity": "The Kroger Co.",
+          "metric": "営業キャッシュフロー",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "営業キャッシュフロー",
+          "value": 4063,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "cap-prior",
+          "entity": "The Kroger Co.",
+          "metric": "設備取得支出",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備取得支出",
+          "value": 2909,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "cap-current",
+          "entity": "The Kroger Co.",
+          "metric": "設備取得支出",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備取得支出",
+          "value": 3468,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "div-prior",
+          "entity": "The Kroger Co.",
+          "metric": "配当支払額",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "配当支払額",
+          "value": 659,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "div-current",
+          "entity": "The Kroger Co.",
+          "metric": "配当支払額",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "配当支払額",
+          "value": 665,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "repo-prior",
+          "entity": "The Kroger Co.",
+          "metric": "自己株取得支払額",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "自己株取得支払額",
+          "value": 941,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "repo-current",
+          "entity": "The Kroger Co.",
+          "metric": "自己株取得支払額",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "自己株取得支払額",
+          "value": 2083,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ar-prior",
+          "entity": "The Kroger Co.",
+          "metric": "売掛金によるキャッシュフロー影響",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "売掛金によるキャッシュフロー影響",
+          "value": -93,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ar-current",
+          "entity": "The Kroger Co.",
+          "metric": "売掛金によるキャッシュフロー影響",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "売掛金によるキャッシュフロー影響",
+          "value": -307,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "inv-prior",
+          "entity": "The Kroger Co.",
+          "metric": "在庫によるキャッシュフロー影響",
+          "periodStart": "2025-02-02",
+          "periodEnd": "2025-11-08",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "在庫によるキャッシュフロー影響",
+          "value": -896,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・前年同期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "inv-current",
+          "entity": "The Kroger Co.",
+          "metric": "在庫によるキャッシュフロー影響",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-11-07",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "在庫によるキャッシュフロー影響",
+          "value": -1087,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "表3・当期",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "auth",
+          "entity": "The Kroger Co.",
+          "metric": "新規自己株取得の承認枠",
+          "periodStart": "2026-12-03",
+          "periodEnd": "2026-12-03",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "新規自己株取得の承認枠",
+          "value": 2000,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+            "publishedOn": "2026-12-03",
+            "locator": "資本配分",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "cash25",
+          "operation": "difference",
+          "inputs": [
+            "ocf-prior",
+            "cap-prior"
+          ],
+          "definition": "営業CF−設備取得支出",
+          "precision": 0,
+          "value": 1749
+        },
+        {
+          "id": "cash26",
+          "operation": "difference",
+          "inputs": [
+            "ocf-current",
+            "cap-current"
+          ],
+          "definition": "営業CF−設備取得支出",
+          "precision": 0,
+          "value": 595
+        },
+        {
+          "id": "returns25",
+          "operation": "sum",
+          "inputs": [
+            "div-prior",
+            "repo-prior"
+          ],
+          "definition": "配当支払と自己株取得支払",
+          "precision": 0,
+          "value": 1600
+        },
+        {
+          "id": "returns26",
+          "operation": "sum",
+          "inputs": [
+            "div-current",
+            "repo-current"
+          ],
+          "definition": "配当支払と自己株取得支払",
+          "precision": 0,
+          "value": 2748
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "question": "現地12月2日・3日の終値、配当なし",
+      "definition": "現地12月2日・3日の終値、配当なし",
+      "status": "ready",
+      "claim": "通常取引終値は67.75ドルで前日比約1.2％高。",
+      "requiredInputs": [
+        {
+          "id": "prior",
+          "entity": "The Kroger Co.",
+          "metric": "通常取引終値",
+          "periodStart": "2026-12-02",
+          "periodEnd": "2026-12-02",
+          "unit": "米ドル／株",
+          "basis": "market",
+          "definition": "通常取引終値"
+        },
+        {
+          "id": "current",
+          "entity": "The Kroger Co.",
+          "metric": "通常取引終値",
+          "periodStart": "2026-12-03",
+          "periodEnd": "2026-12-03",
+          "unit": "米ドル／株",
+          "basis": "market",
+          "definition": "通常取引終値"
+        }
+      ],
+      "observations": [
+        {
+          "id": "prior",
+          "entity": "The Kroger Co.",
+          "metric": "通常取引終値",
+          "periodStart": "2026-12-02",
+          "periodEnd": "2026-12-02",
+          "unit": "米ドル／株",
+          "basis": "market",
+          "definition": "通常取引終値",
+          "value": 66.94,
+          "source": {
+            "url": "https://ir.kroger.com/stock-info/default.aspx",
+            "publishedOn": "2026-12-02",
+            "locator": "12月2日の日次行",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "current",
+          "entity": "The Kroger Co.",
+          "metric": "通常取引終値",
+          "periodStart": "2026-12-03",
+          "periodEnd": "2026-12-03",
+          "unit": "米ドル／株",
+          "basis": "market",
+          "definition": "通常取引終値",
+          "value": 67.75,
+          "source": {
+            "url": "https://www.investing.com/equities/kroger-co-historical-data",
+            "publishedOn": "2026-12-03",
+            "locator": "12月3日の日次行・前日比",
+            "kind": "secondary",
+            "primaryUnavailableReason": "発表当日の公式取引所終値の恒久原表は確認できなかった。引け後のMarketWatch報道と照合。"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "move",
+          "operation": "growth-percent",
+          "inputs": [
+            "current",
+            "prior"
+          ],
+          "definition": "終値の前日比",
+          "precision": 1,
+          "value": 1.2
+        }
+      ]
+    }
+  ]
+}

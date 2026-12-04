@@ -10,6 +10,15 @@ import BreadthHomeCard from "./market-breadth/home-card";
 
 const legacyArticles = [
 {
+  "kind": "企業レポート",
+  "theme": "個別企業",
+  "date": "2026-12-04 19:12",
+  "title": "クローガー決算：調整後EPSは17％増、会社全体の利益と現金はどう動いたか",
+  "excerpt": "米スーパー大手の決算を、調整後純利益・株数・在庫会計・設備投資後の現金に分けて読む。",
+  "href": "/articles/company-kroger-results-2026-12-04",
+  "dateTime": "2026-12-04T19:12:35+09:00"
+},
+{
   "kind": "論点解説",
   "theme": "市場テーマ",
   "date": "2026-12-03 19:26",
