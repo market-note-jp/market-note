@@ -10,6 +10,15 @@ import BreadthHomeCard from "./market-breadth/home-card";
 
 const legacyArticles = [
 {
+  "kind": "週次レポート",
+  "theme": "日米市場",
+  "date": "2026-12-05 08:11",
+  "dateTime": "2026-12-05T08:11:21+09:00",
+  "title": "AI株売りで米株失速、日経は週間高を維持――FOMCと物価を待つ｜11月30日〜12月4日",
+  "excerpt": "日米4指数の11月27日・12月4日終値から週間騰落率を計算。米雇用、NVIDIA関連報道、日銀・Rapidus、金利・為替・原油と翌週のFOMC・CPIを整理する。",
+  "href": "/articles/weekly-2026-11-30"
+},
+{
   "kind": "企業レポート",
   "theme": "個別企業",
   "date": "2026-12-04 19:12",
