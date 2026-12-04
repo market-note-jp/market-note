@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "articleSlug": "daily-2026-12-05",
+  "articleSha256": "7492a3ca664eef6b8f2c1d1df8f9dc30f45104f2656231e365e6de588f2254e8",
+  "checkedAt": "2026-12-05T06:28:00+09:00",
+  "informationCutoff": "2026-12-05T06:27:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "最終記事の見出し、結論、5件全文、分析、注目点、出典、免責を実読し照合。取得前の重要比較計画から、日本駐車場開発売上・営業利益の前年同期4入力を原資料PDF1・14ページで確認し、質的会社説明はPDF4〜5ページで確認。BLS事業所調査前月差は公表本文そのものを確認し記録。世帯調査失業率の前月比較は最終記事から除外、11月4.0％の単独値のみで前月や予想との差を主張しない。OECD原文Editorialを検索で取得した本文で読み、成長率年次比較や金融スプレッド比較は採用せず、AI投資・エネルギー・財政・収益化リスクの定性のみ。APは12月4日21:18UTCの引け後報道の方向のみ、週間騰落率や指数間大小比較は除外。Rapidus12月3日会社原文は目標維持であり、報道された延期を確定事実とせず、顧客契約・量産達成も推測しない。FCF、企業間比較、実績対予想比較、独自率計算は記事にない。12月1〜5日非日曜監査で既刊1〜4日を再利用し、5日のみ追加。",
+  "comparisons": [
+    {
+      "id": "npd",
+      "question": "同一四半期の売上・営業利益が前年同期を上回ったか",
+      "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "sales-prior",
+          "entity": "日本駐車場開発（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。"
+        },
+        {
+          "id": "sales-now",
+          "entity": "日本駐車場開発（連結）",
+          "metric": "売上高",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。"
+        },
+        {
+          "id": "op-prior",
+          "entity": "日本駐車場開発（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。"
+        },
+        {
+          "id": "op-now",
+          "entity": "日本駐車場開発（連結）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "sales-prior",
+          "entity": "日本駐車場開発（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。",
+          "value": 9206,
+          "source": {
+            "url": "https://n-p-d.co.jp/wp-content/uploads/2026/12/tanshin_202612.pdf",
+            "publishedOn": "2026-12-04",
+            "locator": "1.(1)連結経営成績(累計)の売上高・営業利益、2027/2026年7月期第1四半期。PDF14ページの損益計算書で両期間と値も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-now",
+          "entity": "日本駐車場開発（連結）",
+          "metric": "売上高",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。",
+          "value": 10174,
+          "source": {
+            "url": "https://n-p-d.co.jp/wp-content/uploads/2026/12/tanshin_202612.pdf",
+            "publishedOn": "2026-12-04",
+            "locator": "1.(1)連結経営成績(累計)の売上高・営業利益、2027/2026年7月期第1四半期。PDF14ページの損益計算書で両期間と値も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-prior",
+          "entity": "日本駐車場開発（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。",
+          "value": 1928,
+          "source": {
+            "url": "https://n-p-d.co.jp/wp-content/uploads/2026/12/tanshin_202612.pdf",
+            "publishedOn": "2026-12-04",
+            "locator": "1.(1)連結経営成績(累計)の売上高・営業利益、2027/2026年7月期第1四半期。PDF14ページの損益計算書で両期間と値も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-now",
+          "entity": "日本駐車場開発（連結）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結第1四半期累計実績、当期2026-08-01〜10-31、前年2025-08-01〜10-31、日本円百万円未満切捨て。通期予想やセグメント内部売上ではない。",
+          "value": 1965,
+          "source": {
+            "url": "https://n-p-d.co.jp/wp-content/uploads/2026/12/tanshin_202612.pdf",
+            "publishedOn": "2026-12-04",
+            "locator": "1.(1)連結経営成績(累計)の売上高・営業利益、2027/2026年7月期第1四半期。PDF14ページの損益計算書で両期間と値も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "日本駐車場開発の2027年7月期第1四半期は、売上高10,174百万円、営業利益1,965百万円だった。前年同期は売上高9,206百万円、営業利益1,928百万円。日本基準・連結実績で、当期は2026年8月1日〜10月31日、前年は2025年8月1日〜10月31日、金額は日本円・百万円未満切捨て。売上高と営業利益はいずれも前年同期を上回った。",
+      "calculations": []
+    },
+    {
+      "id": "us-payroll-change",
+      "question": "11月非農業雇用の前月変化を正しく扱っているか",
+      "definition": "BLS事業所調査・季節調整済み非農業部門雇用者数の11月前月差、12月4日公表の実績推計。雇用者総数そのもの、世帯調査失業率、市場予想とは異なる。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "nov-change",
+          "entity": "米国・BLS事業所調査",
+          "metric": "非農業部門雇用者数の前月差",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "人",
+          "basis": "actual",
+          "definition": "BLS事業所調査・季節調整済み非農業部門雇用者数の11月前月差、12月4日公表の実績推計。雇用者総数そのもの、世帯調査失業率、市場予想とは異なる。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "nov-change",
+          "entity": "米国・BLS事業所調査",
+          "metric": "非農業部門雇用者数の前月差",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "unit": "人",
+          "basis": "actual",
+          "definition": "BLS事業所調査・季節調整済み非農業部門雇用者数の11月前月差、12月4日公表の実績推計。雇用者総数そのもの、世帯調査失業率、市場予想とは異なる。",
+          "value": -6000,
+          "source": {
+            "url": "https://www.bls.gov/news.release/empsit.htm",
+            "publishedOn": "2026-12-04",
+            "locator": "冒頭およびEstablishment Survey Data・Total nonfarm payroll employment was essentially unchanged in November (-6,000)",
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "米労働統計局（BLS）が12月4日に公表した11月雇用統計では、季節調整済み非農業部門雇用者数の前月からの変化は6,000人減で、BLSはほぼ横ばいと説明した。これは事業所調査による実績推計で、市場予想や民間ADP統計ではない。",
+      "calculations": []
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "publishedOn": "2026-12-04",
+      "locator": "12月4日通常取引終了後の冒頭、AI関連株とTreasury反応",
+      "checked": "主要3指数の下落とAI関連の重荷、利回り低下を確認。率・週間比較は不採用。"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/empsit.htm",
+      "publishedOn": "2026-12-04",
+      "locator": "冒頭・Household Survey Data",
+      "checked": "11月失業率4.0％、世帯調査と事業所調査を区別。失業率前月比較は削除。"
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/editorial-growth-holds-but-with-thinner-buffers_1b0ae3ad.html",
+      "publishedOn": "2026-12-04",
+      "locator": "Editorial冒頭、buffers、AI boom、fiscal risk各段落",
+      "checked": "取得した原文本文を読了、家計貯蓄・在庫・財政余力とAI収益化のリスク。数値比較は採用しない。"
+    },
+    {
+      "url": "https://www.rapidus.inc/news_topics/news-info/20261203-2/",
+      "publishedOn": "2026-12-03",
+      "locator": "量産時期に関する報道について・本文",
+      "checked": "2027年度後半の量産開始目標を引き続き目指す会社説明。個別顧客協議、報道は会社発表でないとの説明。"
+    }
+  ]
+}
