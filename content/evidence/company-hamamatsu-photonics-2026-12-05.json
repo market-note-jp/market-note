@@ -1,0 +1,1336 @@
+{
+  "version": 1,
+  "articleSlug": "company-hamamatsu-photonics-2026-12-05",
+  "articleSha256": "8a3746d29c647db4332fb9b06f79a88a1ebbbe33e9cb32879b1cb47d2b687c4d",
+  "checkedAt": "2026-12-05T19:47:13+09:00",
+  "informationCutoff": "2026-12-05T19:47:13+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "会社の用途別予想と短信原表を別々に照合。用途は利益やAI向け最終用途の内訳ではない。設備投資・増加額・支払額の差は調整できていない。CTは会社予定で採用・製品別採算を未確認。",
+  "comparisons": [
+    {
+      "id": "application-bridge",
+      "question": "公表用途別売上の実績と翌期連結会社予想の比較",
+      "definition": "公表用途別売上の実績と翌期連結会社予想の比較",
+      "status": "ready",
+      "claim": "増収額18,085百万円を連結の増収額26,640百万円で割ると67.9％になる。",
+      "requiredInputs": [
+        {
+          "id": "inspect-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "半導体製造・検査向け売上",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "半導体製造・検査向け売上"
+        },
+        {
+          "id": "inspect-2027",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "半導体製造・検査向け売上",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2027-09-30",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "半導体製造・検査向け売上"
+        },
+        {
+          "id": "failure-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "半導体故障解析装置向け売上",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "半導体故障解析装置向け売上"
+        },
+        {
+          "id": "failure-2027",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "半導体故障解析装置向け売上",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2027-09-30",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "半導体故障解析装置向け売上"
+        },
+        {
+          "id": "medical-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "医用・バイオ向け売上",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "医用・バイオ向け売上"
+        },
+        {
+          "id": "medical-2027",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "医用・バイオ向け売上",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2027-09-30",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "医用・バイオ向け売上"
+        },
+        {
+          "id": "sales-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "連結売上高",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "連結売上高"
+        },
+        {
+          "id": "sales-2027",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "連結売上高",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2027-09-30",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "連結売上高"
+        }
+      ],
+      "observations": [
+        {
+          "id": "inspect-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "半導体製造・検査向け売上",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "半導体製造・検査向け売上",
+          "value": 46950,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=37",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 37ページ・半導体製造・検査向け売上",
+            "pdfPage": 37,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "inspect-2027",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "半導体製造・検査向け売上",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2027-09-30",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "半導体製造・検査向け売上",
+          "value": 61536,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=37",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 37ページ・半導体製造・検査向け売上",
+            "pdfPage": 37,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "failure-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "半導体故障解析装置向け売上",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "半導体故障解析装置向け売上",
+          "value": 13186,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=37",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 37ページ・半導体故障解析装置向け売上",
+            "pdfPage": 37,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "failure-2027",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "半導体故障解析装置向け売上",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2027-09-30",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "半導体故障解析装置向け売上",
+          "value": 16685,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=37",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 37ページ・半導体故障解析装置向け売上",
+            "pdfPage": 37,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "medical-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "医用・バイオ向け売上",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "医用・バイオ向け売上",
+          "value": 65369,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=37",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 37ページ・医用・バイオ向け売上",
+            "pdfPage": 37,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "medical-2027",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "医用・バイオ向け売上",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2027-09-30",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "医用・バイオ向け売上",
+          "value": 65672,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=37",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 37ページ・医用・バイオ向け売上",
+            "pdfPage": 37,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "連結売上高",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "連結売上高",
+          "value": 243360,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=37",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 37ページ・連結売上高",
+            "pdfPage": 37,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-2027",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "連結売上高",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2027-09-30",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "連結売上高",
+          "value": 270000,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=37",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 37ページ・連結売上高",
+            "pdfPage": 37,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "inspect-d",
+          "operation": "difference",
+          "inputs": [
+            "inspect-2027",
+            "inspect-2026"
+          ],
+          "definition": "製造・検査の前年差",
+          "value": 14586,
+          "precision": 0
+        },
+        {
+          "id": "failure-d",
+          "operation": "difference",
+          "inputs": [
+            "failure-2027",
+            "failure-2026"
+          ],
+          "definition": "故障解析の前年差",
+          "value": 3499,
+          "precision": 0
+        },
+        {
+          "id": "combined-26",
+          "operation": "sum",
+          "inputs": [
+            "inspect-2026",
+            "failure-2026"
+          ],
+          "definition": "両用途のFY26合計",
+          "value": 60136,
+          "precision": 0
+        },
+        {
+          "id": "combined-27",
+          "operation": "sum",
+          "inputs": [
+            "inspect-2027",
+            "failure-2027"
+          ],
+          "definition": "両用途のFY27合計",
+          "value": 78221,
+          "precision": 0
+        },
+        {
+          "id": "combined-d",
+          "operation": "difference",
+          "inputs": [
+            "combined-27",
+            "combined-26"
+          ],
+          "definition": "両用途の増収幅",
+          "value": 18085,
+          "precision": 0
+        },
+        {
+          "id": "sales-d",
+          "operation": "difference",
+          "inputs": [
+            "sales-2027",
+            "sales-2026"
+          ],
+          "definition": "連結の増収幅",
+          "value": 26640,
+          "precision": 0
+        },
+        {
+          "id": "share",
+          "operation": "ratio-percent",
+          "inputs": [
+            "combined-d",
+            "sales-d"
+          ],
+          "definition": "連結の増収幅に占める両用途の割合",
+          "value": 67.9,
+          "precision": 1
+        },
+        {
+          "id": "medical-d",
+          "operation": "difference",
+          "inputs": [
+            "medical-2027",
+            "medical-2026"
+          ],
+          "definition": "医用バイオの増収幅",
+          "value": 303,
+          "precision": 0
+        },
+        {
+          "id": "medical-g",
+          "operation": "growth-percent",
+          "inputs": [
+            "medical-2027",
+            "medical-2026"
+          ],
+          "definition": "医用バイオの前年比",
+          "value": 0.46,
+          "precision": 2
+        }
+      ]
+    },
+    {
+      "id": "medical-actual",
+      "question": "業界別売上高表の医用・バイオ公表前年比実績",
+      "definition": "業界別売上高表の医用・バイオ公表前年比実績",
+      "status": "ready",
+      "claim": "医用・バイオは前期に8.6％伸びた。",
+      "requiredInputs": [
+        {
+          "id": "med-yoy",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "医用・バイオ売上高の公表前年比",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "医用・バイオ売上高の公表前年比"
+        }
+      ],
+      "observations": [
+        {
+          "id": "med-yoy",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "医用・バイオ売上高の公表前年比",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "医用・バイオ売上高の公表前年比",
+          "value": 8.6,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=7",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 7ページ・医用・バイオ売上高の公表前年比",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "five-year-history",
+      "question": "連結実績の年度別営業利益率",
+      "definition": "連結実績の年度別営業利益率",
+      "status": "ready",
+      "claim": "営業利益率は前期の7.6％から11.2％へ戻ったが、売上高が今より小さかった2023年9月期の25.6％には届かない。",
+      "requiredInputs": [
+        {
+          "id": "2022sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2021-10-01",
+          "periodEnd": "2022-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "2022op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2021-10-01",
+          "periodEnd": "2022-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "2023sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2022-10-01",
+          "periodEnd": "2023-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "2023op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2022-10-01",
+          "periodEnd": "2023-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "2024sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2023-10-01",
+          "periodEnd": "2024-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "2024op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2023-10-01",
+          "periodEnd": "2024-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "2025sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "2025op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "2026sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "2026op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        }
+      ],
+      "observations": [
+        {
+          "id": "2022sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2021-10-01",
+          "periodEnd": "2022-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 208803,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/quarterly-financial-reports/h_ir_76ren_t.pdf#page=1",
+            "publishedOn": "2023-11-10",
+            "locator": "PDF 1ページ・売上高",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2022op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2021-10-01",
+          "periodEnd": "2022-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 56983,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/quarterly-financial-reports/h_ir_76ren_t.pdf#page=1",
+            "publishedOn": "2023-11-10",
+            "locator": "PDF 1ページ・営業利益",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2023sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2022-10-01",
+          "periodEnd": "2023-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 221445,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/quarterly-financial-reports/h_ir_77ren_t.pdf#page=1",
+            "publishedOn": "2024-11-08",
+            "locator": "PDF 1ページ・売上高",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2023op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2022-10-01",
+          "periodEnd": "2023-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 56676,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/quarterly-financial-reports/h_ir_77ren_t.pdf#page=1",
+            "publishedOn": "2024-11-08",
+            "locator": "PDF 1ページ・営業利益",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2024sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2023-10-01",
+          "periodEnd": "2024-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 203961,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/quarterly-financial-reports/h_ir_77ren_t.pdf#page=1",
+            "publishedOn": "2024-11-08",
+            "locator": "PDF 1ページ・売上高",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2024op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2023-10-01",
+          "periodEnd": "2024-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 32118,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/quarterly-financial-reports/h_ir_77ren_t.pdf#page=1",
+            "publishedOn": "2024-11-08",
+            "locator": "PDF 1ページ・営業利益",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2025sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 212051,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=1",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 1ページ・売上高",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2025op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 16163,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=1",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 1ページ・営業利益",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2026sales",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 243360,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=1",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 1ページ・売上高",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "2026op",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 27181,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=1",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 1ページ・営業利益",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "2022margin",
+          "operation": "ratio-percent",
+          "inputs": [
+            "2022op",
+            "2022sales"
+          ],
+          "definition": "連結営業利益÷連結売上高",
+          "value": 27.3,
+          "precision": 1
+        },
+        {
+          "id": "2023margin",
+          "operation": "ratio-percent",
+          "inputs": [
+            "2023op",
+            "2023sales"
+          ],
+          "definition": "連結営業利益÷連結売上高",
+          "value": 25.6,
+          "precision": 1
+        },
+        {
+          "id": "2024margin",
+          "operation": "ratio-percent",
+          "inputs": [
+            "2024op",
+            "2024sales"
+          ],
+          "definition": "連結営業利益÷連結売上高",
+          "value": 15.7,
+          "precision": 1
+        },
+        {
+          "id": "2025margin",
+          "operation": "ratio-percent",
+          "inputs": [
+            "2025op",
+            "2025sales"
+          ],
+          "definition": "連結営業利益÷連結売上高",
+          "value": 7.6,
+          "precision": 1
+        },
+        {
+          "id": "2026margin",
+          "operation": "ratio-percent",
+          "inputs": [
+            "2026op",
+            "2026sales"
+          ],
+          "definition": "連結営業利益÷連結売上高",
+          "value": 11.2,
+          "precision": 1
+        }
+      ]
+    },
+    {
+      "id": "cash",
+      "question": "CF計算書の営業CFと取得支出・調整項目、会社FCF指標ではない",
+      "definition": "CF計算書の営業CFと取得支出・調整項目、会社FCF指標ではない",
+      "status": "ready",
+      "claim": "2026年9月期は、別に計上された長期前払費用の取得支出6,369百万円も控除すると33,528百万円になる。",
+      "requiredInputs": [
+        {
+          "id": "ocf-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業キャッシュフロー",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業キャッシュフロー"
+        },
+        {
+          "id": "ocf-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業キャッシュフロー",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業キャッシュフロー"
+        },
+        {
+          "id": "tangible-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "有形固定資産取得のための現金支払額",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産取得のための現金支払額"
+        },
+        {
+          "id": "tangible-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "有形固定資産取得のための現金支払額",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産取得のための現金支払額"
+        },
+        {
+          "id": "intangible-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "無形固定資産取得のための現金支払額",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産取得のための現金支払額"
+        },
+        {
+          "id": "intangible-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "無形固定資産取得のための現金支払額",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産取得のための現金支払額"
+        },
+        {
+          "id": "ar-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上債権増減の営業CF寄与",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上債権増減の営業CF寄与"
+        },
+        {
+          "id": "ar-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上債権増減の営業CF寄与",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上債権増減の営業CF寄与"
+        },
+        {
+          "id": "other-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業CF調整項目のその他",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF調整項目のその他"
+        },
+        {
+          "id": "other-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業CF調整項目のその他",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF調整項目のその他"
+        },
+        {
+          "id": "prepay",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "長期前払費用取得のための現金支払額",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "長期前払費用取得のための現金支払額"
+        }
+      ],
+      "observations": [
+        {
+          "id": "ocf-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業キャッシュフロー",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業キャッシュフロー",
+          "value": 37784,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・営業キャッシュフロー",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ocf-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業キャッシュフロー",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業キャッシュフロー",
+          "value": 55378,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・営業キャッシュフロー",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "tangible-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "有形固定資産取得のための現金支払額",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産取得のための現金支払額",
+          "value": 35905,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・有形固定資産取得のための現金支払額",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "tangible-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "有形固定資産取得のための現金支払額",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産取得のための現金支払額",
+          "value": 13773,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・有形固定資産取得のための現金支払額",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "intangible-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "無形固定資産取得のための現金支払額",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産取得のための現金支払額",
+          "value": 1317,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・無形固定資産取得のための現金支払額",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "intangible-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "無形固定資産取得のための現金支払額",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産取得のための現金支払額",
+          "value": 1708,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・無形固定資産取得のための現金支払額",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ar-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上債権増減の営業CF寄与",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上債権増減の営業CF寄与",
+          "value": -53,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・売上債権増減の営業CF寄与",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ar-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "売上債権増減の営業CF寄与",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上債権増減の営業CF寄与",
+          "value": -10706,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・売上債権増減の営業CF寄与",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "other-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業CF調整項目のその他",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF調整項目のその他",
+          "value": -663,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・営業CF調整項目のその他",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "other-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "営業CF調整項目のその他",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF調整項目のその他",
+          "value": 12672,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・営業CF調整項目のその他",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "prepay",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "長期前払費用取得のための現金支払額",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "長期前払費用取得のための現金支払額",
+          "value": 6369,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・長期前払費用取得のための現金支払額",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "acq-2025",
+          "operation": "sum",
+          "inputs": [
+            "tangible-2025",
+            "intangible-2025"
+          ],
+          "definition": "取得支出合計",
+          "value": 37222,
+          "precision": 0
+        },
+        {
+          "id": "rest-2025",
+          "operation": "difference",
+          "inputs": [
+            "ocf-2025",
+            "acq-2025"
+          ],
+          "definition": "営業CFから有形無形の取得支出を控除",
+          "value": 562,
+          "precision": 0
+        },
+        {
+          "id": "acq-2026",
+          "operation": "sum",
+          "inputs": [
+            "tangible-2026",
+            "intangible-2026"
+          ],
+          "definition": "取得支出合計",
+          "value": 15481,
+          "precision": 0
+        },
+        {
+          "id": "rest-2026",
+          "operation": "difference",
+          "inputs": [
+            "ocf-2026",
+            "acq-2026"
+          ],
+          "definition": "営業CFから有形無形の取得支出を控除",
+          "value": 39897,
+          "precision": 0
+        },
+        {
+          "id": "rest-prepay",
+          "operation": "difference",
+          "inputs": [
+            "rest-2026",
+            "prepay"
+          ],
+          "definition": "長期前払も控除した残額",
+          "value": 33528,
+          "precision": 0
+        },
+        {
+          "id": "ocf-d",
+          "operation": "difference",
+          "inputs": [
+            "ocf-2026",
+            "ocf-2025"
+          ],
+          "definition": "営業CFの前年差",
+          "value": 17594,
+          "precision": 0
+        },
+        {
+          "id": "ar-d",
+          "operation": "difference",
+          "inputs": [
+            "ar-2026",
+            "ar-2025"
+          ],
+          "definition": "売上債権によるCF寄与の前年差",
+          "value": -10653,
+          "precision": 0
+        },
+        {
+          "id": "other-d",
+          "operation": "difference",
+          "inputs": [
+            "other-2026",
+            "other-2025"
+          ],
+          "definition": "その他のCF寄与の前年差",
+          "value": 13335,
+          "precision": 0
+        }
+      ]
+    },
+    {
+      "id": "capex-basis",
+      "question": "設備投資、資産の増加額、取得支出、リース残高は別指標",
+      "definition": "設備投資、資産の増加額、取得支出、リース残高は別指標",
+      "status": "ready",
+      "claim": "説明資料の設備投資は32,897百万円、セグメント注記の有形・無形固定資産の増加額は26,511百万円、CF計算書の取得支出は15,481百万円だ。",
+      "requiredInputs": [
+        {
+          "id": "capex",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "会社説明資料の設備投資",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "会社説明資料の設備投資"
+        },
+        {
+          "id": "additions",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "セグメント注記の有形および無形固定資産の増加額",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント注記の有形および無形固定資産の増加額"
+        },
+        {
+          "id": "tangible",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "有形固定資産取得支出",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産取得支出"
+        },
+        {
+          "id": "intangible",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "無形固定資産取得支出",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産取得支出"
+        },
+        {
+          "id": "lease-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "貸借対照表のリース資産純額（期末）",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "貸借対照表のリース資産純額（期末）"
+        },
+        {
+          "id": "lease-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "貸借対照表のリース資産純額（期末）",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "貸借対照表のリース資産純額（期末）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "capex",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "会社説明資料の設備投資",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "会社説明資料の設備投資",
+          "value": 32897,
+          "source": {
+            "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/results-briefing/h_ir_261110_se.pdf#page=36",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 36ページ・会社説明資料の設備投資",
+            "pdfPage": 36,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "additions",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "セグメント注記の有形および無形固定資産の増加額",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント注記の有形および無形固定資産の増加額",
+          "value": 26511,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=17",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 17ページ・セグメント注記の有形および無形固定資産の増加額",
+            "pdfPage": 17,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "tangible",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "有形固定資産取得支出",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産取得支出",
+          "value": 13773,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・有形固定資産取得支出",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "intangible",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "無形固定資産取得支出",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産取得支出",
+          "value": 1708,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=14",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 14ページ・無形固定資産取得支出",
+            "pdfPage": 14,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "lease-2025",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "貸借対照表のリース資産純額（期末）",
+          "periodStart": "2024-10-01",
+          "periodEnd": "2025-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "貸借対照表のリース資産純額（期末）",
+          "value": 1250,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=7",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 7ページ・貸借対照表のリース資産純額（期末）",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "lease-2026",
+          "entity": "浜松ホトニクス（連結）",
+          "metric": "貸借対照表のリース資産純額（期末）",
+          "periodStart": "2025-10-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "貸借対照表のリース資産純額（期末）",
+          "value": 18065,
+          "source": {
+            "url": "https://www2.jpx.co.jp/disc/69650/140120261109569508.pdf#page=7",
+            "publishedOn": "2026-11-10",
+            "locator": "PDF 7ページ・貸借対照表のリース資産純額（期末）",
+            "pdfPage": 7,
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "cash-capex",
+          "operation": "sum",
+          "inputs": [
+            "tangible",
+            "intangible"
+          ],
+          "definition": "現金支出の合計",
+          "value": 15481,
+          "precision": 0
+        }
+      ]
+    }
+  ]
+}

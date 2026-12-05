@@ -10,6 +10,15 @@ import BreadthHomeCard from "./market-breadth/home-card";
 
 const legacyArticles = [
 {
+  "kind": "企業レポート",
+  "theme": "個別企業",
+  "date": "2026-12-05 19:47",
+  "title": "浜松ホトニクス：増収計画の68％は半導体検査・解析、8インチ新棟は医療用CTから",
+  "excerpt": "半導体製造・検査と故障解析が今期の増収をけん引。医療用CTに振り向ける設備と、利益・現金に変わる条件を分けて読む。",
+  "href": "/articles/company-hamamatsu-photonics-2026-12-05",
+  "dateTime": "2026-12-05T19:47:13+09:00"
+},
+{
   "kind": "週次レポート",
   "theme": "日米市場",
   "date": "2026-12-05 08:11",
