@@ -27,7 +27,7 @@ export function SiteHeader() {
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ children }: { children?: React.ReactNode }) {
   return (
     <footer className="site-footer">
       <div className="site-footer-inner">
@@ -42,6 +42,7 @@ export function SiteFooter() {
         </nav>
       </div>
       <div className="footer-legal"><span>© Market Note</span><span>情報提供を目的とし、投資勧誘・売買推奨は行いません。</span></div>
+      {children}
     </footer>
   );
 }

@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteFooter, SiteHeader } from "./site-chrome";
 import ScrollableTables from "./scrollable-tables";
+import AnalyticsConsent from "./analytics-consent";
 
 const isGitHubPages = process.env.GITHUB_ACTIONS === "true";
 const siteUrl = isGitHubPages
@@ -53,7 +54,7 @@ export default function RootLayout({
       >
         <SiteHeader />
         {children}
-        <SiteFooter />
+        <SiteFooter>{isGitHubPages && <AnalyticsConsent />}</SiteFooter>
         <ScrollableTables />
       </body>
     </html>

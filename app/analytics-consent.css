@@ -1,0 +1,51 @@
+.analytics-settings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  width: min(1200px, calc(100% - 40px));
+  margin-inline: auto;
+  padding: 0 0 18px;
+  color: #eef3f1;
+  font-size: 12px;
+}
+.analytics-settings-link {
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+  min-height: 36px;
+}
+.analytics-notice[hidden] { display: none; }
+.analytics-notice {
+  position: fixed;
+  inset: auto 12px 12px auto;
+  z-index: 80;
+  box-sizing: border-box;
+  width: min(380px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid #b6c8bf;
+  border-radius: 8px;
+  background: #fff;
+  color: #183c30;
+  font-size: 13px;
+  line-height: 1.6;
+  box-shadow: 0 4px 20px #183c3020;
+}
+.analytics-notice p { margin: 0 0 8px; }
+.analytics-notice a { color: #174b3a; text-decoration: underline; }
+.analytics-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.analytics-actions button {
+  flex: 1;
+  min-width: 105px;
+  min-height: 44px;
+  cursor: pointer;
+  background: #fff;
+  color: #174b3a;
+  border: 1px solid #174b3a;
+  border-radius: 5px;
+  font-weight: 600;
+}
+.analytics-settings button:focus-visible, .analytics-notice a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
