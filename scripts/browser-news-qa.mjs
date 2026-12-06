@@ -52,11 +52,13 @@ try {
     }
     return route.continue();
   });
+  // Prevent analytics requests during news QA without introducing a user-facing UI.
+  await context.addInitScript(() => {
+    localStorage.setItem('market-note.analytics-consent.v1', 'denied');
+  });
   const page = await context.newPage();
   await page.clock.install({ time: new Date(currentTime) });
   page.on('pageerror', error => report.errors.push(error.message));
-  await page.goto(base + 'news/', { waitUntil: 'networkidle' });
-  await page.getByRole('button', { name: '同意しない', exact: true }).click();
 
   for (const width of [320, 390, 768, 1081, 1240, 1440]) {
     await page.setViewportSize({ width, height: 1000 });
