@@ -34,14 +34,22 @@ test('source data is bounded and rights-documented; status digest is exact',asyn
  assert.equal(status.generatedAt,feed.generatedAt);
 });
 
-test('each company page exists and has a financial-analysis route',async()=>{
+test('each company page links directly to its filtered news',async()=>{
  const companies=JSON.parse(await read('data/news/companies.json'));
  for(const company of companies){
   await access(new URL(`out/companies/${company.code}/index.html`,root));
   const html=await read(`out/companies/${company.code}/index.html`);
   assert.ok(html.includes(company.name),company.code);
-  assert.ok(html.includes('/market-note/company-analysis'),company.code);
+  assert.ok(html.includes(`href="/market-note/news/?q=${company.code}#news-results"`),company.code);
+  assert.doesNotMatch(html, /href="[^"]*\/company-analysis/);
  }
+});
+
+test('the old financial tool URL has a crawlable search link and no analysis form',async()=>{
+ const html=await read('out/company-analysis/index.html');
+ assert.match(html, /href="\/market-note\/news\/"/);
+ assert.match(html, /name="robots" content="noindex/);
+ assert.doesNotMatch(html, /<form\b/);
 });
 
 test('the automatic pipeline is fixture tested and does not mutate main',async()=>{

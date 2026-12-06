@@ -14,7 +14,7 @@ export function verifyRenderedArticle(article, homepage, articleHtml, { requireH
   // Script/metadata strings are not visible homepage content. Semantic
   // verification rejects hidden, extra, missing and reordered article content.
   const visibleHome = homepage.replace(/<(script|style|template)\b[^>]*>[\s\S]*?<\/\1>/gi, "").replace(/<!--[\s\S]*?-->/g, "");
-  assert.match(visibleHome, /<\/header>\s*<main class="site-shell">\s*<section class="market-hero"/, "Homepage must begin with the photo below the header");
+  assert.match(visibleHome, /<\/header>\s*<main class="site-shell">\s*<section class="market-hero"/, "Homepage must begin with the search section below the header");
   if (requireHomepagePlacement) {
     for (const [start, end] of [["latest", "companies"], ["articles", "policy"]]) {
       const begin = visibleHome.indexOf(`id="${start}"`);

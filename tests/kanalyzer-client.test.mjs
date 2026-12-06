@@ -1,10 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { AnalysisForm } from "./kanalyzer-fixture.mjs";
 import { requestAnalysis, ANALYSIS_ENDPOINT } from "../app/company-analysis/analysis-client.mjs";
 
-test("the exported submission-month group explains filing timing and links its guidance accessibly", async () => {
-  const html = await readFile(new URL("../out/company-analysis/index.html", import.meta.url), "utf8");
+test("the archived submission-month group explains filing timing and links its guidance accessibly", async () => {
+  const html = renderToStaticMarkup(createElement(AnalysisForm));
   const group = html.match(/<fieldset\b([^>]*class="month-fieldset"[^>]*)>([\s\S]*?)<\/fieldset>/);
   assert.ok(group, "Submission-month controls must be present");
   assert.match(group[1], /aria-describedby="submission-month-help submission-month-timing"/);

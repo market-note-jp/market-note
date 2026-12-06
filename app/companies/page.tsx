@@ -6,14 +6,14 @@ import { CoverageNote } from '../news/news-components';
 import '../news/news.css';
 
 const title = '企業から探す | Market Note';
-const description = 'Market Noteの登録企業から、関連する独自分析・公式発表と財務分析への入口を探す。';
+const description = 'Market Noteの登録企業から、関連する独自分析・公式発表を探す。';
 export const metadata: Metadata = { title, description, openGraph: { title, description }, twitter: { title, description } };
 
 export default function CompaniesPage() {
   const data = getNewsData();
   return <main id="main-content" className="news-shell news-wrap news-directory">
     <Link className="news-back-link" href="/news"><ArrowLeft size={15} aria-hidden="true" />ニュース探索へ</Link>
-    <p className="kicker">COMPANY DIRECTORY</p><h1>企業から、情報をつなぐ。</h1><p className="news-directory-intro">登録企業{data.companies.length}社の関連記事と独自分析をまとめています。<br />気になる企業を選び、原文や財務分析へ進めます。</p>
+    <h1>企業から探す</h1><p className="news-directory-intro">登録企業{data.companies.length}社の関連記事と独自分析をまとめています。</p>
     <div className="news-directory-grid">{data.companies.map(company => {
       const articles = data.articles.filter(article => article.companyCodes.includes(company.code));
       const reports = articles.filter(article => article.type === 'analysis');

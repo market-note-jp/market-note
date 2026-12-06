@@ -1,9 +1,10 @@
 import Link from "next/link";
 import ArticleArchive from "./article-archive";
-import Image from "next/image";
-import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
 import UpcomingEvents from "./upcoming-events";
-import SectorGraphic from "./components/sector-graphic";
+import { getNewsData } from "../lib/news-data";
+import { filterNews, formatNewsDate } from "../lib/news-search.mjs";
+import "./home.css";
 import { getDailyArticleMetadata } from "../lib/article-content";
 import { withEditorialTitle } from "../lib/article-metadata";
 import BreadthHomeCard from "./market-breadth/home-card";
@@ -2078,70 +2079,106 @@ const legacyArticles = [
 export default function Home() {
   const articles = [...getDailyArticleMetadata(), ...legacyArticles.map(withEditorialTitle)];
   const orderedArticles = [...articles].sort((a, b) => b.date.localeCompare(a.date));
-  const latest = orderedArticles[0];
-  const recent = orderedArticles.slice(1, 6);
-  // Keep the previous publishing day visible while an early daily report is live.
-  // Before 07:00 JST the freshness contract still checks that previous report.
+  const news = getNewsData();
+  const headlines = filterNews(news.articles, news.companies).slice(0, 3);
+  const headlineUrls = new Set(headlines.map((article) => article.url));
+  const otherReports = orderedArticles.filter((article) => !headlineUrls.has(article.href));
+  const recent = otherReports.slice(0, 4);
+  // Both due daily reports must be reachable during the 07:00 JST handover.
   const recentDaily = orderedArticles.filter((article) => article.kind === "日次レポート").slice(0, 2);
   for (const report of recentDaily) {
-    if (report.href !== latest.href && !recent.some((article) => article.href === report.href)) {
+    if (!headlineUrls.has(report.href) && !recent.some((article) => article.href === report.href)) {
       recent.push(report);
     }
   }
   const companies = orderedArticles.filter((article) => article.kind === "企業レポート").slice(0, 5);
-  const assetPrefix = process.env.GITHUB_ACTIONS === "true" ? "/market-note" : "";
+  const newsPath = process.env.GITHUB_ACTIONS === "true" ? "/market-note/news/" : "/news/";
 
   return (
     <main className="site-shell">
       <section className="market-hero" aria-labelledby="home-title" id="main-content">
-        <Image className="hero-photo" src={`${assetPrefix}/market-district-v1.webp`} alt="ガラス張りの高層ビルが並ぶビジネス街のイメージ" fill priority unoptimized sizes="100vw" />
-        <div className="hero-shade" />
-        <div className="hero-content">
-          <p className="hero-eyebrow"><span /> JAPAN & US · MARKET RESEARCH</p>
-          <h1 id="home-title">市場を読む。<br />企業を知る。</h1>
-          <p className="hero-message">日々の市場から、企業の本質へ。<br />公開情報と出典でたどる、リサーチアーカイブ。</p>
-          <div className="hero-actions"><Link className="hero-link" href={latest.href}>最新レポートを読む <ArrowUpRight size={20} aria-hidden="true" /></Link><a className="hero-secondary" href="#companies">企業分析へ <ArrowDown size={16} aria-hidden="true" /></a></div>
-          <div className="hero-bottom"><span>MARKET NOTE</span><span>INDEPENDENT PERSPECTIVES</span></div>
+        <div className="home-search-inner">
+          <h1 id="home-title">企業と市場を調べる</h1>
+          <form className="home-search" role="search" aria-label="ニュース検索" method="get" action={`${newsPath}#news-results`}>
+            <Search size={23} strokeWidth={1.7} aria-hidden="true" />
+            <label className="sr-only" htmlFor="home-query">企業名・証券コード・テーマで検索</label>
+            <input id="home-query" name="q" type="search" placeholder="企業名・証券コード・テーマ" maxLength={300} enterKeyHint="search" />
+            <button type="submit">検索</button>
+          </form>
         </div>
-        <span className="hero-image-label">PERSPECTIVE / 01</span>
-        <span className="hero-caption">都市のビジネス街 / AI生成イメージ</span>
       </section>
 
-      <div className="edition-bar"><div className="content-width">
-        <span><span className="edition-label">LATEST UPDATE</span><time dateTime={latest.dateTime}>{latest.date}</time> JST</span>
-        <span>日本株 / 米国株 / 企業分析</span>
-      </div></div>
+      <div id="latest" className="home-updates">
+        <section className="home-news content-width" aria-labelledby="latest-title">
+          <div className="home-section-heading">
+            <h2 id="latest-title">新着ニュース</h2>
+            <Link className="text-link" href="/news#news-results">ニュース一覧 <ArrowRight size={16} aria-hidden="true" /></Link>
+          </div>
+          <ul className="headline-list">
+            {headlines.map((article) => (
+              <li key={article.id}>
+                <Link href={article.url} prefetch={false}>
+                  <div className="headline-meta">
+                    {article.publishedAt && <time dateTime={article.publishedAt}>{formatNewsDate(article.publishedAt, article.datePrecision)}</time>}
+                    <span>{article.type === "official" ? `公式発表 · ${article.sourceName}` : article.articleKind || "独自分析"}</span>
+                  </div>
+                  <h3>{article.title}</h3>
+                  {article.type === "official" ? <ArrowUpRight size={18} aria-hidden="true" /> : <ArrowRight size={18} aria-hidden="true" />}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <div className="content-width home-secondary">
+          <section aria-labelledby="more-reports-title">
+            <div className="home-section-heading">
+              <h2 id="more-reports-title">そのほかのレポート</h2>
+              <a className="text-link" href="#articles">すべて見る <ArrowRight size={16} aria-hidden="true" /></a>
+            </div>
+            <ul className="home-report-list">
+              {recent.map((article) => (
+                <li key={article.href}>
+                  <Link href={article.href}>
+                    <div className="home-report-meta"><time dateTime={article.dateTime}>{article.date}</time><span>{article.kind}</span></div>
+                    <h3>{article.title}</h3>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+          <UpcomingEvents />
+        </div>
+      </div>
 
       <BreadthHomeCard />
 
-      <section className="latest-section content-width" id="latest" aria-labelledby="latest-title">
-        <div className="section-title-row"><div><p className="kicker">LATEST INSIGHTS</p><h2 id="latest-title">最新レポート</h2></div><a className="text-link" href="#articles">一覧へ <ArrowRight size={18} aria-hidden="true" /></a></div>
-        <div className="news-calendar-layout">
-          <div className="latest-news">
-            <article className="lead-story"><Link href={latest.href}>
-              <div className="story-meta"><span className="latest-tag">LATEST</span><span className="article-kind">{latest.kind}</span><time dateTime={latest.dateTime}>{latest.date}</time></div>
-              <div className="lead-story-content"><div className="lead-date" aria-hidden="true"><span>{latest.date.slice(0, 4)} / {latest.date.slice(5, 7)}</span><strong>{latest.date.slice(8, 10)}</strong><span>DAILY RESEARCH</span></div><div><h3>{latest.title}</h3><p>{latest.excerpt}</p></div></div><span className="text-link">レポートを読む <ArrowUpRight size={19} aria-hidden="true" /></span>
-            </Link></article>
-            <div className="recent-stories">{recent.map((article) => <article key={article.href}><Link href={article.href}><time dateTime={article.dateTime}>{article.date.slice(5, 10).replace("-", ".")}</time><div><span className="article-kind">{article.kind}</span><h3>{article.title}</h3></div><ArrowUpRight size={17} aria-hidden="true" /></Link></article>)}</div>
-          </div>
-          <UpcomingEvents />
+      <section className="home-companies content-width" id="companies" aria-labelledby="companies-title">
+        <div className="home-section-heading">
+          <h2 id="companies-title">企業レポート</h2>
+          <Link className="text-link" href="/companies">企業一覧 <ArrowRight size={16} aria-hidden="true" /></Link>
         </div>
+        <ul className="home-company-list">
+          {companies.map((article) => (
+            <li key={article.href}>
+              <Link href={article.href}>
+                <time dateTime={article.dateTime}>{article.date.slice(0, 10).replaceAll("-", ".")}</time>
+                <h3>{article.title}</h3>
+                <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
-
-      <section className="companies-section" id="companies" aria-labelledby="companies-title"><div className="content-width">
-        <div className="section-title-row"><div><p className="kicker">CORPORATE RESEARCH</p><h2 id="companies-title">企業を知る</h2></div><p>事業・競争力・財務の視点から</p></div>
-        <div className="company-grid">{companies.map((article, index) => <article className="company-story" key={article.href}><Link href={article.href}>
-          <SectorGraphic variant={article.href.includes("kanematsu") ? 3 : article.href.includes("ajinomoto") ? 2 : index} />
-          <div className="company-topline"><span>{String(index + 1).padStart(2, "0")}</span><span>{article.theme}</span><ArrowUpRight size={21} aria-hidden="true" /></div>
-          <h3>{article.title}</h3><p>{article.excerpt}</p><time dateTime={article.dateTime}>{article.date}</time>
-        </Link></article>)}</div>
-      </div></section>
 
       <section className="articles" id="articles" aria-labelledby="articles-title">
-        <div className="section-title-row"><div><p className="kicker">REPORT LIBRARY</p><h2 id="articles-title">すべてのレポート</h2></div><p>{articles.length}件</p></div>
+        <div className="home-section-heading"><h2 id="articles-title">すべてのレポート</h2><span>{articles.length}件</span></div>
         <ArticleArchive articles={orderedArticles} />
       </section>
-      <section className="policy" id="policy"><div><p className="kicker">OUR APPROACH</p><h2>情報の先にある、<br />事業を見つめる。</h2></div><div><p>Market Noteは、日本と米国の市場動向、企業の事業構造と財務を読み解くリサーチアーカイブです。</p><p>公表資料と出典を大切に、日々の変化と長期的な企業の姿を記録します。記事は公開日を付けて保存し、過去の情報も読み返せる形で残します。</p><span className="policy-label">PUBLIC SOURCES. LASTING PERSPECTIVES.</span></div></section>
+      <section className="policy" id="policy" aria-labelledby="policy-title">
+        <h2 id="policy-title">Market Noteについて</h2>
+        <p>Market Noteは、日本と米国の市場動向、企業の事業と業績を、公開資料に基づいて分析しています。各レポートから出典をたどれます。</p>
+      </section>
     </main>
   );
 }

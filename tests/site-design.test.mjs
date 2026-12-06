@@ -23,8 +23,9 @@ test("the homepage exports the masthead, latest reports, company section and arc
   // Static export must not advertise a fixed, expired September event as upcoming.
   assert.ok(html.includes("現在の日付を確認しています"));
   assert.ok(!html.includes("NYSE休場"));
-  assert.ok(html.includes("/market-note/market-district-v1.webp"));
-  assert.equal((html.match(/class="company-story"/g) ?? []).length, 5);
+  const companySection = html.slice(html.indexOf('id="companies"'), html.indexOf('id="articles"'));
+  assert.equal((companySection.match(/<li>/g) ?? []).length, 5);
+  assert.ok(companySection.includes('href="/market-note/companies/"'));
   assert.ok(html.includes("ファナック（6954）企業レポート"));
 });
 
@@ -84,7 +85,7 @@ test("the calendar keeps the sourced schedules and report tables survive the red
   await access(new URL("out/reports/fanuc_calculation_notes_2026-09-22.md", root));
 });
 
-test("the masthead asset is an optimized local WebP", async () => {
+test("the archived masthead image remains available at its original URL", async () => {
   const bytes = await readFile(new URL("public/market-district-v1.webp", root));
   assert.equal(bytes.subarray(0, 4).toString(), "RIFF");
   assert.equal(bytes.subarray(8, 12).toString(), "WEBP");

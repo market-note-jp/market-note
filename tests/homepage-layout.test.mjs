@@ -10,9 +10,14 @@ const cwd = fileURLToPath(root);
 const html = await readFile(new URL("out/index.html", root), "utf8");
 const articles = await loadArticleRegistry();
 
-test("the header is immediately followed by the homepage photo", () => {
+test("the header is immediately followed by the company and topic search", () => {
   assert.match(html, /<\/header>\s*<main class="site-shell">\s*<section class="market-hero"/);
   assert.equal((html.match(/class="market-hero"/g) ?? []).length, 1);
+  const hero = html.slice(html.indexOf('<section class="market-hero"'), html.indexOf('</section>'));
+  assert.match(hero, /<form[^>]*action="\/market-note\/news\/#news-results"[^>]*>/);
+  assert.match(hero, /<input[^>]*name="q"/);
+  assert.match(hero, /<button type="submit">検索<\/button>/);
+  assert.doesNotMatch(hero, /<img\b/);
 });
 
 test("every legacy daily route is still represented in the combined registry", async () => {
