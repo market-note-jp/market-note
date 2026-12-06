@@ -242,31 +242,37 @@ try {
   await page.getByRole('link', { name: 'この企業のニュースを検索' }).click();
   await page.waitForFunction(() => document.querySelector('#news-query')?.value === '285A');
   assert.equal(new URL(page.url()).searchParams.get('q'), '285A');
-  await page.goto(base + 'company-analysis/?company=' + encodeURIComponent('キオクシア'), { waitUntil: 'networkidle' });
-  await page.waitForFunction(() => document.querySelector('#news-query')?.value === 'キオクシア');
-  assert.equal(new URL(page.url()).pathname, '/market-note/news/');
+  const bookmark = await context.newPage();
+  bookmark.on('pageerror', error => report.errors.push(error.message));
+  await bookmark.goto(base + 'company-analysis/?company=' + encodeURIComponent('キオクシア'), { waitUntil: 'networkidle' });
+  await bookmark.waitForFunction(() => document.querySelector('#news-query')?.value === 'キオクシア');
+  assert.equal(new URL(bookmark.url()).pathname, '/market-note/news/');
+  await bookmark.close();
   assert.deepEqual(report.backendRequests, [], 'Legacy bookmarks must never start analysis');
   report.interactions.push('Company links and existing financial-analysis bookmarks lead to the matching news search');
 
   const expected = filterNews(articles, companies).slice(0, 3);
   for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
-    await page.setViewportSize(viewport);
-    await page.goto(base, { waitUntil: 'networkidle' });
-    const rows = page.locator('.headline-list li');
+    const homePage = await context.newPage();
+    homePage.on('pageerror', error => report.errors.push(error.message));
+    await homePage.setViewportSize(viewport);
+    await homePage.goto(base, { waitUntil: 'networkidle' });
+    const rows = homePage.locator('.headline-list li');
     assert.deepEqual(await rows.locator('h3').allTextContents(), expected.map(article => article.title));
     assert.deepEqual(await rows.locator('a').evaluateAll(links => links.map(link => link.getAttribute('href'))),
       expected.map(article => article.url.startsWith('/') ? '/market-note' + article.url + '/' : article.url));
     assert.ok(await rows.last().evaluate(row => row.getBoundingClientRect().bottom <= innerHeight),
       'All three headlines fit the first screen at ' + viewport.width);
-    await page.getByRole('searchbox', { name: '企業名・証券コード・テーマで検索' }).fill('6954');
-    await page.locator('.home-search button').click();
-    await page.waitForFunction(() => document.querySelector('#news-query')?.value === '6954');
-    assert.equal(new URL(page.url()).hash, '#news-results');
-    const result = page.locator('.news-article-card h3 a[href*="/articles/"]').first();
+    await homePage.getByRole('searchbox', { name: '企業名・証券コード・テーマで検索' }).fill('6954');
+    await homePage.locator('.home-search button').click();
+    await homePage.waitForFunction(() => document.querySelector('#news-query')?.value === '6954');
+    assert.equal(new URL(homePage.url()).hash, '#news-results');
+    const result = homePage.locator('.news-article-card h3 a[href*="/articles/"]').first();
     const title = await result.textContent();
     await result.click();
-    await page.waitForURL('**/articles/**');
-    assert.equal((await page.locator('h1').innerText()).trim(), title.trim());
+    await homePage.waitForURL('**/articles/**');
+    assert.equal((await homePage.locator('h1').innerText()).trim(), title.trim());
+    await homePage.close();
   }
   report.interactions.push('Desktop and mobile homepage search, three current headlines and direct article navigation');
 
