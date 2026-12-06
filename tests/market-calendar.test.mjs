@@ -65,7 +65,7 @@ test("holidays use exchange trading dates and a dedicated filter", () => {
   assert.deepEqual(events.filter((event) => event.category === "休場").map((event) => event.date), [
     "2026-09-07", "2026-09-21", "2026-09-22", "2026-09-23", "2026-10-12",
     "2026-11-03", "2026-11-23", "2026-11-26", "2026-12-25",
-    "2026-12-31", "2027-01-01", "2027-01-01",
+    "2026-12-31", "2027-01-01", "2027-01-01", "2027-01-11",
   ]);
   const html = render({ initialMonth: "2026-09" });
   assert.match(html, /<option value="休場">休場<\/option>/);
@@ -289,4 +289,24 @@ test("November 22 additions distinguish time zones, calls, and assets", () => {
     const event = events.find(e => e.id === id);
     assert.deepEqual([event.date, event.time, event.category, event.region], ["2027-01-01", "休場", "休場", region]);
   }
+});
+
+test("December update keeps local release times, JST midnight and cash-market closures distinct", () => {
+  const lookup = id => events.find(event => event.id === id);
+  const format = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  for (const [id, local] of [
+    ["bea-international-transactions-2026-q3", "2026-12-18T08:30:00-05:00"],
+    ["us-business-formation-2026-12", "2027-01-13T10:00:00-05:00"],
+    ["bls-ppi-2026-12", "2027-01-14T08:30:00-05:00"],
+    ["us-retail-sales-2026-12", "2027-01-15T08:30:00-05:00"],
+    ["fed-industrial-production-2026-12", "2027-01-15T09:15:00-05:00"],
+  ]) {
+    const event = lookup(id);
+    assert.equal(event.date + " " + event.time, format.format(new Date(local)), id);
+  }
+  assert.equal(lookup("boj-ueda-keidanren-2026-12").time, "未定");
+  assert.equal(lookup("broadcom-fy26-q4-release").time, "06:00以降");
+  assert.equal(lookup("broadcom-fy26-q4-call").time, "07:00");
+  assert.equal(lookup("tse-coming-of-age-2027").category, "休場");
+  assert.match(render({ initialMonth: "2027-01" }), /datetime="2027-01-11"/i);
 });

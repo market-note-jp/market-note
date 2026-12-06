@@ -24,7 +24,7 @@ export type MarketCalendarEvent = {
   forecast?: MarketCalendarForecast;
 };
 
-export const marketCalendarReviewedAt = "2026-11-29";
+export const marketCalendarReviewedAt = "2026-12-06";
 
 export const marketCalendarEvents: MarketCalendarEvent[] = [
   {
@@ -2784,5 +2784,161 @@ export const marketCalendarEvents: MarketCalendarEvent[] = [
     "sourceName": "日本銀行 金融政策決定会合の運営",
     "sourceUrl": "https://www.boj.or.jp/mopo/mpmsche_minu/",
     "sourceTime": "1月27日 08:50 JST（原則）（2026-11-29確認）"
+  },
+  {
+    "id": "japan-bop-2026-10",
+    "date": "2026-12-08",
+    "time": "08:50",
+    "title": "日本の国際収支 2026年10月分・速報",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "高",
+    "summary": "経常収支の内訳として財・サービスと第一次所得などを確認。通関統計とは別。",
+    "sourceName": "財務省 国際収支状況・公表予定",
+    "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/index.htm",
+    "sourceTime": "12月8日 08:50 JST（2026-12-06確認）"
+  },
+  {
+    "id": "broadcom-fy26-q4-release",
+    "date": "2026-12-10",
+    "time": "06:00以降",
+    "title": "Broadcom FY2026 Q4・通期 決算発表",
+    "category": "決算",
+    "region": "米国",
+    "importance": "高",
+    "summary": "米国12月9日の通常取引終了後に発表予定。06:00は通常取引の終了時刻で、発表時刻ではない。説明会は別枠。",
+    "sourceName": "Broadcom Investor Relations",
+    "sourceUrl": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+    "sourceTime": "12月9日 米国市場引け後（EST）、発表時刻未公表（2026-12-06確認）"
+  },
+  {
+    "id": "bea-international-transactions-2026-q3",
+    "date": "2026-12-18",
+    "time": "22:30",
+    "title": "米国際取引・対外資産負債残高 2026年7-9月期",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "中",
+    "summary": "米経常収支の四半期内訳と、期末の対外資産・負債残高を確認する。",
+    "sourceName": "BEA 公表予定",
+    "sourceUrl": "https://www.bea.gov/news/schedule",
+    "sourceTime": "12月18日 08:30 EST（UTC-5）（2026-12-06確認）"
+  },
+  {
+    "id": "boj-ueda-keidanren-2026-12",
+    "date": "2026-12-24",
+    "time": "未定",
+    "title": "日銀 植田総裁講演（経団連審議員会）",
+    "category": "金融政策",
+    "region": "日本",
+    "importance": "高",
+    "summary": "日銀の講演資料公表予定。公表時刻は未定で、金融政策決定会合の結果発表ではない。",
+    "sourceName": "日本銀行 公表予定",
+    "sourceUrl": "https://www.boj.or.jp/about/calendar/",
+    "sourceTime": "12月24日 JST、資料公表時刻未定（2026-12-06確認）"
+  },
+  {
+    "id": "boj-jgb-purchases-plan-2027-q1",
+    "date": "2026-12-25",
+    "time": "17:00",
+    "title": "日銀 長期国債買入れ予定（2027年1-3月分）",
+    "category": "金融政策",
+    "region": "日本",
+    "importance": "中",
+    "summary": "利回り・価格入札方式による長期国債買入れの四半期予定の公表。買入れ実績とは別。",
+    "sourceName": "日本銀行 長期国債買入れの四半期予定",
+    "sourceUrl": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf#page=1",
+    "sourceTime": "12月25日 17:00 JST（2026-12-06確認）"
+  },
+  {
+    "id": "japan-household-spending-2026-11",
+    "date": "2027-01-08",
+    "time": "08:30",
+    "title": "家計調査 2026年11月分（二人以上の世帯）",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "二人以上の世帯の消費支出などを確認する。",
+    "sourceName": "総務省統計局 家計調査公表予定",
+    "sourceUrl": "https://www.stat.go.jp/data/kakei/family/06.html",
+    "sourceTime": "1月8日 08:30 JST（2026-12-06確認）"
+  },
+  {
+    "id": "tse-coming-of-age-2027",
+    "date": "2027-01-11",
+    "time": "休場",
+    "title": "東京現物市場 休場（成人の日）",
+    "category": "休場",
+    "region": "日本",
+    "importance": "中",
+    "summary": "東京証券取引所の現物株は休場。先物・オプションの祝日取引とは別。",
+    "sourceName": "JPX 現物市場の営業時間・休業日一覧",
+    "sourceUrl": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
+    "sourceTime": "1月11日 JST（現物市場の取引日）（2026-12-06確認）"
+  },
+  {
+    "id": "japan-bop-2026-11",
+    "date": "2027-01-12",
+    "time": "08:50",
+    "title": "日本の国際収支 2026年11月分・速報",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "高",
+    "summary": "経常収支の内訳として財・サービスと第一次所得などを確認。通関統計とは別。",
+    "sourceName": "財務省 国際収支状況・公表予定",
+    "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/index.htm",
+    "sourceTime": "1月12日 08:50 JST（2026-12-06確認）"
+  },
+  {
+    "id": "us-business-formation-2026-12",
+    "date": "2027-01-14",
+    "time": "00:00",
+    "title": "米事業形成統計 2026年12月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "中",
+    "summary": "米国1月13日公表。事業申請や雇用主となる企業の形成見通しを確認する。申請は営業開始や採用の実績ではない。",
+    "sourceName": "米国勢調査局 2027年公表予定",
+    "sourceUrl": "https://www.census.gov/economic-indicators/calendar-listview.html",
+    "sourceTime": "1月13日 10:00 EST（UTC-5）（2026-12-06確認）"
+  },
+  {
+    "id": "bls-ppi-2026-12",
+    "date": "2027-01-14",
+    "time": "22:30",
+    "title": "米PPI 2026年12月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "生産者の販売価格の動きを確認する。消費者物価指数とは別。",
+    "sourceName": "米労働統計局 2027年1月公表予定",
+    "sourceUrl": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+    "sourceTime": "1月14日 08:30 EST（UTC-5）（2026-12-06確認）"
+  },
+  {
+    "id": "us-retail-sales-2026-12",
+    "date": "2027-01-15",
+    "time": "22:30",
+    "title": "米小売売上高 2026年12月分・速報",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "年末商戦を含む小売・飲食サービスの売上を確認。物価変動を除いた実質消費とは別。",
+    "sourceName": "米国勢調査局 小売売上高公表予定",
+    "sourceUrl": "https://www.census.gov/retail/release_schedule.html",
+    "sourceTime": "1月15日 08:30 EST（UTC-5）（2026-12-06確認）"
+  },
+  {
+    "id": "fed-industrial-production-2026-12",
+    "date": "2027-01-15",
+    "time": "23:15",
+    "title": "米鉱工業生産・設備稼働率（2027年1月公表）",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "中",
+    "summary": "FRBのG.17。製造業・鉱業・公益事業の生産と設備稼働率を確認する。",
+    "sourceName": "FRB G.17 公表予定",
+    "sourceUrl": "https://www.federalreserve.gov/releases/g17/default.htm",
+    "sourceTime": "1月15日 09:15 EST（UTC-5）（2026-12-06確認）"
   },
 ];
