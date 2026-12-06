@@ -38,8 +38,10 @@ function startAnalytics() {
   w["ga-disable-G-RJVPKWLF4Y"] = false;
   if (document.getElementById("market-note-ga4")) return;
   w.dataLayer = w.dataLayer || [];
-  w.gtag = function (...args: unknown[]) {
-    w.dataLayer?.push(args);
+  w.gtag = function () {
+    // Google tag expects its documented Arguments-object command format.
+    // eslint-disable-next-line prefer-rest-params -- Preserve the official gtag queue protocol.
+    w.dataLayer?.push(arguments);
   };
   w.gtag("consent", "default", {
     analytics_storage: "granted",

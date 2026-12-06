@@ -55,6 +55,7 @@ try {
   await page.getByRole("button", { name: "同意する", exact: true }).click();
   await tagRequest;
   assert.equal(await page.locator("#market-note-ga4").count(), 1);
+  assert.equal(await page.evaluate(() => (window.dataLayer || []).every(entry => Object.prototype.toString.call(entry) === "[object Arguments]")), true, "Preserve Google tag command format");
   const config = await page.evaluate(() => Array.from(window.dataLayer || []).map(entry => Array.from(entry)).find(entry => entry[0] === "config"));
   assert.equal(config[1], "G-RJVPKWLF4Y");
   assert.equal(config[2].allow_google_signals, false);
