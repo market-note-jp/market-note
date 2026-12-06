@@ -38,8 +38,8 @@ function startAnalytics() {
   w["ga-disable-G-RJVPKWLF4Y"] = false;
   if (document.getElementById("market-note-ga4")) return;
   w.dataLayer = w.dataLayer || [];
-  w.gtag = function () {
-    w.dataLayer?.push(arguments);
+  w.gtag = function (...args: unknown[]) {
+    w.dataLayer?.push(args);
   };
   w.gtag("consent", "default", {
     analytics_storage: "granted",
