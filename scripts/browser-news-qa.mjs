@@ -263,9 +263,14 @@ try {
       expected.map(article => article.url.startsWith('/') ? '/market-note' + article.url + '/' : article.url));
     assert.ok(await rows.last().evaluate(row => row.getBoundingClientRect().bottom <= innerHeight),
       'All three headlines fit the first screen at ' + viewport.width);
-    await homePage.getByRole('searchbox', { name: '企業名・証券コード・テーマで検索' }).fill('6954');
+    const siteSearch = homePage.getByRole('searchbox', { name: 'サイト内検索', exact: true });
+    await siteSearch.fill('6954');
+    assert.ok(await homePage.getByRole('heading', { name: 'サイト内検索', exact: true }).isVisible());
+    assert.ok(await homePage.getByText('収録した記事と公式発表が対象です。', { exact: true }).isVisible());
     await homePage.locator('.home-search button').click();
     await homePage.waitForFunction(() => document.querySelector('#news-query')?.value === '6954');
+    assert.equal(await siteSearch.inputValue(), '6954');
+    assert.ok(await homePage.getByText('サイト内の記事・公式発表を表示', { exact: true }).isVisible());
     assert.equal(new URL(homePage.url()).hash, '#news-results');
     const result = homePage.locator('.news-article-card h3 a[href*="/articles/"]').first();
     const title = await result.textContent();

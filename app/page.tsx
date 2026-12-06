@@ -2098,13 +2098,13 @@ export default function Home() {
     <main className="site-shell">
       <section className="market-hero" aria-labelledby="home-title" id="main-content">
         <div className="home-search-inner">
-          <h1 id="home-title">企業と市場を調べる</h1>
-          <form className="home-search" role="search" aria-label="ニュース検索" method="get" action={`${newsPath}#news-results`}>
+          <h1 id="home-title"><label htmlFor="home-query">サイト内検索</label></h1>
+          <form className="home-search" role="search" aria-labelledby="home-title" method="get" action={`${newsPath}#news-results`}>
             <Search size={23} strokeWidth={1.7} aria-hidden="true" />
-            <label className="sr-only" htmlFor="home-query">企業名・証券コード・テーマで検索</label>
-            <input id="home-query" name="q" type="search" placeholder="企業名・証券コード・テーマ" maxLength={300} enterKeyHint="search" />
+            <input id="home-query" name="q" type="search" aria-describedby="home-search-scope" placeholder="企業名・証券コード・テーマ" maxLength={300} enterKeyHint="search" />
             <button type="submit">検索</button>
           </form>
+          <p id="home-search-scope" className="home-search-scope">収録した記事と公式発表が対象です。</p>
         </div>
       </section>
 
