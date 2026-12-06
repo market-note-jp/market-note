@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "articleSlug": "daily-2026-12-07",
+  "articleSha256": "8d55188570fbfc740684d08251645e9b57bf9dfde75a91ca5bc29cca5f51cef5",
+  "checkedAt": "2026-12-07T06:18:00+09:00",
+  "informationCutoff": "2026-12-07T06:18:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "見出し・結論・5件本文・分析・注目点・全出典・免責まで最終稿全体を実読し照合した。取得前計画のカナモト4入力とWSTS2入力を全取得。カナモトは短信PDF1ページ、PDF9ページで両年度期間・売上高・営業利益を確認、PDF2ページ連結範囲変更、PDF4ページ需要と運用・価格説明を確認。WSTSはESIA原文PDF2ページ表のTotal Worldの2026/2027欄を読み、計画時の十億米ドル換算を用いず、原表どおり百万米ドルとした。業界団体の予測をconsensusの定義欄で明確化し、実績・会社予想・証券市場利益コンセンサスと混同しない。両予測を大小比較するだけで独自率計算はない。AP12月4日21:18UTCの当日引け方向と金利反応を確認、週間率と日中値・市場予想比較は不採用。Reuters12月6日原文と配信版を読み、NSA案の正式性・適用範囲未確定を明記、当局決定の原資料が公表されたとは記さない。日銀原文第2節リスクと第3節政策運営を読み、11月30日説明として扱い、新しい政策決定にしない。FCF・企業間の数値比較・政策金利水準比較・実績対予想比較はない。月次監査対象1〜5・7日は1〜5の既刊を再利用し7日のみ追加、日曜6日は対象外。",
+  "comparisons": [
+    {
+      "id": "kanamoto",
+      "question": "連結通期の売上高と営業利益は前期を上回ったか",
+      "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "sales-prior",
+          "entity": "カナモト（連結）",
+          "metric": "売上高",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。"
+        },
+        {
+          "id": "sales-now",
+          "entity": "カナモト（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。"
+        },
+        {
+          "id": "op-prior",
+          "entity": "カナモト（連結）",
+          "metric": "営業利益",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。"
+        },
+        {
+          "id": "op-now",
+          "entity": "カナモト（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "sales-prior",
+          "entity": "カナモト（連結）",
+          "metric": "売上高",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。",
+          "value": 213266,
+          "source": {
+            "url": "https://www.kanamoto.co.jp/static/pressrelease/2026/pdf/261204_1.pdf",
+            "publishedOn": "2026-12-04",
+            "locator": "1.(1)連結経営成績の売上高・営業利益、2026/2025年10月期。PDF9ページの連結損益計算書で期間と値も照合。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-now",
+          "entity": "カナモト（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。",
+          "value": 219511,
+          "source": {
+            "url": "https://www.kanamoto.co.jp/static/pressrelease/2026/pdf/261204_1.pdf",
+            "publishedOn": "2026-12-04",
+            "locator": "1.(1)連結経営成績の売上高・営業利益、2026/2025年10月期。PDF9ページの連結損益計算書で期間と値も照合。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-prior",
+          "entity": "カナモト（連結）",
+          "metric": "営業利益",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。",
+          "value": 17369,
+          "source": {
+            "url": "https://www.kanamoto.co.jp/static/pressrelease/2026/pdf/261204_1.pdf",
+            "publishedOn": "2026-12-04",
+            "locator": "1.(1)連結経営成績の売上高・営業利益、2026/2025年10月期。PDF9ページの連結損益計算書で期間と値も照合。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-now",
+          "entity": "カナモト（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31。日本円百万円未満切捨て。連結範囲変更を含み、同一企業範囲の既存事業成長ではない。",
+          "value": 21818,
+          "source": {
+            "url": "https://www.kanamoto.co.jp/static/pressrelease/2026/pdf/261204_1.pdf",
+            "publishedOn": "2026-12-04",
+            "locator": "1.(1)連結経営成績の売上高・営業利益、2026/2025年10月期。PDF9ページの連結損益計算書で期間と値も照合。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "カナモトの2026年10月期は、売上高219,511百万円、営業利益21,818百万円だった。前期は売上高213,266百万円、営業利益17,369百万円。日本基準・連結実績で、当期は2025年11月1日〜2026年10月31日、前期は2024年11月1日〜2025年10月31日、金額は日本円・百万円未満切捨て。売上高と営業利益はいずれも前期を上回った。",
+      "calculations": []
+    },
+    {
+      "id": "wsts-world",
+      "question": "同一秋季版の2027年世界市場予測は2026年予測を上回るか",
+      "definition": "WSTS Autumn 2026版・世界半導体市場の暦年販売金額予測。原表Total World - $M、百万米ドル単位。同一公表版、確定実績ではなく業界団体予測。schemaのconsensus区分は本件の業界予測で、証券アナリスト利益予想ではない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "world-2026",
+          "entity": "WSTS・世界半導体市場",
+          "metric": "半導体市場販売金額予測",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-12-31",
+          "unit": "百万米ドル",
+          "basis": "consensus",
+          "definition": "WSTS Autumn 2026版・世界半導体市場の暦年販売金額予測。原表Total World - $M、百万米ドル単位。同一公表版、確定実績ではなく業界団体予測。schemaのconsensus区分は本件の業界予測で、証券アナリスト利益予想ではない。"
+        },
+        {
+          "id": "world-2027",
+          "entity": "WSTS・世界半導体市場",
+          "metric": "半導体市場販売金額予測",
+          "periodStart": "2027-01-01",
+          "periodEnd": "2027-12-31",
+          "unit": "百万米ドル",
+          "basis": "consensus",
+          "definition": "WSTS Autumn 2026版・世界半導体市場の暦年販売金額予測。原表Total World - $M、百万米ドル単位。同一公表版、確定実績ではなく業界団体予測。schemaのconsensus区分は本件の業界予測で、証券アナリスト利益予想ではない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "world-2026",
+          "entity": "WSTS・世界半導体市場",
+          "metric": "半導体市場販売金額予測",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-12-31",
+          "unit": "百万米ドル",
+          "basis": "consensus",
+          "definition": "WSTS Autumn 2026版・世界半導体市場の暦年販売金額予測。原表Total World - $M、百万米ドル単位。同一公表版、確定実績ではなく業界団体予測。schemaのconsensus区分は本件の業界予測で、証券アナリスト利益予想ではない。",
+          "value": 1803240,
+          "source": {
+            "url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "WSTS Forecast Summary Autumn 2026、Amounts in US$M、Total World - $M行の2026/2027列",
+            "pdfPage": 2,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "world-2027",
+          "entity": "WSTS・世界半導体市場",
+          "metric": "半導体市場販売金額予測",
+          "periodStart": "2027-01-01",
+          "periodEnd": "2027-12-31",
+          "unit": "百万米ドル",
+          "basis": "consensus",
+          "definition": "WSTS Autumn 2026版・世界半導体市場の暦年販売金額予測。原表Total World - $M、百万米ドル単位。同一公表版、確定実績ではなく業界団体予測。schemaのconsensus区分は本件の業界予測で、証券アナリスト利益予想ではない。",
+          "value": 2598558,
+          "source": {
+            "url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf",
+            "publishedOn": "2026-12-01",
+            "locator": "WSTS Forecast Summary Autumn 2026、Amounts in US$M、Total World - $M行の2026/2027列",
+            "pdfPage": 2,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "ESIAが12月1日に公表したWSTSの2026年秋季予測では、世界半導体市場は2026年1,803,240百万米ドル、2027年2,598,558百万米ドルと見込まれている。同じ公表版の暦年・世界全体の金額予測で、2027年は2026年を上回る想定だ。いずれも業界予測であり、確定した年間実績や特定企業の会社予想ではない。",
+      "calculations": []
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "publishedOn": "2026-12-06",
+      "locator": "冒頭〜A POWERFUL AGENCY前、正式性・適用範囲の未確認段落",
+      "checked": "関係者情報に基づく検討報道。security clearancesとNSA first look。正式規則・執行主体未確定を維持。"
+    },
+    {
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "publishedOn": "2026-12-04",
+      "locator": "On Fridayおよび冒頭",
+      "checked": "主要3指数下落、AI関連の重荷、雇用統計後の利回り低下。週次の総括と表に相違があるため週次比較は採らない。"
+    },
+    {
+      "url": "https://www.kanamoto.co.jp/static/pressrelease/2026/pdf/261204_1.pdf",
+      "publishedOn": "2026-12-04",
+      "pdfPage": 4,
+      "locator": "当期の経営成績の概況、建設関連",
+      "checked": "需要、資産配置と運用、価格適正化。PDF2ページの連結範囲変更も確認。"
+    },
+    {
+      "url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf",
+      "publishedOn": "2026-12-01",
+      "pdfPage": 2,
+      "locator": "Memory’s exceptional revenue growth段落",
+      "checked": "売上金額はAI向け需要に加え平均販売価格の影響、数量だけの成長とは扱わない。"
+    },
+    {
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "publishedOn": "2026-11-30",
+      "locator": "第2節・経済物価見通しに対するリスク、第3節・先行きの政策運営",
+      "checked": "情勢に応じた引上げ方針、タイミングとペースの条件、AI収益性と資金調達。12月7日の新発表としない。"
+    }
+  ]
+}
