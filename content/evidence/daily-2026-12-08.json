@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "articleSlug": "daily-2026-12-08",
+  "articleSha256": "d9a45663158c3498c081e2fb3147cb91a276026f1a4a818a05eb5806dadd2f48",
+  "checkedAt": "2026-12-07T21:25:28Z",
+  "informationCutoff": "2026-12-08T06:24:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "最終稿の見出し・結論・5件全文・分析・次の注目点・全出典・免責を実読して照合。取得前計画の萩原工業売上高/営業利益4入力をPDF1ページで取得、両期間と千円原表はPDF10ページで確認、単位換算を混在させず百万円表を採用。会社説明はPDF4ページで確認し、営業利益の増加を純利益の増加にしない。CIは計画した9月/10月2入力を同じ概要PDF2ページで取得し、原文の前月差と0.4ポイント計算を照合、遡及改訂注記をPDF1ページで確認、基調判断と景気基準日付を同一視しない。市場は12月7日引け後更新Reuters原文の主要3指数下落だけ、終値数値・週間率・実績対予想比較は採用しない。Nvidia提出原資料の確認を要する会社認定は採用せず、AI第2項をReutersによる台湾経済部説明の調査協力報道に置き換え、違法認定・人数・指数下落率は含めない。BISは公開先の直接取得がエラーとなったが検索取得できたBIS原文概要・PDF1/9ページの本文抜粋を実読し、確認できた調達環境と先行投資の論点に限定。個社CDS数値やFCFの独自比較、借入額比較、信用破綻の断定はない。12月1〜8日の非日曜対象1〜5・7・8を監査し既刊1〜5・7を再利用、8日のみ追加。",
+  "comparisons": [
+    {
+      "id": "hagihara",
+      "question": "同一通期の連結売上高・営業利益は前期を上回るか",
+      "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "sales-prior",
+          "entity": "萩原工業（連結）",
+          "metric": "売上高",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。"
+        },
+        {
+          "id": "sales-now",
+          "entity": "萩原工業（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。"
+        },
+        {
+          "id": "op-prior",
+          "entity": "萩原工業（連結）",
+          "metric": "営業利益",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。"
+        },
+        {
+          "id": "op-now",
+          "entity": "萩原工業（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "sales-prior",
+          "entity": "萩原工業（連結）",
+          "metric": "売上高",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。",
+          "value": 31936,
+          "source": {
+            "url": "https://www.hagihara.co.jp/cms/wp-content/uploads/2604Q_tanshin_jp.pdf",
+            "publishedOn": "2026-12-07",
+            "locator": "1.(1)連結経営成績・2026/2025年10月期の売上高/営業利益。PDF10ページの連結損益計算書で期間・千円値も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales-now",
+          "entity": "萩原工業（連結）",
+          "metric": "売上高",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。",
+          "value": 34509,
+          "source": {
+            "url": "https://www.hagihara.co.jp/cms/wp-content/uploads/2604Q_tanshin_jp.pdf",
+            "publishedOn": "2026-12-07",
+            "locator": "1.(1)連結経営成績・2026/2025年10月期の売上高/営業利益。PDF10ページの連結損益計算書で期間・千円値も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-prior",
+          "entity": "萩原工業（連結）",
+          "metric": "営業利益",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。",
+          "value": 1467,
+          "source": {
+            "url": "https://www.hagihara.co.jp/cms/wp-content/uploads/2604Q_tanshin_jp.pdf",
+            "publishedOn": "2026-12-07",
+            "locator": "1.(1)連結経営成績・2026/2025年10月期の売上高/営業利益。PDF10ページの連結損益計算書で期間・千円値も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op-now",
+          "entity": "萩原工業（連結）",
+          "metric": "営業利益",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円（日本円）",
+          "basis": "actual",
+          "definition": "日本基準・連結通期実績、当期2025-11-01〜2026-10-31、前期2024-11-01〜2025-10-31、日本円百万円未満切捨て。個別決算・会社予想とは異なる。",
+          "value": 2397,
+          "source": {
+            "url": "https://www.hagihara.co.jp/cms/wp-content/uploads/2604Q_tanshin_jp.pdf",
+            "publishedOn": "2026-12-07",
+            "locator": "1.(1)連結経営成績・2026/2025年10月期の売上高/営業利益。PDF10ページの連結損益計算書で期間・千円値も確認。",
+            "pdfPage": 1,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "萩原工業の2026年10月期は、売上高34,509百万円、営業利益2,397百万円だった。前期は売上高31,936百万円、営業利益1,467百万円。日本基準・連結実績で、当期は2025年11月1日〜2026年10月31日、前期は2024年11月1日〜2025年10月31日、金額は日本円・百万円未満切捨て。売上高と営業利益はいずれも前期を上回った。",
+      "calculations": []
+    },
+    {
+      "id": "ci-coincident",
+      "question": "同一公表版で10月の一致指数は9月から上昇したか",
+      "definition": "2026年12月7日公表版のCI一致指数、2020年=100の指数ポイント。遡及改訂を反映した同一版の9月値と10月速報を比較し、前月版やGDP成長率と混同しない。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "sep",
+          "entity": "内閣府・日本",
+          "metric": "CI一致指数",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-09-30",
+          "unit": "指数ポイント（2020年=100）",
+          "basis": "actual",
+          "definition": "2026年12月7日公表版のCI一致指数、2020年=100の指数ポイント。遡及改訂を反映した同一版の9月値と10月速報を比較し、前月版やGDP成長率と混同しない。"
+        },
+        {
+          "id": "oct",
+          "entity": "内閣府・日本",
+          "metric": "CI一致指数",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "指数ポイント（2020年=100）",
+          "basis": "actual",
+          "definition": "2026年12月7日公表版のCI一致指数、2020年=100の指数ポイント。遡及改訂を反映した同一版の9月値と10月速報を比較し、前月版やGDP成長率と混同しない。"
+        }
+      ],
+      "observations": [
+        {
+          "id": "sep",
+          "entity": "内閣府・日本",
+          "metric": "CI一致指数",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-09-30",
+          "unit": "指数ポイント（2020年=100）",
+          "basis": "actual",
+          "definition": "2026年12月7日公表版のCI一致指数、2020年=100の指数ポイント。遡及改訂を反映した同一版の9月値と10月速報を比較し、前月版やGDP成長率と混同しない。",
+          "value": 118.8,
+          "source": {
+            "url": "https://www.esri.cao.go.jp/jp/stat/di/202610psummary.pdf",
+            "publishedOn": "2026-12-07",
+            "locator": "④一致指数の推移、CI一致指数行、2026/9と10列。PDF1ページの前月差0.4ポイントも照合。",
+            "pdfPage": 2,
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "oct",
+          "entity": "内閣府・日本",
+          "metric": "CI一致指数",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "unit": "指数ポイント（2020年=100）",
+          "basis": "actual",
+          "definition": "2026年12月7日公表版のCI一致指数、2020年=100の指数ポイント。遡及改訂を反映した同一版の9月値と10月速報を比較し、前月版やGDP成長率と混同しない。",
+          "value": 119.2,
+          "source": {
+            "url": "https://www.esri.cao.go.jp/jp/stat/di/202610psummary.pdf",
+            "publishedOn": "2026-12-07",
+            "locator": "④一致指数の推移、CI一致指数行、2026/9と10列。PDF1ページの前月差0.4ポイントも照合。",
+            "pdfPage": 2,
+            "kind": "primary"
+          }
+        }
+      ],
+      "claim": "内閣府の12月7日公表資料では、10月のCI一致指数速報は119.2だった。同じ公表版の9月118.8から0.4ポイント上昇した。基準は2020年＝100で、GDP成長率ではない。内閣府は一致指数の基調判断を「改善」で据え置いた。",
+      "calculations": [
+        {
+          "id": "month-change",
+          "operation": "difference",
+          "inputs": [
+            "oct",
+            "sep"
+          ],
+          "definition": "10月速報−同公表版9月値、指数ポイント",
+          "precision": 1,
+          "value": 0.4
+        }
+      ]
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+      "publishedOn": "2026-12-07",
+      "locator": "引け後更新本文冒頭とpreliminary data段落",
+      "checked": "主要3指数の下落、AI関連の圧力、Teslaの交渉終了、金融政策・物価統計待ち。時刻は通常取引終了後の観測、初出11時UTCと引け時点を混同しない。"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+      "publishedOn": "2026-12-07",
+      "locator": "台湾経済部説明、司法調査、export control measures各段落",
+      "checked": "米国と調査協力、複数案件司法調査、輸出管理拡大を検討。調査と違法認定は分ける。URLの日付6日と本文発信7日を区別。"
+    },
+    {
+      "url": "https://www.hagihara.co.jp/cms/wp-content/uploads/2604Q_tanshin_jp.pdf",
+      "publishedOn": "2026-12-07",
+      "pdfPage": 4,
+      "locator": "合成樹脂加工製品事業・機械製品事業",
+      "checked": "価格改定・数量と、顧客都合の検収ずれ・データセンター向け銅箔スリッター。各セグメント数値比較は採用しない。"
+    },
+    {
+      "url": "https://www.esri.cao.go.jp/jp/stat/di/202610psummary.pdf",
+      "publishedOn": "2026-12-07",
+      "pdfPage": 1,
+      "locator": "①注記および②一致指数の基調判断",
+      "checked": "過去系列改訂、基調判断改善据置き、輸出/卸売寄与。PDF3ページの正式基準日付との区別も確認。"
+    },
+    {
+      "url": "https://www.bis.org/publications/rising-financing-costs-bite-markets.pdf",
+      "publishedOn": "2026-12-07",
+      "pdfPage": 9,
+      "locator": "AI infrastructure investment、large upfront outlays、external funding段落（検索取得原文）",
+      "checked": "原文検索結果で先行支出とキャッシュフロー回収までの外部資金依存を確認。概要の金融環境分析と合わせた限定要約、個別企業の破綻確定は含めない。"
+    }
+  ]
+}
