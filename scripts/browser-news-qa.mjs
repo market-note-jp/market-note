@@ -100,6 +100,7 @@ try {
   };
   const reset = () => page.getByRole('button', { name: '条件をリセット', exact: true }).click();
   assert.equal(analysis.filter(a => a.url === "/articles/theme-japan-profit-capex-breadth-2026-12-01").length, 1, "December 1 corporate statistics analysis indexed exactly once");
+  assert.equal(analysis.filter(a => a.url === "/articles/company-hagihara-industries-2026-12-07").length, 1, "Hagihara analysis indexed exactly once");
   assert.equal(analysis.filter(a => a.url === "/articles/company-hamamatsu-photonics-2026-12-05").length, 1, "Hamamatsu analysis indexed exactly once");
   assert.equal(analysis.filter(a => a.url === "/articles/company-kroger-results-2026-12-04").length, 1, "Kroger results analysis indexed exactly once");
   const nov30Articles = analysis.filter(a => a.url.endsWith("-2026-11-30") && ["企業レポート", "論点解説"].includes(a.articleKind));
