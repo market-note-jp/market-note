@@ -72,6 +72,35 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(len(rows), manifest["total"])
         return manifest, rows
 
+    def test_holdings_feed_keeps_corrections_and_missing_issuers_distinct(self):
+        first = filing(1, docTypeCode="350", docDescription="大量保有報告書", issuerEdinetCode="E00002")
+        correction = filing(2, docTypeCode="360", docDescription="訂正報告書（大量保有報告書・変更報告書）",
+                            issuerEdinetCode="E99999", pdfFlag="0")
+        other = filing(3, docTypeCode="350", docDescription="未知の様式", subjectEdinetCode="E00002")
+        self.poll(Feed({TODAY: [first, correction, other, filing(4)], LAST_WEEK: [filing(5, LAST_WEEK)]}))
+        snap = json.loads((self.root / "large-holdings.json").read_text())
+        self.assertEqual((len(snap["days"]), snap["days"][0]), (7, str(TODAY)))
+        self.assertNotIn(str(LAST_WEEK), snap["days"])
+        docs = {r["id"]: r for r in snap["records"]}
+        self.assertEqual(set(docs), {"S0000001", "S0000002", "S0000003"})
+        self.assertEqual(docs["S0000001"]["issuer"], {"name": "会社B", "code": "123A"})
+        self.assertEqual(docs["S0000001"]["kind"], "initial")
+        self.assertEqual(docs["S0000002"]["kind"], "correction")
+        self.assertFalse(docs["S0000002"]["pdf"])
+        self.assertIsNone(docs["S0000002"]["issuer"])
+        self.assertIsNone(docs["S0000003"]["issuer"])
+        self.assertEqual(docs["S0000003"]["kind"], "other")
+
+    def test_older_holdings_rows_never_identify_fallback_filers_as_the_issuer(self):
+        row = {"id": "S0000001", "company": "会社A", "code": "1234", "filer": "会社A",
+               "docTypeCode": "350", "title": "変更報告書", "date": str(TODAY)}
+        docs = edinet.holdings_snapshot([row], {str(TODAY)}, NOW)["records"]
+        self.assertIsNone(docs[0]["issuer"])
+        self.assertEqual(docs[0]["kind"], "change")
+        row.update(company="会社B", code="123A")
+        docs = edinet.holdings_snapshot([row], {str(TODAY)}, NOW)["records"]
+        self.assertEqual(docs[0]["issuer"], {"name": "会社B", "code": "123A"})
+
     def test_whole_edinet_scope_and_confirmed_pdf_links(self):
         start = TODAY - timedelta(days=29)
         feed = Feed({start: [filing(1, start)], TODAY: [

@@ -64,7 +64,7 @@ jobs:
           python scripts/collect-edinet.py --output-dir "$state"
           # Commit the manifest and the matching data together, including removals.
           git -C "$state" add -u
-          git -C "$state" add -- .market-note-edinet index.json manifest.json state/
+          git -C "$state" add -- .market-note-edinet index.json manifest.json large-holdings.json state/
           if [[ -d "$state/months" ]]; then
             git -C "$state" add -- months/
           fi

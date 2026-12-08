@@ -13,6 +13,9 @@ type AnalyticsWindow = Window & {
 
 function startAnalytics() {
   const w = window as AnalyticsWindow;
+  // Local copies of the Pages export and automated browser checks share this bundle.
+  if (w.location.origin !== "https://market-note-jp.github.io" ||
+      !w.location.pathname.startsWith("/market-note/") || w.navigator.webdriver) return;
   // Respect a previous explicit rejection and any existing Google opt-out.
   try {
     if (localStorage.getItem(preferenceKey) === "denied") {

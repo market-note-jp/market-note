@@ -2,6 +2,7 @@
 import { readFile, readdir, writeFile, mkdir } from 'node:fs/promises';
 import ts from 'typescript';
 import { createHash } from 'node:crypto';
+import { siteUrl } from '../lib/site-url.mjs';
 const root = new URL('../', import.meta.url);
 const readJSON = async path => JSON.parse(await readFile(new URL(path, root), 'utf8'));
 const companies = await readJSON('data/news/companies.json');
@@ -36,3 +37,30 @@ console.log(`Indexed ${articles.length} existing Market Note articles without mo
 
 const snapshot = await readJSON('data/news/feed.json');
 await writeFile(new URL('public/news-status.json', root), JSON.stringify({schemaVersion:1, snapshotHash:createHash('sha256').update(await readFile(new URL('data/news/feed.json', root))).digest('hex'), generatedAt:snapshot.generatedAt, sources:snapshot.sources, officialCount:snapshot.articles.length, analysisCount:articles.length, articleIds:snapshot.articles.map(a=>a.id), cacheWarning:snapshot.cacheWarning || null},null,2)+'\n');
+
+// Use the complete publication registry before the news search index's 1,000-item cap.
+const calendar = new URL('app/calendar/', root);
+const datedCalendarPaths = [];
+for (const entry of await readdir(calendar, { withFileTypes: true })) {
+  if (entry.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(entry.name)
+      && (await readdir(new URL(entry.name + '/', calendar))).includes('page.tsx')) {
+    datedCalendarPaths.push('/calendar/' + entry.name);
+  }
+}
+const paths = [
+  '/', '/news', '/companies', '/calendar', '/market-breadth',
+  '/disclosures', '/disclosures/issuers', '/disclosures/large-holdings',
+  ...datedCalendarPaths,
+  ...companies.map(company => `/companies/${encodeURIComponent(company.code)}`),
+  ...daily.map(article => article.href),
+  ...legacy.map(article => article.href),
+];
+const locations = Array.from(new Set(paths)).map(path => {
+  const url = new URL(path.slice(1), siteUrl);
+  if (process.env.GITHUB_ACTIONS === 'true' && !url.pathname.endsWith('/')) url.pathname += '/';
+  return `  <url><loc>${url.href.replaceAll('&', '&amp;')}</loc></url>`;
+});
+await writeFile(new URL('public/sitemap.xml', root), [
+  '<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...locations, '</urlset>', '',
+].join('\n'));

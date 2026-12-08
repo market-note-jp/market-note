@@ -5,6 +5,27 @@ import test from 'node:test';
 const root = new URL('../',import.meta.url);
 const read = path=>readFile(new URL(path,root),'utf8');
 
+test('readers can discover an RSS feed whose entries link to the newest published articles', async () => {
+  const [rss, home, articleJson] = await Promise.all([
+    read('out/feed.xml'), read('out/index.html'), read('data/news/analysis.json'),
+  ]);
+  const base = 'https://market-note-jp.github.io/market-note/';
+  const latest = JSON.parse(articleJson).slice(0, 30);
+  const items = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(match => match[1]);
+  assert.equal(items.length, latest.length);
+  assert.match(home, /<link\b[^>]*type="application\/rss\+xml"[^>]*>/);
+  assert.ok(home.includes(`href="${base}feed.xml"`));
+  assert.ok(home.includes('新着記事をRSSで購読'));
+  const escaped = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  for (const [index, article] of latest.entries()) {
+    const url = new URL(article.url.slice(1) + '/', base).href;
+    assert.ok(items[index].includes(`<title>${escaped(article.title)}</title>`));
+    assert.ok(items[index].includes(`<guid isPermaLink="true">${url}</guid>`));
+    assert.ok(items[index].includes(`<link>${url}</link>`));
+    await access(new URL(`out${article.url}/index.html`, root));
+  }
+});
+
 test('news route publishes real coverage, sources and no prototype fiction',async()=>{
  const html=await read('out/news/index.html');
  assert.match(html, /ニュース/);

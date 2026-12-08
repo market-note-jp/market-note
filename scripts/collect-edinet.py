@@ -247,6 +247,9 @@ def public_record(row, companies, file_day, floor, today):
         return None
     record = {"id": doc_id, "source": "EDINET", "company": company, "code": code,
               "title": row.get("docDescription") or "書類名の提供なし", "date": timestamp}
+    if row.get("docTypeCode") in ("350", "360"):
+        issuer = companies.get(row.get("issuerEdinetCode"))
+        record["holdingIssuer"] = {"name": issuer[0], "code": issuer[1]} if issuer else {}
     if row["pdfFlag"] == "1":
         record["url"] = PDF + doc_id + ".pdf"
     fields = {"filer": filer, "edinetCode": filer_code, "docTypeCode": row.get("docTypeCode"),
@@ -265,6 +268,36 @@ def public_record(row, companies, file_day, floor, today):
     if keywords:
         record["keywords"] = keywords
     return record
+
+
+def holdings_snapshot(records, checked_days, now):
+    """Project verified filing metadata into one lightweight seven-day public feed."""
+    start = (now.date() - timedelta(days=6)).isoformat()
+    days = sorted((d for d in checked_days if start <= d <= now.date().isoformat()), reverse=True)
+    rows = []
+    for record in records:
+        doc_type = record.get("docTypeCode")
+        if doc_type not in ("350", "360") or record["date"][:10] not in days:
+            continue
+        title = record["title"]
+        if doc_type == "360":
+            kind = "correction"
+        elif title.startswith("大量保有報告書"):
+            kind = "initial"
+        elif title.startswith("変更報告書"):
+            kind = "change"
+        else:
+            kind = "other"
+        # Older snapshots use the filer's name in company when no issuer matched.
+        # Positive evidence is required before labeling it as the issuer.
+        filer = record.get("filer", "")
+        issuer = record.get("holdingIssuer")
+        if issuer is None and filer and record["company"] != filer:
+            issuer = {"name": record["company"], "code": record["code"]}
+        rows.append({"id": record["id"], "date": record["date"], "kind": kind, "title": title,
+                     "filer": filer, "issuer": issuer or None, "pdf": bool(record.get("url"))})
+    rows.sort(key=lambda r: (r["date"], r["id"]), reverse=True)
+    return {"version": 1, "updatedAt": now.isoformat(timespec="seconds"), "days": days, "records": rows}
 
 
 def earliest_day(today):
@@ -457,8 +490,10 @@ class Archive:
                     "total": sum(m["count"] for m in months), "months": months, "statePath": state_path,
                     "pendingRetryDays": len(self.failed), "legacyPartialDays": len(self.legacy_days)}
         recent = (now.date() - timedelta(days=RECENT_DAYS - 1)).isoformat()
-        recent_rows = [r for m in months if m["month"] >= recent[:7] for r in self.month(m["month"]).values()
-                       if r["date"][:10] >= recent and r.get("url")]
+        all_recent = [r for m in months if m["month"] >= recent[:7] for r in self.month(m["month"]).values()
+                      if r["date"][:10] >= recent]
+        atomic_write(self.directory / "large-holdings.json", encode(holdings_snapshot(all_recent, self.checked, now)))
+        recent_rows = [r for r in all_recent if r.get("url")]
         recent_rows.sort(key=lambda r: (r["date"], r["id"]), reverse=True)
         legacy = {"updatedAt": stamp, "from": recent, "through": manifest["through"], "records": recent_rows}
         atomic_write(self.directory / "index.json", encode(legacy))

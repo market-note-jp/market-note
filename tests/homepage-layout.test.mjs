@@ -30,6 +30,24 @@ test("every legacy daily route is still represented in the combined registry", a
   }
 });
 
+test("the sitemap lists the published canonical URLs and the holdings page is linked from both search pages", async () => {
+  const base = 'https://market-note-jp.github.io/market-note/';
+  const xml = await readFile(new URL('out/sitemap.xml', root), 'utf8');
+  const entries = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+  const companies = JSON.parse(await readFile(new URL('data/news/companies.json', root), 'utf8'));
+  const hubs = ['', 'news/', 'companies/', 'market-breadth/', 'calendar/', 'disclosures/', 'disclosures/issuers/', 'disclosures/large-holdings/'];
+  const dates = await readdir(new URL('out/calendar/', root), { withFileTypes: true });
+  const calendarPaths = dates.filter(entry => entry.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(entry.name)).map(entry => `calendar/${entry.name}/`);
+  const expected = [...hubs, ...calendarPaths, ...articles.map(article => article.href.slice(1) + '/'), ...companies.map(company => `companies/${company.code}/`)];
+  assert.deepEqual(entries.toSorted(), expected.map(path => base + path).toSorted());
+  for (const path of hubs.concat([articles[0].href.slice(1) + '/', `companies/${companies[0].code}/`])) {
+    const page = await readFile(new URL(`out/${path}index.html`, root), 'utf8');
+    assert.ok(page.includes(`rel="canonical" href="${base}${path}"`), path || 'home');
+  }
+  const disclosureHtml = await readFile(new URL('out/disclosures/index.html', root), 'utf8');
+  for (const page of [html, disclosureHtml]) assert.match(page, /<a\b[^>]*href="\/market-note\/disclosures\/large-holdings\/"/);
+});
+
 test("content-driven daily reports export without manual homepage registration", async () => {
   const contentDriven = await loadContentDrivenArticles();
   assert.ok(contentDriven.length >= 1, "At least one daily report must exercise the content-driven route");

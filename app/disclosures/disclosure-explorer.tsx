@@ -146,7 +146,10 @@ export default function DisclosureExplorer({ references }: { references: Disclos
           </label>
         </div>
       </form>
-      <Link className="disclosures-directory" href="/disclosures/issuers/">EDINETの提出企業を探す</Link>
+      <nav className="disclosures-navigation" aria-label="開示を目的別に探す">
+        <Link href="/disclosures/large-holdings/">大量保有報告書・変更報告書を探す</Link>
+        <Link href="/disclosures/issuers/">EDINETの提出企業を探す</Link>
+      </nav>
     </section>
     <aside className="disclosures-scope" aria-label="収録範囲">
       {archive ? <>

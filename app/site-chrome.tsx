@@ -1,6 +1,7 @@
 import Link from "next/link";
 import MobileNavigation from "./mobile-navigation";
 import { siteLinks } from "./site-navigation";
+import { articleFeedUrl } from "../lib/site-url.mjs";
 import "./news/navigation.css";
 
 export function SiteHeader() {
@@ -29,6 +30,7 @@ export function SiteFooter({ children }: { children?: React.ReactNode }) {
         <nav aria-label="フッターナビゲーション">
           {siteLinks.map(({ href, label }) => <Link key={href} href={href}>{label}</Link>)}
           <Link href="/#policy">Market Noteについて</Link>
+          <a href={articleFeedUrl} type="application/rss+xml">新着記事をRSSで購読</a>
         </nav>
       </div>
       <div className="footer-legal"><span>© Market Note</span><span>情報提供を目的とし、投資勧誘・売買推奨は行いません。</span></div>
