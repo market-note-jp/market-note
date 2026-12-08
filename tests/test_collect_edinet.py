@@ -273,6 +273,84 @@ class CollectorTests(unittest.TestCase):
         _, rows = self.poll(Feed({floor: [filing(2, older)]}), NOW + timedelta(hours=1))
         self.assertIn("S0000002", rows)
 
+    def test_official_application_errors_do_not_log_arbitrary_messages(self):
+        secret = "private-key-never-log"
+        for payload, expected in [
+            ({"metadata": {"status": "404", "message": secret}}, 404),
+            ({"StatusCode": 401, "message": secret}, 401),
+            ({"statusCode": 429, "message": secret}, 429),
+            ({"metadata": {"status": 500, "message": secret}}, 500),
+        ]:
+            with self.subTest(status=expected):
+                client = edinet.Client(secret)
+                client.opener = MagicMock()
+                client.opener.open.side_effect = lambda *a, **k: io.BytesIO(json.dumps(payload).encode())
+                with patch.object(edinet.time, "sleep"), self.assertRaises(edinet.SourceError) as err:
+                    client.filings(TODAY)
+                self.assertEqual(err.exception.status, expected)
+                self.assertIn("API error", err.exception.safe_summary())
+                self.assertIn(str(TODAY), err.exception.safe_summary())
+                self.assertNotIn(secret, err.exception.safe_summary())
+                self.assertEqual(client.opener.open.call_count, 3 if expected in (429, 500) else 1)
+
+        client = edinet.Client(secret)
+        client.opener = MagicMock()
+        client.opener.open.side_effect = urllib.error.HTTPError(
+            edinet.API + "?Subscription-Key=" + secret, 403, secret, None, io.BytesIO(secret.encode()))
+        with self.assertRaises(edinet.SourceError) as err:
+            client.filings(TODAY)
+        self.assertEqual(err.exception.safe_summary(), f"filing-list, HTTP error, date={TODAY}, status=403")
+        self.assertNotIn(secret, edinet.SourceError(secret, status=secret, field=secret).safe_summary())
+
+    def test_metadata_shape_and_field_failure_without_echoing_server_data(self):
+        secret = "private-key-never-log"
+        fields = {"status": 200, "parameter": {"date": str(TODAY), "type": 2, "Subscription-Key": secret},
+                  "resultset": {"count": 1}}
+        rows = edinet.validate_list({"metadata": fields, "results": [filing(1, pdfFlag=1)]}, TODAY)
+        self.assertEqual(rows[0]["pdfFlag"], "1")
+        with self.assertRaises(edinet.SourceError) as err:
+            edinet.validate_list({"metadata": fields, "results": [filing(1, pdfFlag=secret)]}, TODAY)
+        self.assertIn("field=pdfFlag", err.exception.safe_summary())
+        self.assertNotIn(secret, err.exception.safe_summary())
+
+    def test_unavailable_current_file_keeps_history_and_recovers_same_day(self):
+        midnight = NOW.replace(hour=0, minute=1)
+        yesterday_doc = filing(1, YESTERDAY)
+        feed = Feed({YESTERDAY: [yesterday_doc], TODAY: [filing(2)]})
+        def at_midnight(day):
+            if day == TODAY:
+                raise edinet.SourceError("API error", status=404)
+            return feed.days.get(day, [])
+        sink = io.StringIO()
+        with patch.object(feed, "filings", side_effect=at_midnight), redirect_stderr(sink):
+            manifest, rows = self.poll(feed, midnight)
+        self.assertEqual(manifest["through"], str(YESTERDAY))
+        self.assertEqual(manifest["pendingRetryDays"], 1)
+        self.assertEqual(manifest["checkedDays"], 29)
+        self.assertEqual(set(rows), {"S0000001"})
+        self.assertIn("status=404", sink.getvalue())
+        manifest, rows = self.poll(feed, NOW)
+        self.assertEqual(manifest["through"], str(TODAY))
+        self.assertEqual(manifest["pendingRetryDays"], 0)
+        self.assertEqual(set(rows), {"S0000001", "S0000002"})
+
+    def test_system_authentication_and_empty_failure_do_not_publish(self):
+        for status in [401, 403, 429, 500, 404]:
+            feed = Feed({})
+            with self.subTest(status=status), patch.object(
+                    feed, "filings", side_effect=edinet.SourceError("API error", status=status)) as calls, \
+                    self.assertRaises(edinet.SourceError), redirect_stderr(io.StringIO()):
+                self.poll(feed)
+            self.assertEqual(calls.call_count, 3 if status == 404 else 1)
+            self.assertFalse((self.root / "manifest.json").exists())
+
+    def test_directory_failure_reports_endpoint_and_not_response_body(self):
+        client = edinet.Client("private-key-never-log")
+        with patch.object(client, "read", return_value=b"bad ZIP, including private-key-never-log"), \
+             self.assertRaises(edinet.SourceError) as err:
+            client.companies()
+        self.assertEqual(err.exception.safe_summary(), "issuer-directory, Invalid directory ZIP")
+
     def test_validates_list_count_parameters_status_and_flags(self):
         fields = {"parameter": {"date": TODAY.isoformat(), "type": "2"}, "status": "200", "resultset": {"count": 0}}
         self.assertEqual(edinet.validate_list({"metadata": fields, "results": []}, TODAY), [])

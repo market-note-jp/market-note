@@ -35,8 +35,51 @@ HISTORY_BATCH = 8
 ONE_DAY = timedelta(days=1)
 
 
+# Only fixed codes, validated HTTP/API status values, and locally chosen dates
+# may go into logs. Server messages, exception text, URLs, and bodies may contain keys.
+SAFE_REASONS = {
+    "HTTP error", "API error", "Network unavailable", "Source response exceeded the size limit",
+    "Invalid response JSON", "Missing metadata", "Invalid status field", "Unexpected response date",
+    "Unexpected response type", "Incomplete filing list", "Invalid document identifier",
+    "Invalid document status", "Invalid filing submission date", "Invalid filing data",
+    "Unexpected company directory", "Unrecognized company directory count", "Invalid issuer directory entry",
+    "Incomplete company directory", "Invalid directory ZIP", "Invalid directory CSV",
+    "Invalid archive path", "Archive checksum mismatch", "Unsupported EDINET archive", "Invalid legacy index",
+    "Invalid archive month", "Invalid monthly shard", "Snapshot date precedes previous poll",
+    "Missing withdrawal target", "No daily list was verified", "Source unavailable",
+}
+FLAG_VALUES = {"legalStatus": "012", "withdrawalStatus": "012", "disclosureStatus": "0123",
+               "docInfoEditStatus": "012", "pdfFlag": "01"}
+
+
+def numeric_status(value):
+    if type(value) in (int, str) and re.fullmatch(r"[1-5][0-9]{2}", str(value)):
+        return int(value)
+    return None
+
+
 class SourceError(Exception):
-    """A source is unavailable or inconsistent. Keep the previous snapshot."""
+    def __init__(self, reason, *, status=None, field=None):
+        super().__init__(reason if reason in SAFE_REASONS else "Source unavailable")
+        self.status = numeric_status(status)
+        self.field = field if field in FLAG_VALUES else None
+        self.source = "archive"
+        self.day = None
+
+    def at(self, source, day=None):
+        self.source = source if source in ("filing-list", "issuer-directory") else "archive"
+        self.day = day if type(day) is date else None
+        return self
+
+    def safe_summary(self):
+        items = [self.source, str(self)]
+        if self.day:
+            items.append("date=" + self.day.isoformat())
+        if self.status is not None:
+            items.append("status=" + str(self.status))
+        if self.field:
+            items.append("field=" + self.field)
+        return ", ".join(items)
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -51,7 +94,8 @@ class Client:
         self.opener = urllib.request.build_opener(NoRedirect)
         self.previous_request = None
 
-    def read(self, url):
+    def read(self, url, day=None):
+        failure = SourceError("Network unavailable")
         for attempt in range(3):
             if self.previous_request is not None:
                 delay = self.previous_request + 1 - time.monotonic()
@@ -64,25 +108,42 @@ class Client:
                     body = response.read(MAX_BYTES + 1)
                 if len(body) > MAX_BYTES:
                     raise SourceError("Source response exceeded the size limit")
-                return body
+                if day is None:
+                    return body
+                try:
+                    payload = json.loads(body)
+                except (UnicodeError, ValueError):
+                    raise SourceError("Invalid response JSON") from None
+                return validate_list(payload, day)
             except urllib.error.HTTPError as error:
-                status = error.code
+                failure = SourceError("HTTP error", status=error.code)
                 error.close()
-                if status != 429 and not 500 <= status <= 599:
-                    raise SourceError("Source rejected the request") from None
+            except SourceError as error:
+                failure = error
             except (OSError, EOFError):
-                pass
+                failure = SourceError("Network unavailable")
+            if failure.status != 429 and not (failure.status and failure.status >= 500) and str(failure) != "Network unavailable":
+                break
             if attempt < 2:
                 time.sleep(2 ** attempt)
-        raise SourceError("Source unavailable after retries") from None
+        raise failure from None
 
     def companies(self):
-        return read_companies(self.read(CODES))
+        try:
+            return read_companies(self.read(CODES))
+        except SourceError as error:
+            raise error.at("issuer-directory") from None
+        except zipfile.BadZipFile:
+            raise SourceError("Invalid directory ZIP").at("issuer-directory") from None
+        except (IndexError, StopIteration, UnicodeError, ValueError, csv.Error):
+            raise SourceError("Invalid directory CSV").at("issuer-directory") from None
 
     def filings(self, day):
         params = {"date": day.isoformat(), "type": "2", "Subscription-Key": self.key}
-        payload = json.loads(self.read(API + "?" + urllib.parse.urlencode(params)))
-        return validate_list(payload, day)
+        try:
+            return self.read(API + "?" + urllib.parse.urlencode(params), day)
+        except SourceError as error:
+            raise error.at("filing-list", day) from None
 
 
 def read_companies(data):
@@ -113,20 +174,43 @@ def read_companies(data):
 
 
 def validate_list(payload, day):
-    metadata = payload.get("metadata", {})
-    if metadata.get("status") != "200" or metadata.get("parameter") != {"date": day.isoformat(), "type": "2"}:
-        raise SourceError("Invalid filing list status or date")
+    if not isinstance(payload, dict):
+        raise SourceError("Missing metadata")
+    # EDINET can return HTTP 200 for an application error. APIM sends its
+    # status at the top level, whereas the EDINET app sends metadata.status.
+    for name in ("StatusCode", "statusCode"):
+        if name in payload:
+            status = numeric_status(payload[name])
+            if status is None:
+                raise SourceError("Invalid status field")
+            if status != 200:
+                raise SourceError("API error", status=status)
+    metadata = payload.get("metadata")
+    if not isinstance(metadata, dict):
+        raise SourceError("Missing metadata")
+    status = numeric_status(metadata.get("status"))
+    if status is None:
+        raise SourceError("Invalid status field")
+    if status != 200:
+        raise SourceError("API error", status=status)
+    params = metadata.get("parameter")
+    if not isinstance(params, dict) or params.get("date") != day.isoformat():
+        raise SourceError("Unexpected response date")
+    if params.get("type") not in ("2", 2):
+        raise SourceError("Unexpected response type")
     entries = payload.get("results")
-    count = metadata.get("resultset", {}).get("count")
+    resultset = metadata.get("resultset")
+    count = resultset.get("count") if isinstance(resultset, dict) else None
     if not isinstance(entries, list) or type(count) is not int or len(entries) != count:
         raise SourceError("Incomplete filing list")
     for row in entries:
-        if not isinstance(row, dict) or not DOC_ID.fullmatch(row.get("docID") or ""):
+        if not isinstance(row, dict) or not isinstance(row.get("docID"), str) or not DOC_ID.fullmatch(row["docID"]):
             raise SourceError("Invalid document identifier")
-        statuses = (("legalStatus", "012"), ("withdrawalStatus", "012"), ("disclosureStatus", "0123"),
-                    ("docInfoEditStatus", "012"), ("pdfFlag", "01"))
-        if any(row.get(field) not in list(allowed) for field, allowed in statuses):
-            raise SourceError("Unrecognized document status")
+        for field, allowed in FLAG_VALUES.items():
+            value = row.get(field)
+            if type(value) not in (str, int) or str(value) not in tuple(allowed):
+                raise SourceError("Invalid document status", field=field)
+            row[field] = str(value)
     return entries
 
 
@@ -150,7 +234,10 @@ def public_record(row, companies, file_day, floor, today):
     target = companies.get(targets[0]) if len(targets) == 1 else None
     company, code = target or (filer or filer_code or "提出者名の提供なし", display_code(row.get("secCode")) or directory_code)
     if row.get("submitDateTime"):
-        stamp = datetime.strptime(row["submitDateTime"], "%Y-%m-%d %H:%M").replace(tzinfo=JST)
+        try:
+            stamp = datetime.strptime(row["submitDateTime"], "%Y-%m-%d %H:%M").replace(tzinfo=JST)
+        except (TypeError, ValueError):
+            raise SourceError("Invalid filing submission date") from None
         filed = stamp.date()
         timestamp = stamp.isoformat()
     else:
@@ -430,9 +517,14 @@ def update(client, directory, now):
             responses[day] = client.filings(day)
             archive.failed.pop(day.isoformat(), None)
             return True
-        except (SourceError, OSError, ValueError):
-            if day == today:
-                raise
+        except (SourceError, OSError, ValueError) as cause:
+            failure = cause if isinstance(cause, SourceError) else SourceError("Source unavailable")
+            failure.at("filing-list", day)
+            # At JST midnight EDINET rebuilds past lists before creating today's
+            # file. A 404 on that date says nothing about yesterday's availability.
+            if (day == today and failure.status != 404) or failure.status in (401, 403, 429):
+                raise failure from None
+            print("EDINET deferred " + failure.safe_summary(), file=sys.stderr)
             archive.failed[day.isoformat()] = today.isoformat()
             return False
 
@@ -444,6 +536,9 @@ def update(client, directory, now):
             errors += 1
             if errors >= 2:
                 break
+
+    if not responses:
+        raise SourceError("No daily list was verified").at("filing-list", today)
 
     withdrawn = set()
     recent_events = []
@@ -484,15 +579,23 @@ def update(client, directory, now):
         archive.checked[day.isoformat()] = today.isoformat()
         archive.legacy_days.discard(day.isoformat())
 
+    def apply_day(day):
+        try:
+            process(day, responses[day])
+        except SourceError as error:
+            raise error.at("filing-list", day) from None
+        except (KeyError, TypeError, ValueError, IndexError):
+            raise SourceError("Invalid filing data").at("filing-list", day) from None
+
     for day in sorted(responses):
-        process(day, responses[day])
+        apply_day(day)
     # Old operation rows are never sufficient to republish an older filing.
     # Re-fetch the original list if this event postdates the original's last
     # verification; a later rotation can recover overflow without stale rows.
     origins = {day for day, _ in missed_events.values()} - responses.keys()
     for day in sorted(origins)[:HISTORY_BATCH]:
         if fetch(day):
-            process(day, responses[day])
+            apply_day(day)
     for key, (origin, m) in missed_events.items():
         if origin not in responses:
             archive.remove(m, key)
@@ -534,9 +637,14 @@ def main():
         return 1
     try:
         count = update(Client(key), args.output_dir, datetime.now(JST))
+    except SourceError as error:
+        print("EDINET collection failed: " + error.safe_summary(), file=sys.stderr)
+        return 1
+    except OSError:
+        print("EDINET collection failed: local snapshot I/O.", file=sys.stderr)
+        return 1
     except Exception:
-        # Network and parse exceptions can contain the request URL or raw data.
-        print("EDINET collection failed. No new manifest was published.", file=sys.stderr)
+        print("EDINET collection failed: unexpected internal or snapshot format error.", file=sys.stderr)
         return 1
     print(f"Indexed {count} public EDINET filings.")
     return 0
