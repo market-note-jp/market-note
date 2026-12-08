@@ -90,6 +90,7 @@ export default function NewsExplorer({ data }: { data: NewsData }) {
         <button type="submit">検索 <ArrowRight size={16} aria-hidden="true" /></button>
       </form>
       <div className="news-search-examples"><span>検索例</span>{['ファナック', '285A', '半導体', '金融政策'].map(query => <button type="button" key={query} onClick={() => update({ q: query })}>{query}</button>)}<span className="news-search-scope" id="news-search-scope">収録した記事・公式発表の見出しや概要などを検索します。</span></div>
+      <p className="news-source-links"><Link href={{ pathname: "/disclosures", query: filters.q ? { q: filters.q } : {} }}>企業開示を探す</Link></p>
     </section>
     <div className="news-wrap">
       <div className="news-topic-row" role="group" aria-label="テーマで絞り込む"><span>TOPICS</span><button type="button" aria-pressed={!filters.topic} onClick={() => update({ topic: '' })}>すべて</button>{topics.map(topic => <button type="button" key={topic} aria-pressed={filters.topic === topic} onClick={() => update({ topic: filters.topic === topic ? '' : topic })}>{topic}</button>)}</div>
