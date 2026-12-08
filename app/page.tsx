@@ -11,6 +11,15 @@ import BreadthHomeCard from "./market-breadth/home-card";
 
 const legacyArticles = [
 {
+  "kind": "論点解説",
+  "theme": "市場テーマ",
+  "date": "2026-12-08 19:25",
+  "title": "訪日客は過去最多、旅行受取は4.4％減。10月のインバウンドを三つの数字で読む",
+  "excerpt": "2026年10月は訪日外客数が過去最多でも、旅行受取と外国人延べ宿泊者数は前年割れ。国際収支の航空旅客輸送と旅行の推計方法も確認する。",
+  "href": "/articles/theme-japan-inbound-travel-receipts-2026-12-08",
+  "dateTime": "2026-12-08T19:25:27+09:00"
+},
+{
   "kind": "企業レポート",
   "theme": "個別企業",
   "date": "2026-12-07 19:11",
