@@ -2122,7 +2122,7 @@ export default function Home() {
             <input id="home-query" name="q" type="search" aria-describedby="home-search-scope" placeholder="企業名・証券コード・テーマ" maxLength={300} enterKeyHint="search" />
             <button type="submit">検索</button>
           </form>
-          <p id="home-search-scope" className="home-search-scope">収録した記事と公式発表が対象です。</p>
+          <p id="home-search-scope" className="home-search-scope">収録した記事と公式発表が対象です。 <Link className="text-link" href="/disclosures">企業開示を探す <ArrowRight size={14} aria-hidden="true" /></Link></p>
         </div>
       </section>
 

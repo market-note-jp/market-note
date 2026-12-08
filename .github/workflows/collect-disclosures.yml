@@ -1,0 +1,68 @@
+name: Collect EDINET disclosures
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/collect-disclosures.yml
+      - scripts/collect-edinet.py
+  schedule:
+    # 09:23, 12:23, 15:23 and 18:23 JST. No site rebuild is needed.
+    - cron: '23 0,3,6,9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collect-edinet-disclosures
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - name: Check whether the free EDINET API key is configured
+        id: config
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: |
+          if [[ -n "$EDINET_API_KEY" ]]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'EDINET_API_KEY has not been configured. No data request was made.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.config.outputs.ready == 'true'
+        with:
+          ref: main
+      - name: Restore the isolated public metadata branch
+        if: steps.config.outputs.ready == 'true'
+        run: |
+          state="$RUNNER_TEMP/disclosure-state"
+          target=refs/heads/disclosure-data
+          head=$(git ls-remote --heads origin "$target")
+          if [[ -n "$head" ]]; then
+            git fetch --no-tags --depth=1 origin "$target"
+            git worktree add --detach "$state" FETCH_HEAD
+            test -f "$state/.market-note-edinet"
+          else
+            git worktree add --orphan -b disclosure-data "$state"
+            touch "$state/.market-note-edinet"
+          fi
+      - name: Fetch public filing metadata and publish a complete snapshot
+        if: steps.config.outputs.ready == 'true'
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: |
+          state="$RUNNER_TEMP/disclosure-state"
+          python scripts/collect-edinet.py --output-dir "$state"
+          git -C "$state" add -- .market-note-edinet index.json
+          if ! git -C "$state" diff --cached --quiet; then
+            git -C "$state" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh EDINET disclosure index'
+            git -C "$state" push origin HEAD:refs/heads/disclosure-data
+          fi

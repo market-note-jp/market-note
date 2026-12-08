@@ -102,6 +102,7 @@ export default function DisclosureExplorer({ references }: { references: Disclos
     </section>
     <aside className="disclosures-scope" aria-label="収録範囲">
       <p role="status">{status}</p>
+      {current && <a className="disclosures-reference" href={indexUrl}>EDINETの検索データを開く（JSON）</a>}
       <p>記事で引用した開示も収録しています。TDnetは記事での引用分のみが対象です。</p>
     </aside>
     <section className="disclosures-results" aria-labelledby="disclosures-results">
