@@ -1,0 +1,48 @@
+name: Refresh EDINET company directory
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh-edinet-issuers.yml
+      - scripts/edinet-company-directory.py
+  schedule:
+    # Monday at 07:37 JST.
+    - cron: '37 22 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-edinet-issuers
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and publish the official corporate filer directory
+        run: |
+          checkout="$RUNNER_TEMP/edinet-issuers"
+          ref=refs/heads/edinet-issuers
+          head=$(git ls-remote --heads origin "$ref")
+          if [[ -z "$head" ]]; then
+            git worktree add --orphan -b edinet-issuers "$checkout"
+            touch "$checkout/.market-note-issuers"
+          else
+            git fetch --no-tags --depth=1 origin "$ref"
+            git worktree add --detach "$checkout" FETCH_HEAD
+            test -f "$checkout/.market-note-issuers"
+          fi
+          python scripts/edinet-company-directory.py --output "$checkout/issuers.json"
+          git -C "$checkout" add -- .market-note-issuers issuers.json
+          if ! git -C "$checkout" diff --cached --quiet; then
+            git -C "$checkout" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh EDINET company directory'
+            git -C "$checkout" push origin HEAD:refs/heads/edinet-issuers
+          fi

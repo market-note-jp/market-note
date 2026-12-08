@@ -17,3 +17,9 @@
 .disclosures-results a, .disclosures-attribution a { color: var(--accent); text-underline-offset: .2em; text-decoration: underline; }
 .disclosures-pager { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-block: 1rem; }
 .disclosures-attribution { border-top: 1px solid var(--line); padding-top: 1rem; }
+.disclosures-filters { display: flex; gap: 0 1.25rem; flex-wrap: wrap; }
+.disclosures-directory { display: inline-block; margin-top: .9rem; color: var(--accent); text-decoration: underline; }
+.disclosures-scope details { margin: .3rem 0; }
+.disclosures-scope summary { cursor: pointer; }
+.disclosures-scope ul { margin: .25rem 0; }
+.disclosures-results > p button, .disclosures-scope button { color: var(--accent); text-decoration: underline; background: transparent; border: 0; cursor: pointer; font: inherit; }

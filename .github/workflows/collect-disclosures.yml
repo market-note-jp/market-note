@@ -22,7 +22,7 @@ jobs:
   collect:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
@@ -34,7 +34,8 @@ jobs:
           if [[ -n "$EDINET_API_KEY" ]]; then
             echo 'ready=true' >> "$GITHUB_OUTPUT"
           else
-            echo 'EDINET_API_KEY has not been configured. No data request was made.' >> "$GITHUB_STEP_SUMMARY"
+            echo '::notice::EDINET collection skipped: EDINET_API_KEY is unavailable.'
+            echo 'EDINET_API_KEY has not been configured. No filing data was fetched or published.' >> "$GITHUB_STEP_SUMMARY"
           fi
       - uses: actions/checkout@v4
         if: steps.config.outputs.ready == 'true'
@@ -61,8 +62,20 @@ jobs:
         run: |
           state="$RUNNER_TEMP/disclosure-state"
           python scripts/collect-edinet.py --output-dir "$state"
-          git -C "$state" add -- .market-note-edinet index.json
+          # Commit the manifest and the matching data together, including removals.
+          git -C "$state" add -u
+          git -C "$state" add -- .market-note-edinet index.json manifest.json state/
+          if [[ -d "$state/months" ]]; then
+            git -C "$state" add -- months/
+          fi
           if ! git -C "$state" diff --cached --quiet; then
             git -C "$state" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh EDINET disclosure index'
             git -C "$state" push origin HEAD:refs/heads/disclosure-data
           fi
+          python - "$state/manifest.json" >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json, sys
+          from pathlib import Path
+          with Path(sys.argv[1]).open(encoding="utf-8") as handle:
+              snapshot = json.load(handle)
+          print(f"EDINET: {snapshot['total']:,} searchable filings; {snapshot['checkedDays']:,} filing dates checked.")
+          PY

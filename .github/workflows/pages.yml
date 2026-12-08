@@ -47,6 +47,11 @@ jobs:
       - name: Test news ingestion and search fixtures
         run: npm run test:news
 
+      - name: Test EDINET archive and disclosure search
+        run: |
+          python -m unittest discover -s tests -p 'test_*edinet*.py'
+          node --test tests/disclosure-search.test.mjs
+
       - name: Verify MN225 accumulation and feed validation
         run: python -m unittest discover -s tests -p test_market_breadth_update.py && node --test tests/market-breadth-engine.test.mjs tests/market-breadth-feed.test.mjs
 

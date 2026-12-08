@@ -7,7 +7,7 @@ import './disclosures.css';
 
 export const metadata: Metadata = {
   title: '企業開示を探す | Market Note',
-  description: '企業名、証券コード、書類名からEDINET・適時開示の原資料を横断検索できます。',
+  description: '提出者名、企業名、証券コード、書類名や提出年からEDINETの公開書類とMarket Noteが引用した適時開示を探せます。',
 };
 
 export default function DisclosuresPage() {
