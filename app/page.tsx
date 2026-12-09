@@ -11,6 +11,15 @@ import BreadthHomeCard from "./market-breadth/home-card";
 
 const legacyArticles = [
 {
+  "kind": "企業レポート",
+  "theme": "個別企業",
+  "date": "2026-12-09 19:10",
+  "title": "テンポスHD：通期は下方修正、それでも下期に必要な営業利益は増えた",
+  "excerpt": "テンポスHDの上期決算を、居酒屋の買収、厨房機器の店頭減益、現金収支に分けて分析。通期下方修正後も下期に必要な営業利益は従来計画より増えた。",
+  "href": "/articles/company-tenpos-holdings-2026-12-09",
+  "dateTime": "2026-12-09T19:10:16+09:00"
+},
+{
   "kind": "論点解説",
   "theme": "市場テーマ",
   "date": "2026-12-08 19:25",
