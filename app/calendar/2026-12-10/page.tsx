@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { createArticleMetadata } from "../../../lib/article-metadata";
 
-const title = "12月10日のFOMCと米CPIは日本時間で何時？";
-const description = "2026年12月10日は日本時間4時にFOMC声明、4時30分に議長会見、22時30分に米国の11月消費者物価指数が発表予定。声明、経済見通し、会見映像、CPI原表の確認先をまとめます。";
+const title = "FOMCは0.25ポイント利上げ、米11月CPIは12月10日22時30分発表予定";
+const description = "米12月FOMCは政策金利を4.00～4.25％に引き上げた。2027年末の金利見通しと、日本時間22時30分発表予定の米11月CPIの公式資料を掲載。";
 
 export const metadata = createArticleMetadata({ title, description, publishedTime: "2026-12-09" });
 
@@ -13,14 +13,15 @@ export default function DecemberReleaseGuide() {
       <article>
         <header className="report-header">
           <h1>{title}</h1>
-          <p className="report-lead">2026年12月10日（木）は、午前4時にFOMC声明、午前4時30分に議長会見、午後10時30分に米国の11月消費者物価指数（CPI）が発表予定。いずれも日本時間だ。</p>
-          <p className="report-date">発表予定を確認した日　<time dateTime="2026-12-09">2026年12月9日</time></p>
+          <p className="report-lead">米連邦公開市場委員会（FOMC）は12月10日午前4時（日本時間）、政策金利の0.25ポイント引き上げを発表した。米11月の消費者物価指数（CPI）は同日22時30分に公表予定。</p>
+          <p className="report-date">FOMC声明・経済見通しの公表　<time dateTime="2026-12-10T04:00:00+09:00">2026年12月10日 04:00（日本時間）</time></p>
         </header>
         <div className="report-body">
           <section>
             <h2><time dateTime="2026-12-10T04:00:00+09:00">04:00</time>　FOMC声明・経済見通し</h2>
-            <p>FRBの会合別資料一覧で「2026 FOMC Meetings」の「December 8–9」を開く。「Statement」に政策金利の誘導目標レンジ、「Projection Materials」に参加者の経済・政策金利見通しが載る。12月会合の声明を読むときには、米11月CPIの公表はまだ先だ。</p>
-            <p><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">FRBの会合別資料一覧</a> ／ <a href="https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm">前回の10月会合の声明・会見</a></p>
+            <p>米東部時間12月9日14時の声明によると、FF金利の誘導目標は10月会合の3.75～4.00％から4.00～4.25％へ上昇した。採決は賛成12、反対0だった。</p>
+            <p>同時に発表された経済見通しでは、参加者が適切とみる2027年末の政策金利は、予測の中央値で4.6％（誘導目標レンジの中点ベース）。9月時点の4.1％から0.5ポイント上がった。</p>
+            <p><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">12月のFOMC声明</a> ／ <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">12月の経済見通し（表1）</a> ／ <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">10月のFOMC声明</a></p>
           </section>
           <section>
             <h2><time dateTime="2026-12-10T04:30:00+09:00">04:30</time>　FRB議長の記者会見</h2>
