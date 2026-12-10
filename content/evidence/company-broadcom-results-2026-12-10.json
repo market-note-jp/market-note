@@ -1,0 +1,1059 @@
+{
+  "version": 1,
+  "articleSlug": "company-broadcom-results-2026-12-10",
+  "checkedAt": "2026-12-10T19:57:00+09:00",
+  "informationCutoff": "2026-12-10T19:57:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "SEC添付の同一通貨・連結・四半期と通期を照合。AI売上は会社の丸め値。残高とCF寄与を区別し、延滞、支払い条件、部門別CFは推定しない。株価はReutersの公表後時間外の観測値。",
+  "comparisons": [
+    {
+      "id": "revenue-mix",
+      "question": "revenue-mix",
+      "definition": "revenue-mix",
+      "claim": "全社売上が58.51億ドル増えたうち、AI半導体売上の増加は約56億ドルだった。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "rev3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売上高",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "rev4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売上高",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "ai3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "AI半導体売上（概数）",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "AI半導体売上（概数）"
+        },
+        {
+          "id": "ai4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "AI半導体売上（概数）",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "AI半導体売上（概数）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "rev3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売上高",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 29591,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Operations（四半期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "rev4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売上高",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 35442,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Operations（四半期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ai3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "AI半導体売上（概数）",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "AI半導体売上（概数）",
+          "value": 16700,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+            "publishedOn": "2026-09-02",
+            "locator": "CEOコメント（会社公表概数）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ai4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "AI半導体売上（概数）",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "AI半導体売上（概数）",
+          "value": 22300,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "CEOコメント（会社公表概数）",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "revenue-change",
+          "operation": "difference",
+          "inputs": [
+            "rev4",
+            "rev3"
+          ],
+          "value": 5851,
+          "definition": "revenue-change",
+          "precision": 0
+        },
+        {
+          "id": "ai-revenue-change",
+          "operation": "difference",
+          "inputs": [
+            "ai4",
+            "ai3"
+          ],
+          "value": 5600,
+          "definition": "ai-revenue-change",
+          "precision": 0
+        }
+      ]
+    },
+    {
+      "id": "working-capital",
+      "question": "working-capital",
+      "definition": "working-capital",
+      "claim": "売掛金と在庫の2項目を合わせた現金の押し下げは、前四半期より43.55億ドル大きかった。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "ar3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売掛金CF寄与",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売掛金CF寄与"
+        },
+        {
+          "id": "ar4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売掛金CF寄与",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売掛金CF寄与"
+        },
+        {
+          "id": "inv3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "在庫CF寄与",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "在庫CF寄与"
+        },
+        {
+          "id": "inv4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "在庫CF寄与",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "在庫CF寄与"
+        },
+        {
+          "id": "ap3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "買掛金CF寄与",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "買掛金CF寄与"
+        },
+        {
+          "id": "ap4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "買掛金CF寄与",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "買掛金CF寄与"
+        }
+      ],
+      "observations": [
+        {
+          "id": "ar3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売掛金CF寄与",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売掛金CF寄与",
+          "value": -2859,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ar4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売掛金CF寄与",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売掛金CF寄与",
+          "value": -6199,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "inv3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "在庫CF寄与",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "在庫CF寄与",
+          "value": -195,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "inv4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "在庫CF寄与",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "在庫CF寄与",
+          "value": -1210,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ap3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "買掛金CF寄与",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "買掛金CF寄与",
+          "value": 1630,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ap4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "買掛金CF寄与",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "買掛金CF寄与",
+          "value": 2162,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "q3-ar-inv",
+          "operation": "sum",
+          "inputs": [
+            "ar3",
+            "inv3"
+          ],
+          "value": -3054,
+          "definition": "q3-ar-inv",
+          "precision": 0
+        },
+        {
+          "id": "q4-ar-inv",
+          "operation": "sum",
+          "inputs": [
+            "ar4",
+            "inv4"
+          ],
+          "value": -7409,
+          "definition": "q4-ar-inv",
+          "precision": 0
+        },
+        {
+          "id": "incremental-use",
+          "operation": "difference",
+          "inputs": [
+            "q3-ar-inv",
+            "q4-ar-inv"
+          ],
+          "value": 4355,
+          "definition": "incremental-use",
+          "precision": 0
+        },
+        {
+          "id": "ap-change",
+          "operation": "difference",
+          "inputs": [
+            "ap4",
+            "ap3"
+          ],
+          "value": 532,
+          "definition": "ap-change",
+          "precision": 0
+        }
+      ]
+    },
+    {
+      "id": "cash-profit",
+      "question": "cash-profit",
+      "definition": "cash-profit",
+      "claim": "設備取得支出は4.13億ドル増えたため、差し引きのフリーCFは3.21億ドル減った。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "ni3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "GAAP純利益",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "GAAP純利益"
+        },
+        {
+          "id": "ni4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "GAAP純利益",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "GAAP純利益"
+        },
+        {
+          "id": "cfo3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF"
+        },
+        {
+          "id": "cfo4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF"
+        },
+        {
+          "id": "cap3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）"
+        },
+        {
+          "id": "cap4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "ni3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "GAAP純利益",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "GAAP純利益",
+          "value": 13088,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Operations（四半期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ni4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "GAAP純利益",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "GAAP純利益",
+          "value": 15719,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Operations（四半期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "cfo3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF",
+          "value": 14197,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "cfo4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF",
+          "value": 14289,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "cap3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）",
+          "value": -532,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "cap4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）",
+          "value": -945,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "net-income-change",
+          "operation": "difference",
+          "inputs": [
+            "ni4",
+            "ni3"
+          ],
+          "value": 2631,
+          "definition": "net-income-change",
+          "precision": 0
+        },
+        {
+          "id": "cfo-change",
+          "operation": "difference",
+          "inputs": [
+            "cfo4",
+            "cfo3"
+          ],
+          "value": 92,
+          "definition": "cfo-change",
+          "precision": 0
+        },
+        {
+          "id": "capex-increase",
+          "operation": "difference",
+          "inputs": [
+            "cap3",
+            "cap4"
+          ],
+          "value": 413,
+          "definition": "capex-increase",
+          "precision": 0
+        },
+        {
+          "id": "fcf3",
+          "operation": "sum",
+          "inputs": [
+            "cfo3",
+            "cap3"
+          ],
+          "value": 13665,
+          "definition": "fcf3",
+          "precision": 0
+        },
+        {
+          "id": "fcf4",
+          "operation": "sum",
+          "inputs": [
+            "cfo4",
+            "cap4"
+          ],
+          "value": 13344,
+          "definition": "fcf4",
+          "precision": 0
+        },
+        {
+          "id": "fcf-change",
+          "operation": "difference",
+          "inputs": [
+            "fcf4",
+            "fcf3"
+          ],
+          "value": -321,
+          "definition": "fcf-change",
+          "precision": 0
+        }
+      ]
+    },
+    {
+      "id": "receivable-stock",
+      "question": "receivable-stock",
+      "definition": "receivable-stock",
+      "claim": "期末の売掛金残高も137.07億ドルから199.10億ドルに増えた。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "ar-end3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売掛金期末残高（純額）",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売掛金期末残高（純額）"
+        },
+        {
+          "id": "ar-end4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売掛金期末残高（純額）",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売掛金期末残高（純額）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "ar-end3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売掛金期末残高（純額）",
+          "periodStart": "2026-05-04",
+          "periodEnd": "2026-08-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売掛金期末残高（純額）",
+          "value": 13707,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+            "publishedOn": "2026-09-02",
+            "locator": "Condensed Consolidated Balance Sheets・Trade accounts receivable, net",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ar-end4",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "売掛金期末残高（純額）",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "売掛金期末残高（純額）",
+          "value": 19910,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Balance Sheets・Trade accounts receivable, net",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "yoy-and-fy",
+      "question": "yoy-and-fy",
+      "definition": "yoy-and-fy",
+      "claim": "Q4のフリーCFは前年同期の74.66億ドルから133.44億ドルへ増加した。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "c0",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2025-08-04",
+          "periodEnd": "2025-11-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF"
+        },
+        {
+          "id": "k0",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2025-08-04",
+          "periodEnd": "2025-11-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）"
+        },
+        {
+          "id": "c1",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF"
+        },
+        {
+          "id": "k1",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）"
+        },
+        {
+          "id": "c2",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2024-11-04",
+          "periodEnd": "2025-11-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF"
+        },
+        {
+          "id": "k2",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2024-11-04",
+          "periodEnd": "2025-11-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）"
+        },
+        {
+          "id": "c3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2025-11-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF"
+        },
+        {
+          "id": "k3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2025-11-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "c0",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2025-08-04",
+          "periodEnd": "2025-11-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF",
+          "value": 7703,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "k0",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2025-08-04",
+          "periodEnd": "2025-11-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）",
+          "value": -237,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "c1",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF",
+          "value": 14289,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "k1",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2026-08-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）",
+          "value": -945,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "c2",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2024-11-04",
+          "periodEnd": "2025-11-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF",
+          "value": 27537,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "k2",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2024-11-04",
+          "periodEnd": "2025-11-02",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）",
+          "value": -623,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "c3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "営業CF",
+          "periodStart": "2025-11-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "営業CF",
+          "value": 47239,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "k3",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "設備支出（負のCF）",
+          "periodStart": "2025-11-03",
+          "periodEnd": "2026-11-01",
+          "unit": "百万ドル",
+          "basis": "actual",
+          "definition": "設備支出（負のCF）",
+          "value": -1958,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "Condensed Consolidated Statements of Cash Flows（四半期・通期）",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "fcf0",
+          "operation": "sum",
+          "inputs": [
+            "c0",
+            "k0"
+          ],
+          "value": 7466,
+          "definition": "fcf0",
+          "precision": 0
+        },
+        {
+          "id": "fcf1",
+          "operation": "sum",
+          "inputs": [
+            "c1",
+            "k1"
+          ],
+          "value": 13344,
+          "definition": "fcf1",
+          "precision": 0
+        },
+        {
+          "id": "fcf2",
+          "operation": "sum",
+          "inputs": [
+            "c2",
+            "k2"
+          ],
+          "value": 26914,
+          "definition": "fcf2",
+          "precision": 0
+        },
+        {
+          "id": "fcf3",
+          "operation": "sum",
+          "inputs": [
+            "c3",
+            "k3"
+          ],
+          "value": 45281,
+          "definition": "fcf3",
+          "precision": 0
+        }
+      ]
+    },
+    {
+      "id": "share-price",
+      "question": "share-price",
+      "definition": "share-price",
+      "claim": "なお、Reutersは決算公表後の時間外で株価が約3％高と報じた。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "extended",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "決算公表後の時間外株価の騰落率（概数）",
+          "periodStart": "2026-12-09",
+          "periodEnd": "2026-12-09",
+          "unit": "％",
+          "basis": "market",
+          "definition": "決算公表後の時間外株価の騰落率（概数）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "extended",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "決算公表後の時間外株価の騰落率（概数）",
+          "periodStart": "2026-12-09",
+          "periodEnd": "2026-12-09",
+          "unit": "％",
+          "basis": "market",
+          "definition": "決算公表後の時間外株価の騰落率（概数）",
+          "value": 3,
+          "source": {
+            "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+            "publishedOn": "2026-12-09",
+            "locator": "報道冒頭・決算後時間外、観測時点",
+            "kind": "secondary",
+            "primaryUnavailableReason": "決算発表直後の時間外の時点値について、取引所の公開原表は未確認。Reutersが観測した時点の概数としてのみ使用。"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "outlook",
+      "question": "outlook",
+      "definition": "outlook",
+      "claim": "会社は次の四半期にAI半導体売上260億ドル、全社売上387億ドルを見込む。",
+      "status": "ready",
+      "requiredInputs": [
+        {
+          "id": "next-ai",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "AI半導体売上",
+          "periodStart": "2026-11-02",
+          "periodEnd": "2027-01-31",
+          "unit": "百万ドル",
+          "basis": "company-forecast",
+          "definition": "AI半導体売上"
+        },
+        {
+          "id": "next-total",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "全社売上高",
+          "periodStart": "2026-11-02",
+          "periodEnd": "2027-01-31",
+          "unit": "百万ドル",
+          "basis": "company-forecast",
+          "definition": "全社売上高"
+        }
+      ],
+      "observations": [
+        {
+          "id": "next-ai",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "AI半導体売上",
+          "periodStart": "2026-11-02",
+          "periodEnd": "2027-01-31",
+          "unit": "百万ドル",
+          "basis": "company-forecast",
+          "definition": "AI半導体売上",
+          "value": 26000,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "CEOコメント（会社公表概数）",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "next-total",
+          "entity": "Broadcom連結（AVGO）",
+          "metric": "全社売上高",
+          "periodStart": "2026-11-02",
+          "periodEnd": "2027-01-31",
+          "unit": "百万ドル",
+          "basis": "company-forecast",
+          "definition": "全社売上高",
+          "value": 38700,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+            "publishedOn": "2026-12-09",
+            "locator": "First Quarter Fiscal Year 2027 Business Outlook",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    }
+  ],
+  "articleSha256": "abaf22663ac4e4eca51df927e3c71dc307cbc4346437d58816f639dc0d40e1dc"
+}
