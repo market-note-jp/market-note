@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
-  "observedAt": "2026-12-10T15:45:00+09:00",
-  "retrieved": "2026-12-10T18:16:50.555128+09:00",
+  "date": "2026-12-11",
+  "observedAt": "2026-12-11T15:45:00+09:00",
+  "retrieved": "2026-12-11T18:07:45.151854+09:00",
   "source": {
     "prices": {
       "name": "トレーダーズ・ウェブ 日経225銘柄",
@@ -10,45 +10,45 @@
     "constituents": {
       "name": "日経平均プロフィル 構成銘柄一覧",
       "url": "https://indexes.nikkei.co.jp/nkave/index/component?idx=nk225",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "validation": {
       "name": "日経平均プロフィル 日次サマリー",
-      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261211&idx=nk225",
       "retrievedFrom": "https://indexes.nikkei.co.jp/nkave/archives/summary",
-      "verifiedDate": "2026-12-10",
-      "verifiedAt": "2026-12-10T18:17:09.002993+09:00"
+      "verifiedDate": "2026-12-11",
+      "verifiedAt": "2026-12-11T18:08:06.779743+09:00"
     }
   },
   "method": {
     "returnPct": "change/(close-change)*100",
     "equalWeightDailyReturnPct": "arithmetic mean of 225 daily returns; all constituents equal at start of day",
     "dividendsIncluded": false,
-    "historyAvailable": "33 verified daily return observations since 2026-10-22; 2026-11-26 and 2026-11-27 were recovered from fully verified historical closing inputs, with provenance in dated archives."
+    "historyAvailable": "34 verified daily return observations since 2026-10-22; 2026-11-26 and 2026-11-27 were recovered from fully verified historical closing inputs, with provenance in dated archives."
   },
   "validation": {
     "count": 225,
     "constituentSetMatch": true,
-    "officialUp": 168,
-    "officialDown": 55,
-    "officialFlat": 2,
-    "calculatedUp": 168,
-    "calculatedDown": 55,
-    "calculatedFlat": 2,
-    "maxAbsoluteDifferenceVsDisplayedReturnPp": 0.004976525821596356
+    "officialUp": 18,
+    "officialDown": 207,
+    "officialFlat": 0,
+    "calculatedUp": 18,
+    "calculatedDown": 207,
+    "calculatedFlat": 0,
+    "maxAbsoluteDifferenceVsDisplayedReturnPp": 0.005000729820463956
   },
   "metrics": {
-    "nikkeiClose": 59814.04,
-    "nikkeiPreviousClose": 59354.99,
-    "nikkeiChange": 459.05,
-    "nikkeiReturnPct": 0.7733974851988014,
-    "equalWeightReturnPct": 0.7620379640473455,
-    "medianReturnPct": 0.6095238095238096,
-    "advancers": 168,
-    "decliners": 55,
-    "unchanged": 2,
-    "advancerPct": 74.66666666666667,
-    "nikkeiMinusEqualWeightPp": 0.011359521151455866
+    "nikkeiClose": 57564.61,
+    "nikkeiPreviousClose": 59814.04,
+    "nikkeiChange": -2249.43,
+    "nikkeiReturnPct": -3.7607056804723435,
+    "equalWeightReturnPct": -2.782042991372889,
+    "medianReturnPct": -2.619521912350598,
+    "advancers": 18,
+    "decliners": 207,
+    "unchanged": 0,
+    "advancerPct": 8.0,
+    "nikkeiMinusEqualWeightPp": -0.9786626890994545
   },
   "baseDate": "2026-10-22",
   "baseValue": 100,
@@ -537,6 +537,16 @@
         "down": 55,
         "flat": 2,
         "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+      },
+      {
+        "date": "2026-12-11",
+        "close": 57564.61,
+        "change": -2249.43,
+        "changePct": -3.7607056804723435,
+        "up": 18,
+        "down": 207,
+        "flat": 0,
+        "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261211&idx=nk225"
       }
     ],
     "weights": [
@@ -564,8 +574,8 @@
     "weightDate": "2026-10-23"
   },
   "schemaVersion": 1,
-  "level": 99.10451405348802,
-  "pointChange": 0.7495025273721438,
+  "level": 96.3473838661288,
+  "pointChange": -2.7571301873592233,
   "history": [
     {
       "date": "2026-10-22",
@@ -1008,6 +1018,19 @@
       "unchanged": 2,
       "count": 225,
       "maEligible": 225
+    },
+    {
+      "date": "2026-12-11",
+      "ew": 96.3473838661288,
+      "return": -0.02782042991372889,
+      "median": -0.02619521912350598,
+      "advanceRatio": 8.0,
+      "aboveMA25": 36.44444444444444,
+      "advancers": 18,
+      "decliners": 207,
+      "unchanged": 0,
+      "count": 225,
+      "maEligible": 225
     }
   ],
   "calendar": {
@@ -1060,9 +1083,9 @@
     ],
     "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
   },
-  "inputSHA256": "efbcd7fe1be4f063079ee0f27e912bd062fdafed7f9847ed12024f08ebbd8ac4",
+  "inputSHA256": "d41140abebfacbf16a811949471929db8bb3366d9d2817582a5b2f43024f03be",
   "constituentsSHA256": "5e586415a809736f2dd5edf1ab738f927f458301919fd720d9d9a84d751723b6",
-  "updatedAt": "2026-12-10T18:16:50.555128+09:00",
+  "updatedAt": "2026-12-11T18:07:45.151854+09:00",
   "automation": {
     "timezone": "Asia/Tokyo",
     "window": "取引終了後の平日夕方",
