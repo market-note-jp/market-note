@@ -1,0 +1,782 @@
+{
+  "version": 1,
+  "articleSlug": "company-general-packer-2026-12-11",
+  "checkedAt": "2026-12-11T19:14:00+09:00",
+  "informationCutoff": "2026-12-11T15:30:00+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "PDFの千円値を百万円へ換算して確認。セグメント調整額は同額。上期計画の丸め値との差は逆算で単独予想とは扱わない。費用額、受注、発表後の株価反応・市場予想・四半期CFは数値化しない。",
+  "comparisons": [
+    {
+      "id": "q1",
+      "question": "8〜10月の連結営業益は何倍か",
+      "definition": "連結・8〜10月実績の対前年同期",
+      "claim": "営業利益が前年同期の約3.5倍になった。",
+      "status": "ready",
+      "observations": [
+        {
+          "id": "r0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 1995.996,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "r1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 2845.58,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "p0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 107.06,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "p1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 375.688,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "r0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "r1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "p0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "p1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "営業利益の前年同期比率",
+          "operation": "ratio-percent",
+          "inputs": [
+            "p1",
+            "p0"
+          ],
+          "definition": "営業利益の前年同期比率",
+          "value": 350.914,
+          "precision": 3
+        }
+      ]
+    },
+    {
+      "id": "segment",
+      "question": "全社増益はどこから来たか",
+      "definition": "前年同期差；調整額は両期0.150百万円",
+      "claim": "連結の営業増益268.6百万円は、包装機械の増益378.2百万円と、生産機械の赤字拡大109.5百万円に分けられる。",
+      "status": "ready",
+      "observations": [
+        {
+          "id": "p0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 107.06,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "p1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 375.688,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "bag0",
+          "entity": "ゼネラルパッカー連結（6267）・包装機械",
+          "metric": "セグメント利益又は損失",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント利益又は損失",
+          "value": 152.594,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 9,
+            "locator": "セグメント情報・利益又は損失",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "bag1",
+          "entity": "ゼネラルパッカー連結（6267）・包装機械",
+          "metric": "セグメント利益又は損失",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント利益又は損失",
+          "value": 530.754,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 9,
+            "locator": "セグメント情報・利益又は損失",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "prod0",
+          "entity": "ゼネラルパッカー連結（6267）・生産機械",
+          "metric": "セグメント利益又は損失",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント利益又は損失",
+          "value": -45.683,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 9,
+            "locator": "セグメント情報・利益又は損失",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "prod1",
+          "entity": "ゼネラルパッカー連結（6267）・生産機械",
+          "metric": "セグメント利益又は損失",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント利益又は損失",
+          "value": -155.215,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 9,
+            "locator": "セグメント情報・利益又は損失",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "p0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "p1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "bag0",
+          "entity": "ゼネラルパッカー連結（6267）・包装機械",
+          "metric": "セグメント利益又は損失",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント利益又は損失"
+        },
+        {
+          "id": "bag1",
+          "entity": "ゼネラルパッカー連結（6267）・包装機械",
+          "metric": "セグメント利益又は損失",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント利益又は損失"
+        },
+        {
+          "id": "prod0",
+          "entity": "ゼネラルパッカー連結（6267）・生産機械",
+          "metric": "セグメント利益又は損失",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント利益又は損失"
+        },
+        {
+          "id": "prod1",
+          "entity": "ゼネラルパッカー連結（6267）・生産機械",
+          "metric": "セグメント利益又は損失",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "セグメント利益又は損失"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "全社増益",
+          "operation": "difference",
+          "inputs": [
+            "p1",
+            "p0"
+          ],
+          "definition": "全社増益",
+          "value": 268.628,
+          "precision": 3
+        },
+        {
+          "id": "包装機械増益",
+          "operation": "difference",
+          "inputs": [
+            "bag1",
+            "bag0"
+          ],
+          "definition": "包装機械増益",
+          "value": 378.16,
+          "precision": 3
+        },
+        {
+          "id": "生産機械の損失増",
+          "operation": "difference",
+          "inputs": [
+            "prod0",
+            "prod1"
+          ],
+          "definition": "生産機械の損失増",
+          "value": 109.532,
+          "precision": 3
+        }
+      ]
+    },
+    {
+      "id": "guidance",
+      "question": "会社の上期・通期見通し",
+      "definition": "2027年7月期の据置予想・通期前年比は短信公表値",
+      "claim": "会社は上期（8〜1月）の営業利益予想557百万円、通期予想1,193百万円（前期比8.2％減）を据え置いた。",
+      "status": "ready",
+      "observations": [
+        {
+          "id": "hp1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-01-31",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "営業利益",
+          "value": 557,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 1,
+            "locator": "連結業績予想",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "yp",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-07-31",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "営業利益",
+          "value": 1193,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 1,
+            "locator": "連結業績予想",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "yg",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益前年比",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-07-31",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "営業利益前年比",
+          "value": -8.2,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 1,
+            "locator": "連結業績予想",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "hp1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-01-31",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "営業利益"
+        },
+        {
+          "id": "yp",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-07-31",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "営業利益"
+        },
+        {
+          "id": "yg",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益前年比",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-07-31",
+          "unit": "％",
+          "basis": "company-forecast",
+          "definition": "営業利益前年比"
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "q2-only",
+      "question": "11〜1月単独の会社上期予想が含意する収益は",
+      "definition": "上期からQ1を控除。前年は実績、今期は会社予想から逆算。",
+      "claim": "売上高は約12％増える一方、営業利益は約29％減る計算だ。",
+      "status": "ready",
+      "observations": [
+        {
+          "id": "r0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 1995.996,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "r1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 2845.58,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "p0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 107.06,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "p1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 375.688,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "hr0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2026-01-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高",
+          "value": 4593.416,
+          "source": {
+            "url": "https://www.general-packer.co.jp/assets/documents/ir/gp_260306tanshin.pdf",
+            "publishedOn": "2026-03-06",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "hp0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2026-01-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益",
+          "value": 361.924,
+          "source": {
+            "url": "https://www.general-packer.co.jp/assets/documents/ir/gp_260306tanshin.pdf",
+            "publishedOn": "2026-03-06",
+            "pdfPage": 7,
+            "locator": "連結損益計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "hr1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-01-31",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "売上高",
+          "value": 5746,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 1,
+            "locator": "連結業績予想",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "hp1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-01-31",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "営業利益",
+          "value": 557,
+          "source": {
+            "url": "https://www.release.tdnet.info/inbs/140120261210594761.pdf",
+            "publishedOn": "2026-12-11",
+            "pdfPage": 1,
+            "locator": "連結業績予想",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "r0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "r1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "p0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "p1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "hr0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2026-01-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高"
+        },
+        {
+          "id": "hp0",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2025-08-01",
+          "periodEnd": "2026-01-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益"
+        },
+        {
+          "id": "hr1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "売上高",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-01-31",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "売上高"
+        },
+        {
+          "id": "hp1",
+          "entity": "ゼネラルパッカー連結（6267）",
+          "metric": "営業利益",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2027-01-31",
+          "unit": "百万円",
+          "basis": "company-forecast",
+          "definition": "営業利益"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "前年Q2売上",
+          "operation": "difference",
+          "inputs": [
+            "hr0",
+            "r0"
+          ],
+          "definition": "前年Q2売上",
+          "value": 2597.42,
+          "precision": 3
+        },
+        {
+          "id": "今期Q2売上逆算",
+          "operation": "difference",
+          "inputs": [
+            "hr1",
+            "r1"
+          ],
+          "definition": "今期Q2売上逆算",
+          "value": 2900.42,
+          "precision": 3
+        },
+        {
+          "id": "前年Q2営業利益",
+          "operation": "difference",
+          "inputs": [
+            "hp0",
+            "p0"
+          ],
+          "definition": "前年Q2営業利益",
+          "value": 254.864,
+          "precision": 3
+        },
+        {
+          "id": "今期Q2営業利益逆算",
+          "operation": "difference",
+          "inputs": [
+            "hp1",
+            "p1"
+          ],
+          "definition": "今期Q2営業利益逆算",
+          "value": 181.312,
+          "precision": 3
+        },
+        {
+          "id": "Q2売上前年同期比",
+          "operation": "growth-percent",
+          "inputs": [
+            "今期Q2売上逆算",
+            "前年Q2売上"
+          ],
+          "definition": "Q2売上前年同期比",
+          "value": 11.7,
+          "precision": 1
+        },
+        {
+          "id": "Q2営業利益前年同期比",
+          "operation": "growth-percent",
+          "inputs": [
+            "今期Q2営業利益逆算",
+            "前年Q2営業利益"
+          ],
+          "definition": "Q2営業利益前年同期比",
+          "value": -28.9,
+          "precision": 1
+        },
+        {
+          "id": "前年Q2営業利益率",
+          "operation": "ratio-percent",
+          "inputs": [
+            "前年Q2営業利益",
+            "前年Q2売上"
+          ],
+          "definition": "前年Q2営業利益率",
+          "value": 9.8,
+          "precision": 1
+        },
+        {
+          "id": "今期Q2営業利益率逆算",
+          "operation": "ratio-percent",
+          "inputs": [
+            "今期Q2営業利益逆算",
+            "今期Q2売上逆算"
+          ],
+          "definition": "今期Q2営業利益率逆算",
+          "value": 6.3,
+          "precision": 1
+        }
+      ]
+    }
+  ],
+  "articleSha256": "2fa2aac98406a7ea26f421a5b41de3c39f560a611dd9c7ac78a84d477bb3a5fb"
+}
