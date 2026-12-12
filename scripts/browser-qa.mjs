@@ -117,6 +117,27 @@ try {
       report.accessibility.push({ width, route, violations });
     }
   }
+  async function openPlannerFrom(menu) {
+    const link = menu.getByRole("link", { name: "マイカレンダー", exact: true });
+    assert.equal(await link.getAttribute("href"), "/market-note/calendar/my/");
+    await link.click();
+    await page.waitForURL(base + "calendar/my/");
+    await page.getByRole("heading", { name: "マイカレンダー", exact: true }).waitFor();
+    assert.equal(await page.getByRole("button", { name: "残高管理", exact: true }).isVisible(), true);
+  }
+
+  await page.goto(base + "#articles", { waitUntil: "networkidle" });
+  const desktopMenu = page.getByRole("navigation", { name: "メインナビゲーション", exact: true });
+  for (const width of [1081, 1280, 1536, 1920]) {
+    await page.setViewportSize({ width, height: 900 });
+    const market = await desktopMenu.getByRole("link", { name: "市場カレンダー", exact: true }).boundingBox();
+    const planner = await desktopMenu.getByRole("link", { name: "マイカレンダー", exact: true }).boundingBox();
+    assert.ok(market && planner && market.y === planner.y && market.x + market.width <= planner.x &&
+      planner.x + planner.width <= width, `Calendar links must fit on one row at ${width}px`);
+  }
+  await openPlannerFrom(desktopMenu);
+  report.interactions.push("Desktop menu opens the standalone personal calendar from #articles");
+
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(base, { waitUntil: "networkidle" });
   const toggle = page.getByRole("button", { name: "メニューを開く", exact: true });
@@ -132,12 +153,7 @@ try {
   assert.equal(await page.locator(".month-heading h2").textContent(), "2026年10月");
   assert.equal(await page.evaluate(() => document.body.style.overflow), "");
   await toggle.click();
-  const plannerLink = page.locator("#mobile-menu").getByRole("link", { name: "マイカレンダー", exact: true });
-  assert.equal(await plannerLink.getAttribute("href"), "/market-note/calendar/my/");
-  await plannerLink.click();
-  await page.waitForURL(base + "calendar/my/");
-  await page.getByRole("heading", { name: "マイカレンダー", exact: true }).waitFor();
-  assert.equal(await page.getByRole("button", { name: "残高管理", exact: true }).isVisible(), true);
+  await openPlannerFrom(page.locator("#mobile-menu"));
   report.interactions.push("Mobile menu opens the standalone personal calendar from a nested page");
   await page.goBack({ waitUntil: "networkidle" });
   await page.goto(base, { waitUntil: "networkidle" });

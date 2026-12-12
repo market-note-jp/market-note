@@ -5,6 +5,7 @@ import { articleFeedUrl, siteUrl } from "../lib/site-url.mjs";
 import "./news/navigation.css";
 
 export function SiteHeader() {
+  const plannerPath = new URL("calendar/my/", siteUrl).pathname;
   return (
     <header className="site-header">
       <a className="skip-link" href="#main-content">本文へ移動</a>
@@ -15,8 +16,9 @@ export function SiteHeader() {
         </Link>
         <nav className="desktop-navigation" aria-label="メインナビゲーション">
           {siteLinks.map(({ href, label }) => <Link key={href} href={href}>{label}</Link>)}
+          <a href={plannerPath} rel="noreferrer">マイカレンダー</a>
         </nav>
-        <MobileNavigation plannerPath={new URL("calendar/my/", siteUrl).pathname} />
+        <MobileNavigation plannerPath={plannerPath} />
       </div>
     </header>
   );
