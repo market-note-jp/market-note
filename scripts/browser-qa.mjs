@@ -95,8 +95,14 @@ try {
   for (const width of [360, 390, 768, 1440]) {
     await page.setViewportSize({ width, height: 1000 });
     for (const [label, route] of Object.entries(routes)) {
-      const response = await page.goto(base + route, { waitUntil: "networkidle" });
+      const isKura = label === "dec12kura";
+      const response = await page.goto(base + route, { waitUntil: isKura ? "domcontentloaded" : "networkidle" });
       assert.equal(response?.status(), 200, `Active route must be served: ${route}`);
+      if (isKura) {
+        await page.getByRole("heading", { name: /くら寿司：営業CFは増えたのに/, level: 1 }).waitFor({ state: "visible" });
+        await page.getByRole("cell", { name: "−1,851", exact: true }).waitFor({ state: "visible" });
+        await page.getByRole("link", { name: /連結キャッシュ・フロー計算書/ }).waitFor({ state: "visible" });
+      }
       assert.equal(await page.locator('a[href*="/airi"]').count(), 0, `Retired AIRI link: ${route}`);
       const overflowing = await page.evaluate(() => Array.from(document.querySelectorAll("body *")).filter(element => {
         if (element.closest(".table-wrap") || element.tagName === "SCRIPT") return false;
