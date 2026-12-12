@@ -1,0 +1,891 @@
+{
+  "version": 1,
+  "articleSlug": "company-kura-sushi-results-2026-12-12",
+  "articleSha256": "6a9a97a42cd29e86a0b784202272da4a721b67be5767dc533d9113e567840bc8",
+  "checkedAt": "2026-12-12T19:26:47+09:00",
+  "informationCutoff": "2026-12-10T23:59:59+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "連結実績の通期比較。家賃全体・維持投資・成長投資の内訳、税支払減少の理由と持続性、株価反応、市場予想は数値化しない。",
+  "comparisons": [
+    {
+      "id": "ops",
+      "question": "増収減益か",
+      "definition": "連結の売上高と営業利益の前年比",
+      "status": "ready",
+      "claim": "増収・営業減益だった",
+      "observations": [
+        {
+          "id": "sales0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "売上高",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高（記載の符号、百万円未満切捨て）",
+          "value": 245109,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 1,
+            "locator": "連結経営成績",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "sales1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "売上高",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高（記載の符号、百万円未満切捨て）",
+          "value": 258793,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 1,
+            "locator": "連結経営成績",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業利益",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益（記載の符号、百万円未満切捨て）",
+          "value": 5460,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 1,
+            "locator": "連結経営成績",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "op1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業利益",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益（記載の符号、百万円未満切捨て）",
+          "value": 4062,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 1,
+            "locator": "連結経営成績",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "sales0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "売上高",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "sales1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "売上高",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "売上高（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "op0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業利益",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "op1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業利益",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業利益（記載の符号、百万円未満切捨て）"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "saleschange",
+          "operation": "difference",
+          "inputs": [
+            "sales1",
+            "sales0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": 13684
+        },
+        {
+          "id": "opchange",
+          "operation": "difference",
+          "inputs": [
+            "op1",
+            "op0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": -1398
+        }
+      ]
+    },
+    {
+      "id": "residual",
+      "question": "設備とリースを引くとどうなるか",
+      "definition": "営業CFに有形・無形固定資産取得とリース債務返済の支出を加える（支出は負）",
+      "status": "ready",
+      "claim": "現金収支は2.33億円のプラスから18.51億円のマイナスに転じた。",
+      "observations": [
+        {
+          "id": "ocf0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）",
+          "value": 14869,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ocf1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）",
+          "value": 15966,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "fixed0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有形固定資産の取得による支出",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産の取得による支出（記載の符号、百万円未満切捨て）",
+          "value": -10243,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "fixed1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有形固定資産の取得による支出",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産の取得による支出（記載の符号、百万円未満切捨て）",
+          "value": -13582,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "intg0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "無形固定資産の取得による支出",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産の取得による支出（記載の符号、百万円未満切捨て）",
+          "value": -813,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "intg1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "無形固定資産の取得による支出",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産の取得による支出（記載の符号、百万円未満切捨て）",
+          "value": -350,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "lease0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "リース債務の返済による支出",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "リース債務の返済による支出（記載の符号、百万円未満切捨て）",
+          "value": -3580,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "lease1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "リース債務の返済による支出",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "リース債務の返済による支出（記載の符号、百万円未満切捨て）",
+          "value": -3885,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "ocf0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "ocf1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "fixed0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有形固定資産の取得による支出",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産の取得による支出（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "fixed1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有形固定資産の取得による支出",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有形固定資産の取得による支出（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "intg0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "無形固定資産の取得による支出",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産の取得による支出（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "intg1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "無形固定資産の取得による支出",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "無形固定資産の取得による支出（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "lease0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "リース債務の返済による支出",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "リース債務の返済による支出（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "lease1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "リース債務の返済による支出",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "リース債務の返済による支出（記載の符号、百万円未満切捨て）"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "cap0",
+          "operation": "sum",
+          "inputs": [
+            "fixed0",
+            "intg0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": -11056
+        },
+        {
+          "id": "cap1",
+          "operation": "sum",
+          "inputs": [
+            "fixed1",
+            "intg1"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": -13932
+        },
+        {
+          "id": "res0",
+          "operation": "sum",
+          "inputs": [
+            "ocf0",
+            "cap0",
+            "lease0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": 233
+        },
+        {
+          "id": "res1",
+          "operation": "sum",
+          "inputs": [
+            "ocf1",
+            "cap1",
+            "lease1"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": -1851
+        }
+      ]
+    },
+    {
+      "id": "tax",
+      "question": "営業CF増を税支払いで説明できるか",
+      "definition": "営業CFから符号つき法人税等の現金支払いを差し引く",
+      "status": "ready",
+      "claim": "支払税額を足し戻した営業CFは177.80億円から172.85億円へ減った。",
+      "observations": [
+        {
+          "id": "ocf0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）",
+          "value": 14869,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ocf1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）",
+          "value": 15966,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "tax0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "法人税等の支払額",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "法人税等の支払額（記載の符号、百万円未満切捨て）",
+          "value": -2911,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "tax1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "法人税等の支払額",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "法人税等の支払額（記載の符号、百万円未満切捨て）",
+          "value": -1319,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "ocf0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "ocf1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "tax0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "法人税等の支払額",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "法人税等の支払額（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "tax1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "法人税等の支払額",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "法人税等の支払額（記載の符号、百万円未満切捨て）"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "ocfchange",
+          "operation": "difference",
+          "inputs": [
+            "ocf1",
+            "ocf0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": 1097
+        },
+        {
+          "id": "taxchange",
+          "operation": "difference",
+          "inputs": [
+            "tax1",
+            "tax0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": 1592
+        },
+        {
+          "id": "pretax0",
+          "operation": "difference",
+          "inputs": [
+            "ocf0",
+            "tax0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": 17780
+        },
+        {
+          "id": "pretax1",
+          "operation": "difference",
+          "inputs": [
+            "ocf1",
+            "tax1"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": 17285
+        }
+      ]
+    },
+    {
+      "id": "securities",
+      "question": "投資CFの改善と証券売買",
+      "definition": "営業CFと投資CFの合算、証券取得と売却・償還の差引",
+      "status": "ready",
+      "claim": "その差し引きは66.81億円の支出超過から11.13億円の収入超過に変わった。",
+      "observations": [
+        {
+          "id": "ocf0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）",
+          "value": 14869,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "ocf1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）",
+          "value": 15966,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "icf0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "投資CF",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "投資CF（記載の符号、百万円未満切捨て）",
+          "value": -18550,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "icf1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "投資CF",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "投資CF（記載の符号、百万円未満切捨て）",
+          "value": -13834,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "secb0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有価証券及び投資有価証券の取得による支出",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有価証券及び投資有価証券の取得による支出（記載の符号、百万円未満切捨て）",
+          "value": -11118,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "secb1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有価証券及び投資有価証券の取得による支出",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有価証券及び投資有価証券の取得による支出（記載の符号、百万円未満切捨て）",
+          "value": -5532,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "secs0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有価証券及び投資有価証券の売却及び償還による収入",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有価証券及び投資有価証券の売却及び償還による収入（記載の符号、百万円未満切捨て）",
+          "value": 4437,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "secs1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有価証券及び投資有価証券の売却及び償還による収入",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有価証券及び投資有価証券の売却及び償還による収入（記載の符号、百万円未満切捨て）",
+          "value": 6645,
+          "source": {
+            "url": "https://www.kurasushi.co.jp/company/ir/upload_file/tdnrelease/2695_20261209594109_P01_.pdf",
+            "publishedOn": "2026-12-10",
+            "pdfPage": 12,
+            "locator": "連結キャッシュ・フロー計算書",
+            "kind": "primary"
+          }
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "ocf0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "ocf1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "営業CF",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "営業CF（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "icf0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "投資CF",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "投資CF（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "icf1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "投資CF",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "投資CF（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "secb0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有価証券及び投資有価証券の取得による支出",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有価証券及び投資有価証券の取得による支出（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "secb1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有価証券及び投資有価証券の取得による支出",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有価証券及び投資有価証券の取得による支出（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "secs0",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有価証券及び投資有価証券の売却及び償還による収入",
+          "periodStart": "2024-11-01",
+          "periodEnd": "2025-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有価証券及び投資有価証券の売却及び償還による収入（記載の符号、百万円未満切捨て）"
+        },
+        {
+          "id": "secs1",
+          "entity": "くら寿司連結（2695）",
+          "metric": "有価証券及び投資有価証券の売却及び償還による収入",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "unit": "百万円",
+          "basis": "actual",
+          "definition": "有価証券及び投資有価証券の売却及び償還による収入（記載の符号、百万円未満切捨て）"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "total0",
+          "operation": "sum",
+          "inputs": [
+            "ocf0",
+            "icf0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": -3681
+        },
+        {
+          "id": "total1",
+          "operation": "sum",
+          "inputs": [
+            "ocf1",
+            "icf1"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": 2132
+        },
+        {
+          "id": "sec0",
+          "operation": "sum",
+          "inputs": [
+            "secb0",
+            "secs0"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": -6681
+        },
+        {
+          "id": "sec1",
+          "operation": "sum",
+          "inputs": [
+            "secb1",
+            "secs1"
+          ],
+          "definition": "百万円。会社公表値の算術。",
+          "precision": 0,
+          "value": 1113
+        }
+      ]
+    }
+  ]
+}
