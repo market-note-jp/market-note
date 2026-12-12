@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState, useSyncExternalStore } from "react";
+import { ArrowRight } from "lucide-react";
 import type {
   CalendarEventCategory,
   CalendarEventRegion,
@@ -65,7 +66,11 @@ function subscribeToClock(refresh: () => void) {
   return () => window.clearInterval(timer);
 }
 
-export default function MarketCalendar({ events, initialMonth }: { events: MarketCalendarEvent[]; initialMonth?: string }) {
+export default function MarketCalendar({ events, initialMonth, plannerPath }: {
+  events: MarketCalendarEvent[];
+  initialMonth?: string;
+  plannerPath?: string;
+}) {
   const months = useMemo(
     () => Array.from(new Set(events.map((event) => toMonthKey(event.date)))).sort(),
     [events],
@@ -174,6 +179,12 @@ export default function MarketCalendar({ events, initialMonth }: { events: Marke
               );
             })}
           </div>
+          {selectedDate && plannerPath && (
+            <a className="planner-day-link" href={`${plannerPath}#day=${selectedDate}`} rel="noreferrer">
+              {Number(selectedDate.slice(5, 7))}月{dateNumber(selectedDate)}日をマイカレンダーで開く
+              <ArrowRight size={16} aria-hidden="true" />
+            </a>
+          )}
         </section>
 
         <section className="event-panel" aria-live="polite" aria-label="予定一覧">

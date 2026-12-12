@@ -126,6 +126,21 @@ svg { flex-shrink: 0; }
 .intro h1 { margin-bottom: 16px; font-size: 40px; line-height: 1.3; font-weight: 650; }
 .intro > p:not(.kicker) { max-width: 850px; margin-bottom: 0; color: var(--muted); font-size: 15px; line-height: 1.85; }
 .calendar-review-note { margin-top: 15px !important; font-size: 12px !important; }
+.calendar-intro-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 18px; }
+.calendar-intro-heading h1 { margin: 0; }
+.planner-entry { display: grid; gap: 2px; padding: 13px 18px; color: var(--accent); background: var(--accent-soft); border-left: 3px solid var(--accent); }
+.planner-entry > span, .planner-day-link { display: flex; align-items: center; gap: 9px; font-size: 15px; font-weight: 650; }
+.planner-entry > span { margin-bottom: 3px; }
+.planner-entry svg:last-child, .planner-day-link svg { margin-left: auto; }
+.planner-entry small { font-size: 12px; line-height: 1.6; }
+.planner-entry small:last-child { color: #475d57; font-size: 12px; }
+.upcoming-panel .planner-entry { margin-top: 16px; padding: 12px 14px; background: var(--paper); }
+.upcoming-panel .planner-entry > span { font-size: 14px; }
+.planner-day-link { min-height: 44px; margin-top: 12px; padding: 8px 13px; color: var(--accent); background: var(--accent-soft); font-size: 13px; }
+.planner-entry:hover > span, .planner-day-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 680px) {
+  .calendar-intro-heading .planner-entry { width: 100%; padding: 12px 14px; }
+}
 .calendar-section { padding-bottom: 72px; }
 .calendar-section .section-title-row { border-top: 1px solid var(--line); padding-top: 24px; margin-bottom: 24px; }
 .calendar-section .section-title-row h2 { font-size: 22px; }

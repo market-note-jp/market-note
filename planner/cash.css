@@ -1,0 +1,102 @@
+.cashStrip,.cashLogo,.cashEdit,.cashChip,.cashDay li{
+  display:flex;align-items:center;gap:8px;
+}
+.cashStrip{
+  justify-content:space-between;flex-wrap:wrap;min-height:43px;
+  margin:0 23px 15px;padding:4px 12px 4px 14px;
+  background:#f0f7f6;color:#1d665a;border-radius:11px;font-size:.875rem;
+}
+.cashLogo{font-size:.925rem;font-weight:680;letter-spacing:-.02em;}
+.cashLogo svg,.cashDay h2 svg{width:20px;height:20px;color:#006753}
+.cashStrip button,.cashEdit{font-weight:550;font-size:.875rem;min-height:32px}
+.cashStrip .line{gap:16px}
+.cashStrip .cashToggle{color:#446d69;gap:5px}
+.cashStrip button svg,.cashEdit svg{width:16px;height:16px}
+.cashEdit{gap:3px;color:#006753}
+.cashStrip a:hover,.cashEdit:hover,.cashStrip button:hover{text-decoration:underline;text-underline-offset:3px}
+.cashPlus{color:#096c55;--cash-bg:#e2f5ed}
+.cashMinus,.settings .cashMinus{color:#b33843;--cash-bg:#ffedf0}
+.cashNeutral{color:#42585a;--cash-bg:#edf1f3}
+.cashChip{
+  position:relative;width:100%;max-width:100%;min-width:0;background:var(--cash-bg);border-radius:5px;
+  overflow:hidden;gap:4px;font-size:.8125rem;line-height:1.4;min-height:23px;
+  padding:2px 5px;margin-bottom:4px;justify-content:space-between;
+  font-variant-numeric:tabular-nums;
+}
+.cashChip:hover{filter:brightness(.96)}
+.cashChip svg{display:none}
+.cashChip span,.cashChip strong{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;text-align:left}
+.cashChip strong{font-weight:650;flex-shrink:0;max-width:100%}
+.cashChip span{flex:1}
+.cashChip.inAgenda{gap:10px;padding:8px 12px;margin:3px 0;font-size:.875rem;}
+.cashChip.inAgenda svg{display:block;width:17px;height:17px}
+.outside .cashChip{opacity:.72}
+.cashDay{border-top:1px solid var(--line);padding:15px 20px 16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+dialog .cashDay{border:0}
+.cashDay h2{font-size:1rem}
+.cashDay .icon{background:#e7f5ef;color:#176f60;width:31px;height:31px}
+.cashDay .icon:hover{background:#d2ebe3}
+.cashDay ul{list-style:none;padding:0;margin:0;max-height:245px;overflow:auto}
+.cashDay li{justify-content:space-between;gap:10px;font-size:.91rem;font-variant-numeric:tabular-nums;padding:8px 0;}
+.cashDay li:first-child{padding-top:0}.cashDay li:last-child{padding-bottom:0}
+.cashDay li+li{border-top:1px solid #f1f3f8}
+.cashDay li b,.cashDay li strong{font-weight:600;overflow-wrap:anywhere}
+.cashDay li strong{flex-shrink:0;max-width:65%}
+.cashDay li small{display:block;margin-top:2px}
+.cashTotals{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:5px 9px;background:#f3f7f5;border-radius:11px;padding:12px 13px;font-size:.875rem;color:#4e635e}
+.cashTotals :nth-child(even){text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.cashTotals :nth-child(1),.cashTotals strong{font-weight:650;color:var(--ink);padding-bottom:3px}
+.cashTotals strong.cashMinus{color:#b33843}
+.cashDay .cashEdit{align-self:flex-end;min-height:22px}
+.cashImport .line{gap:10px;flex-wrap:wrap}
+.cashImport .profile small{display:block;margin-top:6px}
+.cashForm label{display:grid;gap:6px;color:#4e635e;font-size:.89rem;font-weight:550}
+.cashForm input,.cashForm select{color:var(--ink);font-size:1rem;font-weight:450;background:white;border:1px solid #d2dfdb;border-radius:10px;min-width:0;width:100%;padding:11px 12px}
+.cashForm select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' stroke='%23546983' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") right 14px center/16px no-repeat}
+@media(min-width:601px) and (max-width:1220px){
+  .cell .cashChip span{display:none}.cell .cashChip{justify-content:center}
+}
+@media(max-width:740px){
+  .cashStrip{margin:0 12px 10px;gap:6px;padding:3px 9px;min-height:38px;}
+  .cashStrip .line{gap:12px}.cashLogo{gap:6px;font-size:.875rem}.cashStrip button,.cashEdit{font-size:.875rem}
+  .cashLogo svg{width:17px;height:17px}
+}
+@media(max-width:600px){
+  .cell .cashChip{margin:0;width:23px;height:17px;min-height:0;padding:0;justify-content:center;order:3}
+  .cell .cashChip span,.cell .cashChip strong{display:none}
+  .cell .cashChip svg{display:block;width:14px;height:14px;stroke-width:2}
+  .cell:has(.cashChip){gap:3px}
+  .cashDay{padding:14px 18px}
+}
+@media(max-width:395px){.cashToggle span{display:none}.cashToggle{min-width:28px}.cashStrip .line{gap:9px}}
+.cashStrip .line{margin-left:auto}
+.cashSummary{margin-inline-start:6px;padding-inline-start:13px;border-left:1px solid #cfdfdc;font-size:.875rem;line-height:1.25;color:#405c59;font-variant-numeric:tabular-nums}
+.cashSummary strong{margin-left:4px}
+@media(min-width:601px){
+  .cell .cashChip{flex-direction:column;gap:0;align-items:flex-start;padding:3px 6px;font-size:.82rem}
+  .cell .cashChip span{display:block;max-width:100%}
+  .cell .cashChip strong{font-size:.84rem;line-height:1.32;max-width:100%}
+}
+@media(max-width:680px){
+  .cashSummary{order:3;flex:0 0 100%;border:0;margin:0;padding:1px 0 6px;display:flex;justify-content:space-between}
+  .cashStrip{row-gap:0}
+  .cashChip.inAgenda{flex-wrap:wrap;gap:3px 6px;padding:6px 8px}
+  .cashChip.inAgenda span{flex-basis:65%}
+  .cashChip.inAgenda strong{margin-left:auto}
+}
+.cashImport .pasteField{display:grid;gap:6px;color:#445b53;font-size:.91rem}
+.cashImport .pasteField textarea{font-size:1rem;resize:vertical;width:100%;min-width:0;min-height:65px;border:1px solid #c1d3cc;border-radius:10px;background:#fbfdfc;padding:11px 13px;overflow-wrap:anywhere}
+.cashImport .primary,.cashImport .outline{flex:1 1 auto;min-height:44px}
+.cashImport .importAlternatives{display:grid;gap:10px;padding-top:14px;border-top:1px solid var(--line)}
+.cashImport p[role=alert]{margin:0;padding:8px 12px;background:#fff1f3;border-radius:8px;overflow-wrap:anywhere}
+@media(max-width:520px){
+  .cashStrip .cashToggle span{display:none}
+  .cashStrip .line{gap:9px}
+}
+@media(max-width:384px){
+  .cashStrip .line:has(.cashToggle){gap:8px}
+}
+.cashImport .pasteOption summary{cursor:pointer;font-weight:550;line-height:1.6;color:#006753}
+.cashImport .pasteOption .pasteField{margin:12px 0}
+.cashImport .pasteOption button{width:100%}
+.cashSummary strong,.cashChip.inAgenda strong{overflow-wrap:anywhere}

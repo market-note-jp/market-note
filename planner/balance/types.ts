@@ -1,0 +1,14 @@
+export type Money = number | "";
+export type Fixed = {id:string; name:string; method:"bank"|"card"; day:number; amount:Money;
+  startMonth:string; endMonth:string; paymentMonths:number[]|null};
+export type Extra = {id:string; name:string; type:string; amount:Money; date:string};
+export type Budget = {version:number; bankBalance:Money; brokerageBalance:Money; baseDate:string;
+  salaryDay:number; cardDay:number; target:Money; months:number; fixed:Fixed[]; extras:Extra[];
+  overrides:Record<string,Partial<Record<"salary"|"card",number>>>};
+export type Row = {month:string;salaryDate:string;cardDate:string;salary:number;card:number;
+  fixed:number;extra:number;net:number;bankBalance:bigint;brokerageBalance:bigint;totalBalance:bigint};
+export type Transaction = {date:string;name:string;bankChange:number;brokerageChange:number;dayEndBankBalance:bigint};
+export type Forecast = {ready:boolean;end:string;rows:Row[];openingBalance:bigint;endBalance:bigint;
+  difference:bigint;monthlyNet:bigint;minBankBalance:bigint;minDate:string;targetDate:string|null;
+  totals:Record<string,bigint>;eventCount:number;warnings:string[];
+  ledgerPage:(offset:number,size:number)=>Transaction[]};

@@ -13,7 +13,7 @@ function subscribeToClock(refresh: () => void) {
   return () => window.clearInterval(timer);
 }
 
-export default function UpcomingEvents({ today }: { today?: string }) {
+export default function UpcomingEvents({ today, plannerPath = "./calendar/my/" }: { today?: string; plannerPath?: string }) {
   // Render a neutral shell during static export, then select using the visitor's JST date.
   const clockToday = useSyncExternalStore(subscribeToClock, todayInJapan, () => "");
   const liveToday = today ?? clockToday;
@@ -27,5 +27,9 @@ export default function UpcomingEvents({ today }: { today?: string }) {
       <div><span className={`event-type event-type-${event.category}`}>{event.category} / {event.region}</span><h4>{event.title}</h4></div><ArrowUpRight size={15} aria-hidden="true" />
     </a></li>)}</ol> : <p className="schedule-empty">現在、登録済みの今後の予定はありません。</p>}
     <Link className="calendar-all-link" href="/calendar">市場カレンダーを見る <ArrowRight size={18} aria-hidden="true" /></Link>
+    <a className="planner-entry" href={plannerPath} rel="noreferrer">
+      <span><CalendarDays size={17} aria-hidden="true" />マイカレンダー<ArrowRight size={16} aria-hidden="true" /></span>
+      <small>自分の予定・残高はこのブラウザにのみ保存</small>
+    </a>
   </aside>;
 }
