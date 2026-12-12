@@ -1,7 +1,7 @@
 import Link from "next/link";
 import MobileNavigation from "./mobile-navigation";
 import { siteLinks } from "./site-navigation";
-import { articleFeedUrl } from "../lib/site-url.mjs";
+import { articleFeedUrl, siteUrl } from "../lib/site-url.mjs";
 import "./news/navigation.css";
 
 export function SiteHeader() {
@@ -16,7 +16,7 @@ export function SiteHeader() {
         <nav className="desktop-navigation" aria-label="メインナビゲーション">
           {siteLinks.map(({ href, label }) => <Link key={href} href={href}>{label}</Link>)}
         </nav>
-        <MobileNavigation />
+        <MobileNavigation plannerPath={new URL("calendar/my/", siteUrl).pathname} />
       </div>
     </header>
   );

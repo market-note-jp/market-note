@@ -131,6 +131,14 @@ try {
   await page.getByRole("navigation", { name: "モバイルナビゲーション" }).getByRole("link", { name: /市場カレンダー/ }).click();
   assert.equal(await page.locator(".month-heading h2").textContent(), "2026年10月");
   assert.equal(await page.evaluate(() => document.body.style.overflow), "");
+  await toggle.click();
+  const plannerLink = page.locator("#mobile-menu").getByRole("link", { name: "マイカレンダー", exact: true });
+  assert.equal(await plannerLink.getAttribute("href"), "/market-note/calendar/my/");
+  await plannerLink.click();
+  await page.waitForURL(base + "calendar/my/");
+  await page.getByRole("heading", { name: "マイカレンダー", exact: true }).waitFor();
+  assert.equal(await page.getByRole("button", { name: "残高管理", exact: true }).isVisible(), true);
+  report.interactions.push("Mobile menu opens the standalone personal calendar from a nested page");
   await page.goBack({ waitUntil: "networkidle" });
   await page.goto(base, { waitUntil: "networkidle" });
   assert.equal(await page.locator(".upcoming-list time").evaluateAll(elements => elements.every(e => e.getAttribute("datetime") >= "2026-10-07")), true);

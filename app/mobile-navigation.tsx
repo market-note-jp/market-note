@@ -6,10 +6,14 @@ import { ArrowRight, Menu, X } from "lucide-react";
 
 import { siteLinks } from "./site-navigation";
 
-export default function MobileNavigation() {
+export default function MobileNavigation({ plannerPath }: { plannerPath: string }) {
   const [open, setOpen] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
+  function closeMenu() {
+    setOpen(false);
+    button.current?.focus();
+  }
   useEffect(() => {
     if (!open) return;
     const previous = document.body.style.overflow;
@@ -38,10 +42,14 @@ export default function MobileNavigation() {
     <div className="mobile-menu" id="mobile-menu" ref={panel} hidden={!open}>
       <nav aria-label="モバイルナビゲーション">
         {siteLinks.map(({ href, label }) => (
-          <Link key={href} href={href} onClick={() => { setOpen(false); button.current?.focus(); }}>
+          <Link key={href} href={href} onClick={closeMenu}>
             {label}<ArrowRight size={18} aria-hidden="true" />
           </Link>
         ))}
+        {/* The planner has its own HTML document without the site's analytics. */}
+        <a href={plannerPath} rel="noreferrer" onClick={closeMenu}>
+          マイカレンダー<ArrowRight size={18} aria-hidden="true" />
+        </a>
       </nav>
     </div>
   </div>;
