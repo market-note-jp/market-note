@@ -24,7 +24,7 @@ export type MarketCalendarEvent = {
   forecast?: MarketCalendarForecast;
 };
 
-export const marketCalendarReviewedAt = "2026-12-06";
+export const marketCalendarReviewedAt = "2026-12-13";
 
 export const marketCalendarEvents: MarketCalendarEvent[] = [
   {
@@ -2940,5 +2940,122 @@ export const marketCalendarEvents: MarketCalendarEvent[] = [
     "sourceName": "FRB G.17 公表予定",
     "sourceUrl": "https://www.federalreserve.gov/releases/g17/default.htm",
     "sourceTime": "1月15日 09:15 EST（UTC-5）（2026-12-06確認）"
+  },
+  {
+    "id": "boj-tankan-kinki-2026-12",
+    "date": "2026-12-14",
+    "time": "15:00",
+    "title": "日銀短観 近畿地区 2026年12月調査・概要",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "高",
+    "summary": "日銀大阪支店が近畿地区の結果を公表。全国短観とは対象地域が異なり、業種別計数・時系列データは翌日公表。",
+    "sourceName": "日本銀行大阪支店 公表予定",
+    "sourceUrl": "https://www3.boj.or.jp/osaka/statistics/release.html",
+    "sourceTime": "12月14日 15:00 JST（2026-12-13確認）"
+  },
+  {
+    "id": "boj-tankan-kinki-details-2026-12",
+    "date": "2026-12-15",
+    "time": "15:00",
+    "title": "日銀短観 近畿地区 2026年12月調査・業種別計数と時系列",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "近畿地区短観の業種別計数と時系列データ。前日公表の概要とは別。",
+    "sourceName": "日本銀行大阪支店 公表予定",
+    "sourceUrl": "https://www3.boj.or.jp/osaka/statistics/release.html",
+    "sourceTime": "12月15日 15:00 JST（2026-12-13確認）"
+  },
+  {
+    "id": "oracle-fy27-q2-release",
+    "date": "2026-12-15",
+    "time": "06:00以降",
+    "title": "Oracle FY2027 Q2 決算発表",
+    "category": "決算",
+    "region": "米国",
+    "importance": "高",
+    "summary": "米国12月14日の通常取引終了後に公表予定。06:00 JSTは通常取引の終了時刻で、決算資料の公表時刻は未公表。",
+    "sourceName": "Oracle 公式IR（12月7日発表）",
+    "sourceUrl": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+    "sourceTime": "12月14日 米国市場引け後（EST）、発表時刻未公表（2026-12-13確認）"
+  },
+  {
+    "id": "oracle-fy27-q2-call",
+    "date": "2026-12-15",
+    "time": "07:00",
+    "title": "Oracle FY2027 Q2 決算説明会",
+    "category": "決算",
+    "region": "米国",
+    "importance": "高",
+    "summary": "説明会の開始時刻。決算資料の公表時刻とは別。",
+    "sourceName": "Oracle 公式IR（12月7日発表）",
+    "sourceUrl": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+    "sourceTime": "12月14日 16:00 CST（UTC-6）（2026-12-13確認）"
+  },
+  {
+    "id": "nyse-mlk-day-2027",
+    "date": "2027-01-18",
+    "time": "休場",
+    "title": "NYSE現物株 休場（キング牧師記念日）",
+    "category": "休場",
+    "region": "米国",
+    "importance": "高",
+    "summary": "米国市場の現地取引日1月18日の現物通常取引は休場。日本時間の終日休場や先物の取引時間を示すものではない。",
+    "sourceName": "NYSE Holidays & Trading Hours",
+    "sourceUrl": "https://www.nyse.com/trade/hours-calendars",
+    "sourceTime": "1月18日 米国市場の取引日（EST）（2026-12-13確認）"
+  },
+  {
+    "id": "bls-import-export-prices-2026-12",
+    "date": "2027-01-19",
+    "time": "22:30",
+    "title": "米輸出入物価指数 2026年12月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "中",
+    "summary": "輸入品・輸出品の価格変動を確認する。貿易収支や消費者物価指数とは別。",
+    "sourceName": "米労働統計局 輸出入物価指数の公表予定",
+    "sourceUrl": "https://www.bls.gov/schedule/news_release/ximpim.htm",
+    "sourceTime": "1月19日 08:30 EST（UTC-5）（2026-12-13確認）"
+  },
+  {
+    "id": "japan-trade-2026-12",
+    "date": "2027-01-21",
+    "time": "08:50",
+    "title": "貿易統計 2026年12月分・暦年分 速報",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "高",
+    "summary": "輸出入の12月分と2026年暦年分の速報を同日公表。国際収支統計とは別。",
+    "sourceName": "財務省貿易統計 公表予定",
+    "sourceUrl": "https://www.customs.go.jp/toukei/calendar/calend.htm",
+    "sourceTime": "1月21日 08:50 JST（2026-12-13確認）"
+  },
+  {
+    "id": "boj-mpm-2027-01",
+    "date": "2027-01-22",
+    "time": "未定",
+    "title": "日銀 金融政策決定会合（1月21・22日）・展望レポート",
+    "category": "金融政策",
+    "region": "日本",
+    "importance": "高",
+    "summary": "結果と展望レポートの基本的見解を会合終了後に公表予定。総裁記者会見とは別で、結果の時刻は未定。",
+    "sourceName": "日本銀行 金融政策決定会合の運営",
+    "sourceUrl": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
+    "sourceTime": "1月22日 会合終了後（JST）、時刻未定（2026-12-13確認）"
+  },
+  {
+    "id": "japan-cpi-2026-12",
+    "date": "2027-01-22",
+    "time": "08:30",
+    "title": "全国CPI 2026年12月分・年平均",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "高",
+    "summary": "全国の12月分と2026年平均を公表予定。東京都区部の中旬速報とは別。",
+    "sourceName": "総務省統計局 消費者物価指数 公表予定",
+    "sourceUrl": "https://www.stat.go.jp/english/data/cpi/1582.html",
+    "sourceTime": "1月22日 08:30 JST（2026-12-13確認）"
   },
 ];

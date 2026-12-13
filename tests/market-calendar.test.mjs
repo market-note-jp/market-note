@@ -65,7 +65,7 @@ test("holidays use exchange trading dates and a dedicated filter", () => {
   assert.deepEqual(events.filter((event) => event.category === "休場").map((event) => event.date), [
     "2026-09-07", "2026-09-21", "2026-09-22", "2026-09-23", "2026-10-12",
     "2026-11-03", "2026-11-23", "2026-11-26", "2026-12-25",
-    "2026-12-31", "2027-01-01", "2027-01-01", "2027-01-11",
+    "2026-12-31", "2027-01-01", "2027-01-01", "2027-01-11", "2027-01-18",
   ]);
   const html = render({ initialMonth: "2026-09" });
   assert.match(html, /<option value="休場">休場<\/option>/);
