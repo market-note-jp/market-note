@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "articleSlug": "company-oracle-cash-investment-2026-12-15",
+  "articleSha256": "560111ee11850a34b241c90dc499426c0d82cb4c5762930effee90a66574ba5b",
+  "checkedAt": "2026-12-15T19:54:12+09:00",
+  "informationCutoff": "2026-12-15T19:54:12+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "SEC提出のQ2 Exhibit 99.1の原文で、百万米ドルの単位、四半期、実績と見通し、FCFと純現金支出を照合。前受け除外は算術のみ。",
+  "comparisons": [
+    {
+      "id": "fcf",
+      "question": "直近四半期の現金収支は前期・前年同期でどう変わったか",
+      "definition": "四半期単独または区分した半期の連結キャッシュフロー。原表の百万米ドルで照合し、本文は億米ドル。",
+      "status": "ready",
+      "claim": "FCFは前年同期比でも前四半期比でも赤字が拡大した。",
+      "requiredInputs": [
+        {
+          "id": "op",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "GAAP営業キャッシュフロー",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業キャッシュフロー"
+        },
+        {
+          "id": "o1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "GAAP営業キャッシュフロー",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業キャッシュフロー"
+        },
+        {
+          "id": "o2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "GAAP営業キャッシュフロー",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業キャッシュフロー"
+        },
+        {
+          "id": "cp",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資に支払った現金（正は支出）",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資に支払った現金（正は支出）"
+        },
+        {
+          "id": "c1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資に支払った現金（正は支出）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資に支払った現金（正は支出）"
+        },
+        {
+          "id": "c2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資に支払った現金（正は支出）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資に支払った現金（正は支出）"
+        },
+        {
+          "id": "fp",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）"
+        },
+        {
+          "id": "f1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）"
+        },
+        {
+          "id": "f2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "op",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "GAAP営業キャッシュフロー",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業キャッシュフロー",
+          "value": 2066,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "o1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "GAAP営業キャッシュフロー",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業キャッシュフロー",
+          "value": 23103,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "o2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "GAAP営業キャッシュフロー",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "GAAP営業キャッシュフロー",
+          "value": 6407,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "cp",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資に支払った現金（正は支出）",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資に支払った現金（正は支出）",
+          "value": 12033,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "c1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資に支払った現金（正は支出）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資に支払った現金（正は支出）",
+          "value": 28499,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "c2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資に支払った現金（正は支出）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資に支払った現金（正は支出）",
+          "value": 30825,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "fp",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "value": -9967,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "f1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "value": -5396,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "f2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "value": -24418,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "verify_p",
+          "operation": "difference",
+          "inputs": [
+            "op",
+            "cp"
+          ],
+          "value": -9967,
+          "definition": "前年 同期FCF",
+          "precision": 0
+        },
+        {
+          "id": "verify_q1",
+          "operation": "difference",
+          "inputs": [
+            "o1",
+            "c1"
+          ],
+          "value": -5396,
+          "definition": "前四半期FCF",
+          "precision": 0
+        },
+        {
+          "id": "verify_q2",
+          "operation": "difference",
+          "inputs": [
+            "o2",
+            "c2"
+          ],
+          "value": -24418,
+          "definition": "当四半期FCF",
+          "precision": 0
+        }
+      ]
+    },
+    {
+      "id": "prepayments",
+      "question": "特定の前受けを除くと悪化は残るか",
+      "definition": "四半期単独または区分した半期の連結キャッシュフロー。原表の百万米ドルで照合し、本文は億米ドル。",
+      "status": "ready",
+      "claim": "FCFは前四半期の−167.59億ドルから−249.22億ドルへ悪化する。",
+      "requiredInputs": [
+        {
+          "id": "f1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）"
+        },
+        {
+          "id": "f2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）"
+        },
+        {
+          "id": "pre1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社が純設備支出から除く特定の顧客前受け（営業CFに含む）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社が純設備支出から除く特定の顧客前受け（営業CFに含む）"
+        },
+        {
+          "id": "pre2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社が純設備支出から除く特定の顧客前受け（営業CFに含む）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社が純設備支出から除く特定の顧客前受け（営業CFに含む）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "f1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "value": -5396,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "f2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "value": -24418,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "pre1",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社が純設備支出から除く特定の顧客前受け（営業CFに含む）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-08-31",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社が純設備支出から除く特定の顧客前受け（営業CFに含む）",
+          "value": 11363,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Net Cash Outlay for Capital Expenditures",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "pre2",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社が純設備支出から除く特定の顧客前受け（営業CFに含む）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社が純設備支出から除く特定の顧客前受け（営業CFに含む）",
+          "value": 504,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Net Cash Outlay for Capital Expenditures",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "adjust1",
+          "operation": "difference",
+          "inputs": [
+            "f1",
+            "pre1"
+          ],
+          "value": -16759,
+          "definition": "前四半期FCFから特定の前受けを除く",
+          "precision": 0
+        },
+        {
+          "id": "adjust2",
+          "operation": "difference",
+          "inputs": [
+            "f2",
+            "pre2"
+          ],
+          "value": -24922,
+          "definition": "当四半期FCFから特定の前受けを除く",
+          "precision": 0
+        }
+      ]
+    },
+    {
+      "id": "net-outlay",
+      "question": "設備支出と会社の純支出の差の最大要因は何か",
+      "definition": "四半期単独または区分した半期の連結キャッシュフロー。原表の百万米ドルで照合し、本文は億米ドル。",
+      "status": "ready",
+      "claim": "差を埋めた最大の項目は、顧客の前払いではなく、設備投資に関連する短期の資金調達だ。",
+      "requiredInputs": [
+        {
+          "id": "gross",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資に支払った現金（正は支出）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資に支払った現金（正は支出）"
+        },
+        {
+          "id": "fin",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資関連の短期資金流入（純支出計算における控除表示）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資関連の短期資金流入（純支出計算における控除表示）"
+        },
+        {
+          "id": "pre",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "特定の前受け（純支出計算における控除表示）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "特定の前受け（純支出計算における控除表示）"
+        },
+        {
+          "id": "long",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "長期サプライヤー金融、返済等控除後の純支出",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "長期サプライヤー金融、返済等控除後の純支出"
+        },
+        {
+          "id": "net",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義の設備投資純現金支出",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義の設備投資純現金支出"
+        }
+      ],
+      "observations": [
+        {
+          "id": "gross",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資に支払った現金（正は支出）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資に支払った現金（正は支出）",
+          "value": 30825,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "fin",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "設備投資関連の短期資金流入（純支出計算における控除表示）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "設備投資関連の短期資金流入（純支出計算における控除表示）",
+          "value": -4839,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Net Cash Outlay for Capital Expenditures",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "pre",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "特定の前受け（純支出計算における控除表示）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "特定の前受け（純支出計算における控除表示）",
+          "value": -504,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Net Cash Outlay for Capital Expenditures",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "long",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "長期サプライヤー金融、返済等控除後の純支出",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "長期サプライヤー金融、返済等控除後の純支出",
+          "value": 11,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Net Cash Outlay for Capital Expenditures",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "net",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義の設備投資純現金支出",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義の設備投資純現金支出",
+          "value": 25493,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Net Cash Outlay for Capital Expenditures",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "net_calc",
+          "operation": "sum",
+          "inputs": [
+            "gross",
+            "fin",
+            "pre",
+            "long"
+          ],
+          "value": 25493,
+          "definition": "純現金支出の計算",
+          "precision": 0
+        },
+        {
+          "id": "spread",
+          "operation": "difference",
+          "inputs": [
+            "gross",
+            "net"
+          ],
+          "value": 5332,
+          "definition": "設備投資現金支出と純現金支出の差",
+          "precision": 0
+        }
+      ]
+    },
+    {
+      "id": "outlook",
+      "question": "下期の会社見通しと上期の実績はどう違うか",
+      "definition": "四半期単独または区分した半期の連結キャッシュフロー。原表の百万米ドルで照合し、本文は億米ドル。",
+      "status": "ready",
+      "claim": "上期のFCF実績が−298.14億ドルだったのに対し、下期は約−50億ドルと見込む。",
+      "requiredInputs": [
+        {
+          "id": "first",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）"
+        },
+        {
+          "id": "second",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "下期会社見通しの概算FCF",
+          "periodStart": "2026-12-01",
+          "periodEnd": "2027-05-31",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "下期会社見通しの概算FCF"
+        }
+      ],
+      "observations": [
+        {
+          "id": "first",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "periodStart": "2026-06-01",
+          "periodEnd": "2026-11-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "会社定義FCF（GAAP営業CF−設備投資現金支出）",
+          "value": -29814,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "Free Cash Flow",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "second",
+          "entity": "Oracle Corporation（連結）",
+          "metric": "下期会社見通しの概算FCF",
+          "periodStart": "2026-12-01",
+          "periodEnd": "2027-05-31",
+          "unit": "百万米ドル",
+          "basis": "company-forecast",
+          "definition": "下期会社見通しの概算FCF",
+          "value": -5000,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "publishedOn": "2026-12-14",
+            "locator": "冒頭・下期フリーキャッシュフロー見通し",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    }
+  ]
+}
