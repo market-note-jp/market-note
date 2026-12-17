@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "articleSlug": "company-lennar-land-options-2026-12-17",
+  "articleSha256": "8c7e361142d0989aebe0f2cc6917c2ce65128ff5e54bbd3acff2e1bb6db12244",
+  "checkedAt": "2026-12-17T10:45:01.855Z",
+  "informationCutoff": "2026-12-17T10:22:04.248Z",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "SEC添付原表と発表本文を照合。億米ドル表示は千米ドルを100,000で除して丸めた。仕組みの裏づけは8月末10-Q。価格・土地コストの寄与は定量配分できない。",
+  "comparisons": [
+    {
+      "id": "land-control",
+      "question": "どの程度を非所有の契約で確保しているか",
+      "definition": "区画数での概数。金額の割合ではない。",
+      "status": "ready",
+      "claim": "2026年11月末に確保していた約48.8万区画の97％を、所有ではなく購入オプションや購入予定契約で押さえていた。",
+      "requiredInputs": [
+        {
+          "id": "lots",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "確保した区画数（概数）",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "unit": "区画",
+          "basis": "actual",
+          "definition": "確保した区画数（概数）"
+        },
+        {
+          "id": "share",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "所有せずオプションまたは購入予定契約で確保した区画割合",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "所有せずオプションまたは購入予定契約で確保した区画割合"
+        }
+      ],
+      "observations": [
+        {
+          "id": "lots",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "確保した区画数（概数）",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "unit": "区画",
+          "basis": "actual",
+          "definition": "確保した区画数（概数）",
+          "value": 488000,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Chairman’s opening statement, homesites under control",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "share",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "所有せずオプションまたは購入予定契約で確保した区画割合",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "所有せずオプションまたは購入予定契約で確保した区画割合",
+          "value": 97,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Chairman’s opening statement, homesites under control",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "balance",
+      "question": "土地残高と取得前に計上する残高はどう動いたか",
+      "definition": "期末帳簿残高。年間キャッシュフローではない。",
+      "status": "ready",
+      "claim": "土地・造成中の土地の残高は減ったが、手付金・取得前費用の残高は約9.39億ドル増えた。",
+      "requiredInputs": [
+        {
+          "id": "land25",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "土地・造成中の土地の残高（所有在庫の内訳）",
+          "periodStart": "2025-11-30",
+          "periodEnd": "2025-11-30",
+          "unit": "千米ドル",
+          "basis": "actual",
+          "definition": "土地・造成中の土地の残高（所有在庫の内訳）"
+        },
+        {
+          "id": "land26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "土地・造成中の土地の残高（所有在庫の内訳）",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "unit": "千米ドル",
+          "basis": "actual",
+          "definition": "土地・造成中の土地の残高（所有在庫の内訳）"
+        },
+        {
+          "id": "deposit25",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "不動産の手付金・取得前費用の残高",
+          "periodStart": "2025-11-30",
+          "periodEnd": "2025-11-30",
+          "unit": "千米ドル",
+          "basis": "actual",
+          "definition": "不動産の手付金・取得前費用の残高"
+        },
+        {
+          "id": "deposit26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "不動産の手付金・取得前費用の残高",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "unit": "千米ドル",
+          "basis": "actual",
+          "definition": "不動産の手付金・取得前費用の残高"
+        }
+      ],
+      "observations": [
+        {
+          "id": "land25",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "土地・造成中の土地の残高（所有在庫の内訳）",
+          "periodStart": "2025-11-30",
+          "periodEnd": "2025-11-30",
+          "unit": "千米ドル",
+          "basis": "actual",
+          "definition": "土地・造成中の土地の残高（所有在庫の内訳）",
+          "value": 1098961,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Consolidated Balance Sheets, Homebuilding – Land and land under development",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "land26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "土地・造成中の土地の残高（所有在庫の内訳）",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "unit": "千米ドル",
+          "basis": "actual",
+          "definition": "土地・造成中の土地の残高（所有在庫の内訳）",
+          "value": 916535,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Consolidated Balance Sheets, Homebuilding – Land and land under development",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "deposit25",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "不動産の手付金・取得前費用の残高",
+          "periodStart": "2025-11-30",
+          "periodEnd": "2025-11-30",
+          "unit": "千米ドル",
+          "basis": "actual",
+          "definition": "不動産の手付金・取得前費用の残高",
+          "value": 6383633,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Consolidated Balance Sheets, Homebuilding – Deposits and pre-acquisition costs on real estate",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "deposit26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "不動産の手付金・取得前費用の残高",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "unit": "千米ドル",
+          "basis": "actual",
+          "definition": "不動産の手付金・取得前費用の残高",
+          "value": 7322911,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Consolidated Balance Sheets, Homebuilding – Deposits and pre-acquisition costs on real estate",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "change",
+          "operation": "difference",
+          "inputs": [
+            "deposit26",
+            "deposit25"
+          ],
+          "definition": "今回値から前年値を控除（千米ドル）",
+          "precision": 0,
+          "value": 939278
+        }
+      ]
+    },
+    {
+      "id": "gross-margin",
+      "question": "住宅販売粗利率はどう変わったか",
+      "definition": "前年公表値・今回公表値・今回のみ在庫評価損を除いた会社値を区別する。",
+      "status": "ready",
+      "claim": "在庫評価損を除いても、今回の住宅販売粗利率は14.4％で、前年同期の公表値17.0％を2.6ポイント下回る。",
+      "requiredInputs": [
+        {
+          "id": "margin25",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "公表住宅販売粗利率",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "公表住宅販売粗利率"
+        },
+        {
+          "id": "margin26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "公表住宅販売粗利率",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "公表住宅販売粗利率"
+        },
+        {
+          "id": "adjusted26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "住宅販売粗利率（当期在庫評価損除外の会社値）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "住宅販売粗利率（当期在庫評価損除外の会社値）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "margin25",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "公表住宅販売粗利率",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "公表住宅販売粗利率",
+          "value": 17,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Results of Operations – Homebuilding – Gross margins on home sales",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "margin26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "公表住宅販売粗利率",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "公表住宅販売粗利率",
+          "value": 12.2,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Results of Operations – Homebuilding – Gross margins on home sales",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "adjusted26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "住宅販売粗利率（当期在庫評価損除外の会社値）",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "住宅販売粗利率（当期在庫評価損除外の会社値）",
+          "value": 14.4,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Results of Operations – Homebuilding – Gross margins on home sales excluding inventory impairments",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "gap",
+          "operation": "difference",
+          "inputs": [
+            "adjusted26",
+            "margin25"
+          ],
+          "definition": "今回値から前年値を控除（ポイント）",
+          "precision": 1,
+          "value": -2.6
+        }
+      ]
+    },
+    {
+      "id": "deliveries",
+      "question": "住宅引渡し戸数はどう動いたか",
+      "definition": "前年同四半期と当期の実績。",
+      "status": "ready",
+      "claim": "9〜11月期の引渡し戸数は23,034戸から19,448戸へ減少した。",
+      "requiredInputs": [
+        {
+          "id": "units25",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "新築住宅引渡し戸数",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "戸",
+          "basis": "actual",
+          "definition": "新築住宅引渡し戸数"
+        },
+        {
+          "id": "units26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "新築住宅引渡し戸数",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "戸",
+          "basis": "actual",
+          "definition": "新築住宅引渡し戸数"
+        }
+      ],
+      "observations": [
+        {
+          "id": "units25",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "新築住宅引渡し戸数",
+          "periodStart": "2025-09-01",
+          "periodEnd": "2025-11-30",
+          "unit": "戸",
+          "basis": "actual",
+          "definition": "新築住宅引渡し戸数",
+          "value": 23034,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Results of Operations – Homebuilding – New home deliveries",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "units26",
+          "entity": "Lennar Corporation・住宅建設部門",
+          "metric": "新築住宅引渡し戸数",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "unit": "戸",
+          "basis": "actual",
+          "definition": "新築住宅引渡し戸数",
+          "value": 19448,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+            "publishedOn": "2026-12-16",
+            "locator": "Results of Operations – Homebuilding – New home deliveries",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    }
+  ]
+}
