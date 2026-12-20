@@ -24,7 +24,7 @@ export type MarketCalendarEvent = {
   forecast?: MarketCalendarForecast;
 };
 
-export const marketCalendarReviewedAt = "2026-12-13";
+export const marketCalendarReviewedAt = "2026-12-20";
 
 export const marketCalendarEvents: MarketCalendarEvent[] = [
   {
@@ -3057,5 +3057,122 @@ export const marketCalendarEvents: MarketCalendarEvent[] = [
     "sourceName": "総務省統計局 消費者物価指数 公表予定",
     "sourceUrl": "https://www.stat.go.jp/english/data/cpi/1582.html",
     "sourceTime": "1月22日 08:30 JST（2026-12-13確認）"
+  },
+  {
+    "id": "boj-rate-effective-2026-12",
+    "date": "2026-12-21",
+    "time": "未定",
+    "title": "日銀 新しい金融市場調節方針を適用",
+    "category": "金融政策",
+    "region": "日本",
+    "importance": "高",
+    "summary": "12月18日会合で決定した無担保コール翌日物を1.5％程度に誘導する方針の適用日。会合日や再決定の日ではない。",
+    "sourceName": "日本銀行 金融市場調節方針の変更",
+    "sourceUrl": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+    "sourceTime": "12月21日から適用（JST）（2026-12-20確認）"
+  },
+  {
+    "id": "boj-ueda-transcript-2026-12",
+    "date": "2026-12-21",
+    "time": "未定",
+    "title": "日銀 植田総裁の記者会見記録公表（12月18日分）",
+    "category": "金融政策",
+    "region": "日本",
+    "importance": "中",
+    "summary": "12月18日に開いた記者会見の記録を掲載予定。新たな記者会見の開催ではない。",
+    "sourceName": "日本銀行 公表予定",
+    "sourceUrl": "https://www.boj.or.jp/about/calendar/",
+    "sourceTime": "12月21日 公表時刻未定（JST）（2026-12-20確認）"
+  },
+  {
+    "id": "boj-core-inflation-2026-11",
+    "date": "2026-12-22",
+    "time": "14:00",
+    "title": "日銀 消費者物価のコア指標",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "刈込平均値などから物価上昇の広がりを見る。総務省の消費者物価指数の発表とは別。",
+    "sourceName": "日本銀行 公表予定",
+    "sourceUrl": "https://www.boj.or.jp/about/calendar/",
+    "sourceTime": "12月22日 14:00 JST（2026-12-20確認）"
+  },
+  {
+    "id": "boj-services-prices-2026-11",
+    "date": "2026-12-24",
+    "time": "08:50",
+    "title": "企業向けサービス価格指数 2026年11月分",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "企業間で取引されるサービスの価格を確認。家計向けのサービス物価とは別。",
+    "sourceName": "日本銀行 公表予定",
+    "sourceUrl": "https://www.boj.or.jp/about/calendar/",
+    "sourceTime": "12月24日 08:50 JST（2026-12-20確認）"
+  },
+  {
+    "id": "boj-cgpi-2026-12",
+    "date": "2027-01-14",
+    "time": "08:50",
+    "title": "企業物価指数 2026年12月分",
+    "category": "経済指標",
+    "region": "日本",
+    "importance": "中",
+    "summary": "企業間で取引される財の価格を確認。家計が支払う価格を測る消費者物価指数とは別。",
+    "sourceName": "日本銀行 公表予定",
+    "sourceUrl": "https://www.boj.or.jp/about/calendar/",
+    "sourceTime": "1月14日 08:50 JST（2026-12-20確認）"
+  },
+  {
+    "id": "boj-ueda-press-2027-01",
+    "date": "2027-01-22",
+    "time": "15:30",
+    "title": "日銀 植田総裁 定例記者会見",
+    "category": "金融政策",
+    "region": "日本",
+    "importance": "高",
+    "summary": "1月21・22日の決定会合後の記者会見。政策決定結果の公表とは別。",
+    "sourceName": "日本銀行 総裁定例記者会見予定",
+    "sourceUrl": "https://www.boj.or.jp/about/calendar/",
+    "sourceTime": "1月22日 15:30 JST（2026-12-20確認）"
+  },
+  {
+    "id": "bea-gdp-advance-2026-q4",
+    "date": "2027-01-28",
+    "time": "22:30",
+    "title": "米GDP 2026年10–12月期・速報／2026年通年",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "10–12月期と通年の景気を確認。同時刻の個人所得・消費支出とは別公表。",
+    "sourceName": "BEA 2027年公表予定",
+    "sourceUrl": "https://www.bea.gov/news/schedule/next-year",
+    "sourceTime": "1月28日 08:30 EST（UTC-5）（2026-12-20確認）"
+  },
+  {
+    "id": "bea-pce-2026-12",
+    "date": "2027-01-28",
+    "time": "22:30",
+    "title": "米個人所得・個人消費支出 2026年12月分",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "高",
+    "summary": "10–12月期と通年の景気を確認。同時刻の個人所得・消費支出とは別公表。",
+    "sourceName": "BEA 2027年公表予定",
+    "sourceUrl": "https://www.bea.gov/news/schedule/next-year",
+    "sourceTime": "1月28日 08:30 EST（UTC-5）（2026-12-20確認）"
+  },
+  {
+    "id": "bls-eci-2026-q4",
+    "date": "2027-01-29",
+    "time": "22:30",
+    "title": "米雇用コスト指数 2026年10–12月期",
+    "category": "経済指標",
+    "region": "米国",
+    "importance": "中",
+    "summary": "個人所得、消費支出、PCE物価を確認。今月分はGDP速報と同じ時刻に別公表。",
+    "sourceName": "米労働統計局 雇用コスト指数の公表予定",
+    "sourceUrl": "https://www.bls.gov/schedule/news_release/eci.htm",
+    "sourceTime": "1月29日 08:30 EST（UTC-5）（2026-12-20確認）"
   },
 ];
