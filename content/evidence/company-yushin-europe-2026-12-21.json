@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "articleSlug": "company-yushin-europe-2026-12-21",
+  "articleSha256": "b92cab92e901eee0cd55bf30763e41b6add8bbf1184dd5452ce3df1c063dc981",
+  "checkedAt": "2026-12-21T10:19:02.816Z",
+  "informationCutoff": "2026-12-21T10:19:02.816Z",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "通期・上期はそれぞれ同じ原表内で比較。元の千円は100,000で除して億円表示。減損百万円は100で除す。地域損益と全社特注機、減損とキャッシュ支出、WEMO単体と欧州集計は区別。",
+  "comparisons": [
+    {
+      "id": "wemo",
+      "question": "WEMOの回収可能性を見直した額は",
+      "definition": "特別損失の減損額、百万円",
+      "claim": "2026年3月期にはWEMO関連で8.67億円の減損を計上",
+      "observations": [
+        {
+          "id": "loss",
+          "entity": "YUSHIN 連結",
+          "metric": "WEMO関連の減損損失",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "value": 867,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514534089/pdfFile.pdf#page=1",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 1,
+            "locator": "特別損失の計上について",
+            "kind": "primary"
+          },
+          "unit": "百万円",
+          "definition": "WEMO関連の減損損失",
+          "basis": "actual"
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "loss",
+          "entity": "YUSHIN 連結",
+          "metric": "WEMO関連の減損損失",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "unit": "百万円",
+          "definition": "WEMO関連の減損損失",
+          "basis": "actual"
+        }
+      ],
+      "calculations": [],
+      "status": "ready"
+    },
+    {
+      "id": "annual-europe",
+      "question": "欧州の通期の採算はどう変わったか",
+      "definition": "地域セグメント・同じ連結決算資料で比較",
+      "claim": "通期では欧州の外部売上高が半分ほどになり、セグメント損益も黒字から赤字に転じた。",
+      "observations": [
+        {
+          "id": "sales-old",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "外部顧客への売上高",
+          "periodStart": "2024-04-01",
+          "periodEnd": "2025-03-31",
+          "value": 5480540,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514533890/pdfFile.pdf#page=13",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 13,
+            "locator": "前連結会計年度・報告セグメント表",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "外部顧客への売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "sales-new",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "外部顧客への売上高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "value": 2692715,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514533890/pdfFile.pdf#page=14",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 14,
+            "locator": "当連結会計年度・報告セグメント表",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "外部顧客への売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "profit-old",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "セグメント損益（営業利益に調整）",
+          "periodStart": "2024-04-01",
+          "periodEnd": "2025-03-31",
+          "value": 73402,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514533890/pdfFile.pdf#page=13",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 13,
+            "locator": "前連結会計年度・報告セグメント表",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "セグメント損益（営業利益に調整）",
+          "basis": "actual"
+        },
+        {
+          "id": "profit-new",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "セグメント損益（営業利益に調整）",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "value": -354006,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514533890/pdfFile.pdf#page=14",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 14,
+            "locator": "当連結会計年度・報告セグメント表",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "セグメント損益（営業利益に調整）",
+          "basis": "actual"
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "sales-old",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "外部顧客への売上高",
+          "periodStart": "2024-04-01",
+          "periodEnd": "2025-03-31",
+          "unit": "千円",
+          "definition": "外部顧客への売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "sales-new",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "外部顧客への売上高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "unit": "千円",
+          "definition": "外部顧客への売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "profit-old",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "セグメント損益（営業利益に調整）",
+          "periodStart": "2024-04-01",
+          "periodEnd": "2025-03-31",
+          "unit": "千円",
+          "definition": "セグメント損益（営業利益に調整）",
+          "basis": "actual"
+        },
+        {
+          "id": "profit-new",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "セグメント損益（営業利益に調整）",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "unit": "千円",
+          "definition": "セグメント損益（営業利益に調整）",
+          "basis": "actual"
+        }
+      ],
+      "calculations": [],
+      "status": "ready"
+    },
+    {
+      "id": "interim-europe",
+      "question": "上期に欧州の売上と採算は戻ったか",
+      "definition": "地域セグメント・4〜9月の前年同期比",
+      "claim": "直近の上期では外部売上高が増え、セグメント赤字は縮小した。",
+      "observations": [
+        {
+          "id": "sales-old",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "外部顧客への売上高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2025-09-30",
+          "value": 1286173,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/en/PressRelease/auto_20261112574970/pdfFile.pdf#page=10",
+            "publishedOn": "2026-11-13",
+            "pdfPage": 10,
+            "locator": "Segment information 前年・当期 欧州欄",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "外部顧客への売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "sales-new",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "外部顧客への売上高",
+          "periodStart": "2026-04-01",
+          "periodEnd": "2026-09-30",
+          "value": 1414389,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/en/PressRelease/auto_20261112574970/pdfFile.pdf#page=10",
+            "publishedOn": "2026-11-13",
+            "pdfPage": 10,
+            "locator": "Segment information 前年・当期 欧州欄",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "外部顧客への売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "profit-old",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "セグメント損益（営業利益に調整）",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2025-09-30",
+          "value": -198843,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/en/PressRelease/auto_20261112574970/pdfFile.pdf#page=10",
+            "publishedOn": "2026-11-13",
+            "pdfPage": 10,
+            "locator": "Segment information 前年・当期 欧州欄",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "セグメント損益（営業利益に調整）",
+          "basis": "actual"
+        },
+        {
+          "id": "profit-new",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "セグメント損益（営業利益に調整）",
+          "periodStart": "2026-04-01",
+          "periodEnd": "2026-09-30",
+          "value": -98740,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/en/PressRelease/auto_20261112574970/pdfFile.pdf#page=10",
+            "publishedOn": "2026-11-13",
+            "pdfPage": 10,
+            "locator": "Segment information 前年・当期 欧州欄",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "セグメント損益（営業利益に調整）",
+          "basis": "actual"
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "sales-old",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "外部顧客への売上高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2025-09-30",
+          "unit": "千円",
+          "definition": "外部顧客への売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "sales-new",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "外部顧客への売上高",
+          "periodStart": "2026-04-01",
+          "periodEnd": "2026-09-30",
+          "unit": "千円",
+          "definition": "外部顧客への売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "profit-old",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "セグメント損益（営業利益に調整）",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2025-09-30",
+          "unit": "千円",
+          "definition": "セグメント損益（営業利益に調整）",
+          "basis": "actual"
+        },
+        {
+          "id": "profit-new",
+          "entity": "YUSHIN 欧州セグメント",
+          "metric": "セグメント損益（営業利益に調整）",
+          "periodStart": "2026-04-01",
+          "periodEnd": "2026-09-30",
+          "unit": "千円",
+          "definition": "セグメント損益（営業利益に調整）",
+          "basis": "actual"
+        }
+      ],
+      "calculations": [],
+      "status": "ready"
+    },
+    {
+      "id": "orders-sales",
+      "question": "特注機の売上と受注は同方向か",
+      "definition": "全社・通期の受注と売上は別の系列",
+      "claim": "全社の特注機は2026年3月期に売上高が54.0％減った一方、受注高は86.9％増えた。",
+      "observations": [
+        {
+          "id": "sales-old",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機売上高",
+          "periodStart": "2024-04-01",
+          "periodEnd": "2025-03-31",
+          "value": 6872156,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514533890/pdfFile.pdf#page=16",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 16,
+            "locator": "補足情報 受注高、受注残高及び売上高",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "特注機売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "sales-new",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機売上高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "value": 3161936,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514533890/pdfFile.pdf#page=16",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 16,
+            "locator": "補足情報 受注高、受注残高及び売上高",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "特注機売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "orders-old",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機受注高",
+          "periodStart": "2024-04-01",
+          "periodEnd": "2025-03-31",
+          "value": 2771371,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514533890/pdfFile.pdf#page=16",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 16,
+            "locator": "補足情報 受注高、受注残高及び売上高",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "特注機受注高",
+          "basis": "actual"
+        },
+        {
+          "id": "orders-new",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機受注高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "value": 5178977,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/ja/PressRelease/auto_20260514533890/pdfFile.pdf#page=16",
+            "publishedOn": "2026-05-15",
+            "pdfPage": 16,
+            "locator": "補足情報 受注高、受注残高及び売上高",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "特注機受注高",
+          "basis": "actual"
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "sales-old",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機売上高",
+          "periodStart": "2024-04-01",
+          "periodEnd": "2025-03-31",
+          "unit": "千円",
+          "definition": "特注機売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "sales-new",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機売上高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "unit": "千円",
+          "definition": "特注機売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "orders-old",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機受注高",
+          "periodStart": "2024-04-01",
+          "periodEnd": "2025-03-31",
+          "unit": "千円",
+          "definition": "特注機受注高",
+          "basis": "actual"
+        },
+        {
+          "id": "orders-new",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機受注高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2026-03-31",
+          "unit": "千円",
+          "definition": "特注機受注高",
+          "basis": "actual"
+        }
+      ],
+      "calculations": [
+        {
+          "id": "sales-yoy",
+          "operation": "growth-percent",
+          "inputs": [
+            "sales-new",
+            "sales-old"
+          ],
+          "precision": 1,
+          "value": -54,
+          "definition": "新通期÷前通期−1（％）"
+        },
+        {
+          "id": "orders-yoy",
+          "operation": "growth-percent",
+          "inputs": [
+            "orders-new",
+            "orders-old"
+          ],
+          "precision": 1,
+          "value": 86.9,
+          "definition": "新通期÷前通期−1（％）"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "interim-custom",
+      "question": "特注機の上期売上は増えたか",
+      "definition": "全社・上期売上の前年同期比",
+      "claim": "翌上期には特注機の売上高も前年同期を上回った。",
+      "observations": [
+        {
+          "id": "sales-old",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機売上高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2025-09-30",
+          "value": 1258944,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/en/PressRelease/auto_20261112574970/pdfFile.pdf#page=11",
+            "publishedOn": "2026-11-13",
+            "pdfPage": 11,
+            "locator": "Orders, backlog and sales 特注機売上",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "特注機売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "sales-new",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機売上高",
+          "periodStart": "2026-04-01",
+          "periodEnd": "2026-09-30",
+          "value": 1813421,
+          "source": {
+            "url": "https://data.swcms.net/file/yushincompany-ir/en/PressRelease/auto_20261112574970/pdfFile.pdf#page=11",
+            "publishedOn": "2026-11-13",
+            "pdfPage": 11,
+            "locator": "Orders, backlog and sales 特注機売上",
+            "kind": "primary"
+          },
+          "unit": "千円",
+          "definition": "特注機売上高",
+          "basis": "actual"
+        }
+      ],
+      "requiredInputs": [
+        {
+          "id": "sales-old",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機売上高",
+          "periodStart": "2025-04-01",
+          "periodEnd": "2025-09-30",
+          "unit": "千円",
+          "definition": "特注機売上高",
+          "basis": "actual"
+        },
+        {
+          "id": "sales-new",
+          "entity": "YUSHIN 連結",
+          "metric": "特注機売上高",
+          "periodStart": "2026-04-01",
+          "periodEnd": "2026-09-30",
+          "unit": "千円",
+          "definition": "特注機売上高",
+          "basis": "actual"
+        }
+      ],
+      "calculations": [],
+      "status": "ready"
+    }
+  ]
+}
