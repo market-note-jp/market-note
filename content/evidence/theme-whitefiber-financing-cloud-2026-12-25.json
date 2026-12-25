@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "articleSlug": "theme-whitefiber-financing-cloud-2026-12-25",
+  "articleSha256": "59422eb3f492d8396ccc89c9aa71dfd4830b34912c15cab7e3e5a806b2cadcfd",
+  "checkedAt": "2026-12-25T19:42:32+09:00",
+  "informationCutoff": "2026-12-25T19:42:32+09:00",
+  "coverage": "all-material-comparisons",
+  "reviewNote": "全本文を一次資料と照合。11月の契約条件、12月の実行日・金額・満期、未実行枠、契約転換・解消の条件、前受けの対象範囲、未発効の登録枠を区別。四半期償還額は初回元本200百万ドル×2.5%=5百万ドルの手計算、追加借入や繰上返済等は別。2027年3月末からの定期償還開始を8-Kで照合。",
+  "comparisons": [
+    {
+      "id": "actual-draw",
+      "question": "新枠の実行と未実行を区別できるか",
+      "definition": "同じ契約の上限と実行額を12/22時点で照合",
+      "status": "ready",
+      "claim": "契約総額の約66.7％が実行され、追加1億ドルは未実行のままだ。",
+      "requiredInputs": [
+        {
+          "id": "total",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "新枠コミットメント",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "新枠コミットメント"
+        },
+        {
+          "id": "draw",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "初回実行",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "初回実行"
+        },
+        {
+          "id": "later",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "追加未実行枠",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "追加未実行枠"
+        },
+        {
+          "id": "nov",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "11/10時点の新枠実行額",
+          "periodStart": "2026-11-10",
+          "periodEnd": "2026-11-10",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "11/10時点の新枠実行額"
+        }
+      ],
+      "observations": [
+        {
+          "id": "total",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "新枠コミットメント",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "新枠コミットメント",
+          "value": 300,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+            "publishedOn": "2026-12-22",
+            "locator": "Item 2.03, initial funding and debt terms",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "draw",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "初回実行",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "初回実行",
+          "value": 200,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+            "publishedOn": "2026-12-22",
+            "locator": "Item 2.03, initial funding and debt terms",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "later",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "追加未実行枠",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "追加未実行枠",
+          "value": 100,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+            "publishedOn": "2026-12-22",
+            "locator": "Item 2.03, initial funding and debt terms",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "nov",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "11/10時点の新枠実行額",
+          "periodStart": "2026-11-10",
+          "periodEnd": "2026-11-10",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "11/10時点の新枠実行額",
+          "value": 0,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117723/ea0311622-8k_whitefiber.htm",
+            "publishedOn": "2026-11-10",
+            "locator": "Item 1.01, no loans funded",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "share",
+          "operation": "ratio-percent",
+          "inputs": [
+            "draw",
+            "total"
+          ],
+          "definition": "実行額÷総枠×100",
+          "precision": 1,
+          "value": 66.7
+        },
+        {
+          "id": "balance",
+          "operation": "difference",
+          "inputs": [
+            "total",
+            "draw"
+          ],
+          "definition": "総枠－初回実行額",
+          "precision": 0,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "id": "amortization",
+      "question": "元本返済・重ねて金利条件を確認する",
+      "definition": "契約上の初回元本・四半期定期償還率・SOFR方式の下限。元本200m×.025=5m（手計算）",
+      "status": "ready",
+      "claim": "2億ドル×2.5％＝500万ドルが契約上の四半期ごとの元本返済額になる",
+      "requiredInputs": [
+        {
+          "id": "principal",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "初回実行元本",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "初回実行元本"
+        },
+        {
+          "id": "rate",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "初回元本の四半期定期償還率",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "初回元本の四半期定期償還率"
+        },
+        {
+          "id": "floor",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "Term SOFR下限",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "Term SOFR下限"
+        },
+        {
+          "id": "spread",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "上乗せ金利",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "上乗せ金利"
+        }
+      ],
+      "observations": [
+        {
+          "id": "principal",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "初回実行元本",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "初回実行元本",
+          "value": 200,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+            "publishedOn": "2026-12-22",
+            "locator": "Item 2.03, initial funding and debt terms",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "rate",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "初回元本の四半期定期償還率",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "初回元本の四半期定期償還率",
+          "value": 2.5,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+            "publishedOn": "2026-12-22",
+            "locator": "Item 2.03, initial funding and debt terms",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "floor",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "Term SOFR下限",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "Term SOFR下限",
+          "value": 2,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+            "publishedOn": "2026-12-22",
+            "locator": "Item 2.03, initial funding and debt terms",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "spread",
+          "entity": "Enovum NC-1 Bidco, LLC",
+          "metric": "上乗せ金利",
+          "periodStart": "2026-12-22",
+          "periodEnd": "2026-12-22",
+          "unit": "％",
+          "basis": "actual",
+          "definition": "上乗せ金利",
+          "value": 6,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+            "publishedOn": "2026-12-22",
+            "locator": "Item 2.03, initial funding and debt terms",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "floor-total",
+          "operation": "sum",
+          "inputs": [
+            "floor",
+            "spread"
+          ],
+          "definition": "SOFR方式における年率の下限",
+          "precision": 0,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "prepayment",
+      "question": "前受け総額と支出可能な現金を混同しないか",
+      "definition": "1〜9月のクラウド・データセンターの将来サービス向け前受けとして開示された額",
+      "status": "ready",
+      "claim": "11月10日の四半期報告では1〜9月のクラウドとデータセンターのサービス向け前受けを2億2,940万ドルと説明している。",
+      "requiredInputs": [
+        {
+          "id": "prepay",
+          "entity": "WhiteFiber, Inc.",
+          "metric": "クラウド・データセンター前受け",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "クラウド・データセンター前受け"
+        }
+      ],
+      "observations": [
+        {
+          "id": "prepay",
+          "entity": "WhiteFiber, Inc.",
+          "metric": "クラウド・データセンター前受け",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-09-30",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "クラウド・データセンター前受け",
+          "value": 229.4,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+            "publishedOn": "2026-11-10",
+            "locator": "Item 2, p.65 Deferred revenue",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    },
+    {
+      "id": "shelf",
+      "question": "証券登録とATM枠は加算できるか",
+      "definition": "12/23の未発効の証券登録申請。ATMは総枠内",
+      "status": "ready",
+      "claim": "12月23日に登録申請された最大5億ドルの証券発行枠には、市場で普通株を随時売る最大2億ドルの枠が含まれる。",
+      "requiredInputs": [
+        {
+          "id": "shelf",
+          "entity": "WhiteFiber, Inc.",
+          "metric": "一次証券発行登録上限",
+          "periodStart": "2026-12-23",
+          "periodEnd": "2026-12-23",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "一次証券発行登録上限"
+        },
+        {
+          "id": "atm",
+          "entity": "WhiteFiber, Inc.",
+          "metric": "ATM枠（総枠内）",
+          "periodStart": "2026-12-23",
+          "periodEnd": "2026-12-23",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "ATM枠（総枠内）"
+        }
+      ],
+      "observations": [
+        {
+          "id": "shelf",
+          "entity": "WhiteFiber, Inc.",
+          "metric": "一次証券発行登録上限",
+          "periodStart": "2026-12-23",
+          "periodEnd": "2026-12-23",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "一次証券発行登録上限",
+          "value": 500,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
+            "publishedOn": "2026-12-23",
+            "locator": "Item 8.01, primary shelf registration",
+            "kind": "primary"
+          }
+        },
+        {
+          "id": "atm",
+          "entity": "WhiteFiber, Inc.",
+          "metric": "ATM枠（総枠内）",
+          "periodStart": "2026-12-23",
+          "periodEnd": "2026-12-23",
+          "unit": "百万米ドル",
+          "basis": "actual",
+          "definition": "ATM枠（総枠内）",
+          "value": 200,
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
+            "publishedOn": "2026-12-23",
+            "locator": "Item 8.01, ATM within primary shelf",
+            "kind": "primary"
+          }
+        }
+      ],
+      "calculations": []
+    }
+  ]
+}

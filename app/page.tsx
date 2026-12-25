@@ -11,6 +11,15 @@ import BreadthHomeCard from "./market-breadth/home-card";
 
 const legacyArticles = [
 {
+  "kind": "論点解説",
+  "theme": "市場テーマ",
+  "date": "2026-12-25 19:42",
+  "title": "データセンターに2億ドル着金、翌日にGPU契約見直し：AI投資の資金調達はなぜ事業ごとに違うのか",
+  "excerpt": "WhiteFiberのNC-1融資の初回実行と、GPUクラウドの契約転換・解消方針を照合。使途の制約、元本返済、顧客前受け、未発効の証券発行登録を区別する。",
+  "href": "/articles/theme-whitefiber-financing-cloud-2026-12-25",
+  "dateTime": "2026-12-25T19:42:32+09:00"
+},
+{
   "kind": "企業レポート",
   "theme": "個別企業",
   "date": "2026-12-21 19:19",
